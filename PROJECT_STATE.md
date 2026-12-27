@@ -47,4 +47,4 @@ See `docs/RESEARCH.md`. Higgsfield and Runway are reported connected from prior 
 **Sprint 0 is complete. Sprint 1 is authorized to begin in the next session, starting with research and verification tasks in `TODO.md`; no Sprint 1 research has been performed as part of this bootstrap.**
 
 ## Latest verification
-The repository's latest pre-correction main commit was independently confirmed as `0866cf98ce126f8ffbe62e749b66b17232d0f956`. The recursive structure check was performed at `c2809a8767b790d260e9080eae4e582f7ea89ceb` (47 paths, no missing required paths, tree not truncated). Re-verify the new handoff-rule documentation commit and exact changed paths after push.
+The handoff-rule correction was committed to `main` in the documentation update batch beginning at `47f7c2dbfcec498fe2fa18f7135a8fa5a3dadb36` and ending at `c3cf957fc28b957a4c6c31c86fc629fa7f1b9703`. After the final update, all five changed files (this file, TODO.md, docs/CHATGPT_HANDOFF.md, docs/WORKFLOW.md and prompts/NEXT_STEP.md) were fetched again from GitHub and their contents confirmed. The latest main SHA should always be refreshed from GitHub at the start of the next session.
