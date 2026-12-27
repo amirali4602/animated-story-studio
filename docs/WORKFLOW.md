@@ -16,4 +16,11 @@
 English, Persian and German are first-class outputs. Maintain source and localized scripts; adapt idioms culturally; check Persian RTL/subtitle rendering; review names, pronunciation and reading speed.
 
 ## Session process
-Follow docs/CHATGPT_HANDOFF.md. Update state, TODO and next-step prompt after meaningful work. Sprint gates require explicit evidence.
+Follow `docs/CHATGPT_HANDOFF.md`. Update state, TODO and next-step prompt after meaningful work. Sprint gates require explicit evidence.
+
+## Mandatory end-of-session action
+Before ending ANY ChatGPT work session:
+1. Update `prompts/NEXT_STEP.md` with a complete continuation prompt for the next chat.
+2. Confirm it includes current status, exact next task, startup checks, constraints and acceptance/verification steps.
+3. Include the ready-to-copy prompt in the final response.
+This requirement is important and mandatory; a status report without the prompt is incomplete.
