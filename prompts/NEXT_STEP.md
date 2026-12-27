@@ -7,38 +7,44 @@ Continue Animated Story Studio development:
 https://github.com/amirali4602/animated-story-studio
 
 CURRENT STATUS
-- Sprint 0 (repository bootstrap) is complete.
-- Sprint 1 (research and creative system) is the next authorized sprint and has NOT started.
-- Latest main commit before this handoff-rule correction: 0866cf98ce126f8ffbe62e749b66b17232d0f956. Refresh live GitHub state; never assume this SHA is still current.
-- The repository contains the initial project docs, story catalogue, prompt directories and production/publishing structure.
+- Sprint 0 is complete.
+- Sprint 1 — Research and Creative System — is in progress; research pass 1 is documented, but acceptance gates remain open.
+- Current work branch: research/sprint-01-creative-system
+- Baseline main SHA at the start of this work: 0265633b534dcfd972c39109cbdfa56392ace2b8. Refresh the live main and branch state; do not assume this remains current.
+- A draft PR may have been opened for this research batch. Inspect live PRs and exact head SHA before doing anything.
+- Read docs/SPRINT_1_RESEARCH.md, docs/RESEARCH.md, docs/CONTENT_POLICY.md and the updated project files before continuing.
 
 MANDATORY FIRST ACTIONS
-1. Refresh live GitHub state: main SHA/tree, branches, open issues, PRs, recent commits and Actions.
-2. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/PROJECT_CONTEXT.md, docs/RESEARCH.md, docs/CONTENT_POLICY.md, docs/WORKFLOW.md, docs/CHATGPT_HANDOFF.md and prompts/NEXT_STEP.md.
-3. Compare the live repository against the docs and correct stale state before starting research.
-4. Check whether any Sprint 1 work has already been completed; do not duplicate it.
+1. Refresh live GitHub state: main SHA/tree, all branches, open issues, PRs, recent commits, workflow files and Actions.
+2. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/PROJECT_CONTEXT.md, docs/RESEARCH.md, docs/SPRINT_1_RESEARCH.md, docs/CONTENT_POLICY.md, docs/WORKFLOW.md, docs/CHATGPT_HANDOFF.md and prompts/NEXT_STEP.md.
+3. Check exact branch/PR head and fetch all changed files from GitHub. Do not duplicate completed research.
+4. Check whether GitHub Actions/CI exists. Do not claim tests passed when no workflow ran.
+5. Continue only Sprint 1. Do not begin production or Sprint 2 prompt-library work without the owner's approval.
 
-SPRINT 1 — RESEARCH AND CREATIVE SYSTEM
-1. Verify current official terms and actual connected-account status for Higgsfield and Runway: access, credits, resets, models, watermarks, resolution, export and commercial rights.
-2. Determine whether HeyGen is connected; if not, evaluate it only as a zero-cost candidate using official terms.
-3. Verify DaVinci Resolve free-edition features, licensing, OS/hardware requirements and suitability; compare genuinely free alternatives only with evidence.
-4. Compare practical 2D and 3D pipelines for anime, Roblox, stickman, cartoon, cinematic and clay/stop-motion-inspired styles.
-5. Research current YouTube and Instagram rules for synthetic media disclosure, child-directed content, Shorts/Reels and monetization.
-6. Audit candidate stories, original sources and exact editions/translations; record rights evidence and uncertainties. Do not assume an old story makes a modern translation/adaptation/recording public domain.
-7. Rank pilot story candidates using hook, visual potential, episode duration, localization, rights confidence and production effort.
-8. Define the episode format and asset/character/environment continuity system for English, Persian and German.
-9. Propose a zero-budget pilot workflow. Do not generate or publish content until tool access, rights and platform gates are passed.
+REMAINING SPRINT 1 ACCEPTANCE GATES
+1. Verify current DaVinci Resolve minimum hardware requirements and compare them with the user's actual PC specs; if specs are unavailable, record the limitation and ask only for the necessary hardware details.
+2. Cross-check the 1900 James Atkinson "Zál, the Son of Sám" source against its page scan and a reliable Persian Shahnameh text. Create a completed rights record in stories/sources/ or an appropriate new story rights file. Do not copy translation wording.
+3. Verify current country-specific YouTube Partner Program availability and Instagram monetization eligibility for the owner's actual publishing account/country; do not infer country from estimated location.
+4. Confirm the intended audience classification (general audience vs child-directed) for the pilot.
+5. Present the ranked pilot recommendation and proposed 60–90 second vertical 2.5D storybook/cut-out pilot, "Zal and the Simurgh", for owner approval. Do not start production or publish until approved and the rights gate passes.
+6. Update the research register with evidence URLs, check dates, exact account context, uncertainties and decisions.
+
+VERIFIED ACCOUNT SNAPSHOT FROM 2026-12-27
+- Higgsfield connected: Free plan, 10 credits; limited free generation counters; MCP limited trial eligible but not active. Never start the trial or paid generation without explicit owner approval.
+- Runway connected: Free plan; current workspace balance 0 credits. Official Free-plan page says 125 one-time credits generally, but this connected workspace currently reports zero.
+- HeyGen connected: Free plan; account reports 1 remaining video, 1 Video Agent allowance and 1 digital-twin allowance. Official Free output is personal/non-commercial; do not use in monetized content.
+- Default zero-budget stack: Blender, OpenToonz/Krita, Kdenlive/Shotcut; DaVinci Resolve only after hardware fit; Roblox Studio for Roblox-specific 3D.
 
 PERMANENT CONSTRAINTS
-- Budget is USD 0 unless the owner explicitly changes it.
-- Do not purchase, subscribe, or initiate paid generation without explicit approval.
-- Required languages: English, Persian and German.
-- Support both 2D and 3D. Planned styles: anime, Roblox, stickman, cartoon, cinematic and clay/stop-motion-inspired.
-- Every reusable prompt must be stored in its own file.
-- Never invent tool capabilities, credits, pricing, availability, copyright status or commercial permission.
-- Preserve durable findings and official source links in docs/RESEARCH.md and rights records.
-- Do not skip sprint gates or claim verification without exact evidence.
+- Budget USD 0 unless the owner explicitly changes it.
+- No paid subscriptions, purchases, paid generation or trial starts without explicit approval.
+- Support both 2D and 3D; styles include anime-inspired, Roblox, stickman, cartoon, cinematic and clay/stop-motion.
+- Languages: English, Persian and German.
+- Every reusable prompt in its own file.
+- Preserve findings and evidence in GitHub. Never invent credits, features, prices, terms or copyright permissions.
+- Do not assume old story = all translations/adaptations/assets are public domain.
+- Never merge a PR without explicit owner approval.
 
 MANDATORY END-OF-SESSION DELIVERABLE
-Before ending the session, update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; update docs/CHATGPT_HANDOFF.md if process/rules changed; verify the exact final GitHub commit and changed paths; and include a complete, ready-to-copy prompt for the following ChatGPT session in the final response. Never end with only a summary or an offer to continue.
+Before ending, update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; update docs/CHATGPT_HANDOFF.md if rules change; verify the exact final commit and changed paths on GitHub; and include a complete ready-to-copy prompt for the following ChatGPT session in the final response. Never end with only a summary or an offer to continue.
 ```
