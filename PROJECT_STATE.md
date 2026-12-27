@@ -1,25 +1,41 @@
 # Project State
 
-Updated: 2026-12-27. Repository: https://github.com/amirali4602/animated-story-studio. Default branch: `main`. Current sprint: Sprint 0 — Initialize. Status: foundation committed; verification and final state sync pending.
+**Updated:** 2026-12-27  
+**Repository:** https://github.com/amirali4602/animated-story-studio  
+**Default branch:** `main`  
+**Current sprint:** Sprint 0 — Initialize Animated Story Studio  
+**Status:** <b>COMPLETE — repository structure and required files verified on GitHub.</b>
 
 ## Verified baseline
 - Public repository; default branch `main`.
 - Initial commit: `345068288eec94d187a4916cfd05cf4dc8d6822f`.
-- Initial root contained `LICENSE` only.
-- Connected GitHub identity has admin/maintain/push permissions.
-- Branch protection reported disabled at inspection.
-- No CI workflow verified.
+- Existing `LICENSE` preserved.
+- Final structure check against commit `c2809a8767b790d260e9080eae4e582f7ea89ceb`: recursive Git tree returned 47 paths, `truncated=false`, with all 28 required files present (11 requested core files, catalogue, templates, directory placeholders and LICENSE).
+- Branch protection was reported disabled during initial inspection.
+- No CI workflow has been configured or verified; Sprint 0 is documentation/bootstrap and no code test is applicable.
 
-## Decisions
-2D and 3D; anime, Roblox, stickman, cartoon, cinematic, clay/stop-motion-inspired; YouTube and Instagram; English, Persian, German; zero budget until explicit approval. Tool and rights claims require current evidence. Update this file, TODO, and next-step prompt after meaningful work.
+## Project decisions
+- 2D and 3D.
+- Style directions: anime, Roblox, stickman, cartoon, cinematic, clay/stop-motion-inspired.
+- Platforms: YouTube and Instagram.
+- Languages: English, Persian and German.
+- Budget: USD 0 until explicitly changed by the owner.
+- Every reusable prompt lives in its own file.
+- Rights, tool capabilities, credits and pricing require evidence; unknown remains unknown.
 
-## Tools
-Higgsfield and Runway are reported connected in prior context, not freshly tested in this bootstrap. HeyGen is suggested, not verified connected. DaVinci Resolve free edition is a candidate, not account-connected. See `docs/RESEARCH.md`; no current free quota, export right, or commercial permission is certified.
+## Connected tools and limitations
+See `docs/RESEARCH.md`. Higgsfield and Runway are reported connected from prior project context, but were not freshly tested in this bootstrap. The previously stated Runway 125 one-time credits/watermark and Higgsfield limited-free/no-guaranteed-monthly-credits notes are historical and unverified. HeyGen is suggested, not confirmed connected. DaVinci Resolve is a candidate editor, not an account connection. No free quota, export right, or commercial permission is certified.
 
-## Sprint 0 gate
-- [x] Inspect repository/default branch.
-- [x] Create required docs, prompts, catalogue, templates and directory placeholders (pending final verification).
-- [ ] Verify all expected paths and content on GitHub.
-- [ ] Record final commit SHA and evidence.
+## Sprint 0 acceptance
+- [x] Inspect repository and default branch.
+- [x] Create README, state, TODO, roadmap, five core docs, and two required prompts.
+- [x] Create story catalogue and directory structure/placeholders.
+- [x] Record tool connection status and unverified free-tier limitations honestly.
+- [x] Record workflow and permanent handoff rules.
+- [x] Define Sprint 1 task list.
+- [x] Verify required paths on GitHub recursively; no missing paths.
 
-Sprint 1 is blocked until every Sprint 0 criterion is verified.
+**Sprint 0 is complete. Sprint 1 is now authorized to begin in the next session, starting with research and verification tasks in `TODO.md`; no Sprint 1 research has been performed as part of this bootstrap.**
+
+## Latest verification
+Recursive tree verification: commit `c2809a8767b790d260e9080eae4e582f7ea89ceb`; 47 paths; no missing required paths; tree not truncated. This state-sync commit should be verified again after it is pushed.
