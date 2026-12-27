@@ -1,5 +1,12 @@
 # TODO
 
+## Mandatory every-session deliverable — IMPORTANT
+- [ ] At the end of EVERY ChatGPT work session, create/update `prompts/NEXT_STEP.md` with a complete, ready-to-copy continuation prompt for the next session.
+- [ ] Include that exact prompt (or a faithful copy) in the final user response. A summary or "tell me to continue" is not a substitute.
+- [ ] Verify the prompt is present, accurate, and points only to the next authorized work.
+- [ ] Update `PROJECT_STATE.md`, `TODO.md`, and `docs/CHATGPT_HANDOFF.md` when status, rules, or next actions change.
+- [ ] If interrupted, still provide a continuation prompt documenting the blocker and safe next step.
+
 ## Sprint 0 — Initialize Animated Story Studio <completed 2026-12-27>
 - [x] Inspect repository, default branch, initial commit and root.
 - [x] Create README.md, PROJECT_STATE.md, TODO.md and ROADMAP.md.
@@ -25,3 +32,4 @@
 - [ ] Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md after meaningful work.
 - [ ] Store durable findings and official evidence in docs/RESEARCH.md or story rights records.
 - [ ] Never invent tool capability, credit, pricing or permission claims.
+- [ ] Before sending the final response, confirm that a ready-to-copy next-session prompt is both committed in the repo and included in the response.
