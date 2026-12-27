@@ -1,16 +1,25 @@
 # Research and Tool Evidence Register
 
-Last reviewed: 2026-12-27. Prior-context snapshot only; connection status and plan details were not freshly tested during this bootstrap.
+Last reviewed: 2026-12-27. This file is the index and live account snapshot; detailed findings, official links and open gaps are in [SPRINT_1_RESEARCH.md](SPRINT_1_RESEARCH.md).
 
-| Tool | Reported status | Free-tier note from prior context | Unverified before use |
+## Live connected-account snapshot (2026-12-27)
+
+| Tool | Connected status | Current account/workspace state | Decision |
 |---|---|---|---|
-| Higgsfield | Reported connected | Limited free access; no guaranteed recurring monthly credits | Account access, exact credits/reset, models, watermark, resolution, commercial rights, region |
-| Runway | Reported connected | Previously stated 125 one-time credits and watermark; historical, not a current guarantee | Current plan/balance, model costs, watermark/export, commercial rights, reset |
-| HeyGen | Suggested, not confirmed connected | Free limits described as account-dependent | Connection, minutes, watermark, languages, voice rights, export/commercial terms |
-| DaVinci Resolve | Candidate editor, not connected | Free edition previously identified | Current feature differences, license, OS/hardware needs and export limits |
+| Higgsfield | Connected | Free plan, 10 credits; limited free-generation counters; eligible for MCP limited trial but no trial active | Not a general video generation budget. Watermark may appear; terms permit commercial use but allow model training on submitted content. Do not start trial without approval. |
+| Runway | Connected | Free plan, 0 credits in connected workspace | Not currently usable for generation. Official Free page describes 125 one-time credits generally, but live balance is zero. Free videos carry watermark. Commercial output use permitted by Runway. |
+| HeyGen | Connected | Free plan; 1 video, 1 Video Agent, 1 digital-twin allowance remaining; reset 2026-12-31T23:59:59Z | Free output restricted to personal/non-commercial use; exclude from monetized pilot. |
+| DaVinci Resolve | Not an account connection; candidate editor | Free edition supports up to 4K UHD/60fps for virtually all 8-bit formats | Hardware fit not verified; compare against PC specs before selecting. |
+| Blender | Candidate local software | Free software; 3D plus Grease Pencil 2D | Recommended core production tool; verify add-on/asset licenses individually. |
+| OpenToonz / Krita | Candidate local software | Dedicated 2D / frame-by-frame tools; free/open source | Use for hand-drawn or 2D scenes; asset licenses still separate. |
+| Kdenlive / Shotcut | Candidate local software | Free/open-source editing; commercial use of the software permitted by their licenses | Recommended editing options; user media rights remain separate. |
+| Roblox Studio | Candidate local software | Free Windows/Mac app with built-in rig animation | Best for Roblox-specific 3D; audit all game/Marketplace/IP assets. |
 
-Do not treat these as confirmed free production dependencies until checked against official current documentation and the user's actual account. Free access does not imply commercial permission.
+## Historical notes
+Prior bootstrap notes about Runway 125 credits and Higgsfield free access were not account-verified at that time. The 2026-12-27 connected-account checks now supersede those historical notes. Do not confuse published default free-plan allowances with the user's current workspace balance.
 
-Research: 2D/3D tradeoffs; style-specific workflows; generation quotas/watermarks/resolution/export/commercial terms; free editing/audio/captions/fonts/assets; current YouTube/Instagram rules; public-domain source vs modern translation/adaptation/asset rights.
+## Research method
+For each finding record exact claim, official URL, check date, account/region context, limitations, uncertainty and decision. Free access does not imply commercial permission. Recheck terms before each production/publishing batch.
 
-For every finding record exact claim, official URL, check date, account tier/region, limits/exceptions, uncertainty and decision (usable/test/excluded).
+## Sprint 1 report
+See [docs/SPRINT_1_RESEARCH.md](SPRINT_1_RESEARCH.md) for official terms, style pipeline comparisons, platform policies, story-source audit, ranked candidates, multilingual continuity and zero-budget pilot workflow.
