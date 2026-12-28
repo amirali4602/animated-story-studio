@@ -11,7 +11,7 @@ CURRENT LIVE STATE — 2026-12-28
 - PR #1 and PR #2 were merged by the owner.
 - PR #3 remains open, draft, unmerged: https://github.com/amirali4602/animated-story-studio/pull/3
 - PR #3 branch: research/sprint-01-zero-budget-mcp-gate.
-- Branch head before this prompt update: e0650afa81390efa0408e3371fa7690b2b5f81a6. Refresh actual head, changed paths, review state and Actions before reporting.
+- Branch head before this prompt update: cc7e2eec0958efacc0054f799f945f58193eda19. Refresh actual head, changed paths, review state and Actions before reporting.
 - GitHub Actions run #54 passed on earlier exact head 50ee3e7f65aadfc283e8d0b06bf1589b48d47827. It does NOT validate the newer pilot/storyboard commits. Verify CI against the exact current PR head.
 - PR #3 contains zero-budget provider evidence, owner decisions, pilot storyboard and separate prompt files.
 - Sprint 1 remains IN PROGRESS. Do not start Sprint 2 until acceptance gates pass.
