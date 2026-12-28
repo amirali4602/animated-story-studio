@@ -141,3 +141,65 @@
 ## Verification checkpoint — 2026-12-28
 - [x] Verify GitHub Actions run #141 passed on exact documentation commit `52b654c58a571456e932507e71c9f0d338bfa748` (required docs and handoff prompt job).
 - [ ] Re-run/verify exact-head Actions after any subsequent repository changes; do not rely on run #141 for a newer SHA.
+
+
+## Sprint 2 — Prompt library foundation (in progress, parallel with Sprint 1 gate)
+- [x] Define modular prompt composition, metadata, versioning and provider-neutral boundaries.
+- [x] Add six distinct 2D style prompts: anime-inspired, Roblox-inspired, stickman, cartoon, cinematic illustration and tactile cut-out.
+- [x] Add six distinct 3D style prompts: anime-inspired, block-world, stickman, cartoon, cinematic and clay stop-motion.
+- [x] Add production task prompts: character bible, environment bible, storyboard, shot generation, continuity review, audio plan, captions/localization and final QC.
+- [x] Add English, Persian and German editorial/localization prompts, including Persian RTL checks.
+- [x] Add prompt evaluation rubric and prompt-run record template.
+- [x] Add prompt indexes and update README / ROADMAP.
+- [ ] Add model-neutral provider adapter guidance without assuming model capabilities or prices.
+- [ ] Create repeatable prompt evaluation test cases using fixed fictional briefs; do not generate media or spend credits.
+- [ ] Create a prompt composition example for the approved Zal/Simurgh pilot using existing approved assets/prompts only; do not regenerate.
+- [ ] Review each style prompt for meaningful differences, missing variables and consistency.
+- [ ] Complete Sprint 2 acceptance review; keep draft PR #4 stacked on PR #3 until owner review.
+
+
+## Sprint 2 continuation — 2026-12-28
+- [x] Add provider-neutral adapter guidance; keep prices and model-specific parameters out of creative prompts.
+- [x] Add fixed text-only prompt evaluation cases across multiple 2D/3D styles and EN/FA/DE localization.
+- [x] Add composed Zal/Simurgh shot prompt examples for shots 05 and 06 without generating media.
+- [ ] Desk-review all prompt files for style differentiation, placeholder completeness, continuity and safety.
+- [ ] Verify Actions on the latest exact PR #4 head and refresh PR mergeability; keep draft and unmerged.
+
+
+## Latest sprint status refresh — 2026-12-28
+- [x] Start Sprint 2 prompt-library foundation on `feat/sprint-02-prompt-library-foundation`, stacked on PR #3.
+- [x] Create draft PR #4; keep it unmerged and owner-reviewable.
+- [x] Add provider-neutral adapter guidance, fixed prompt test cases and composed Zal/Simurgh shot 05/06 examples.
+- [ ] Verify exact-head PR and push Actions after the latest documentation status commit.
+- [ ] Desk-review prompt library for meaningful style differences, placeholder completeness and consistency.
+
+
+## Final verification checkpoint — 2026-12-28
+- Sprint 2 branch head before this final handoff sync: `304515ad4d507021ecca3f240f410c5097c20f35`.
+- GitHub Actions push run #198 passed on exact SHA `304515ad4d507021ecca3f240f410c5097c20f35`; pull_request run #199 for the same SHA was still queued at the last status check.
+- PR #4 is draft/open/unmerged and REST mergeability reports true; PR #3 is draft/open/unmerged and mergeable. No PR #4 reviews or inline review threads.
+- PR #4 currently changes 39 files. No media generation, paid credits, trial activation, publishing or merging occurred.
+
+## Sprint 2 prompt quality audit and workflow expansion — 2026-12-28
+- [x] Review all 12 2D/3D style prompts for meaningful visual differentiation and rights-safe wording.
+- [x] Review all production, localization, adapter, composition and run-record prompts for missing inputs and unclear output contracts.
+- [x] Add explicit input/output contracts to production prompts and EN/FA localization prompts.
+- [x] Add master creative brief workflow with canon/proposal/unknown separation and provenance requirements.
+- [x] Add reusable story-to-storyboard workflow with beat coverage and runtime accounting.
+- [x] Add storyboard-to-shot-package workflow with continuity handoffs and one-shot scope.
+- [x] Add 2D/3D animation blocking and motion-planning workflow.
+- [x] Add production readiness checklist covering provider entitlement, exact schema, full batch cost, rights and separate owner approvals.
+- [x] Expand text-only prompt evaluation cases to cover workflows and fail-closed production gating.
+- [ ] Add consistent output-contract sections to the remaining German localization and prompt-run record template.
+- [ ] Run the fixed text-only cases against all workflow files and record a desk-review scorecard.
+- [ ] Verify push and pull_request Actions on the new exact PR #4 head after all changes.
+- [ ] Complete Sprint 2 acceptance review; keep PR #4 draft/unmerged and do not merge either PR without explicit owner approval.
+
+## Sprint 2 desk-review completion — 2026-12-28
+- [x] Add `docs/PROMPT_LIBRARY_DESK_REVIEW.md` with text-only scores and findings for style, production, localization, workflows, adapter guidance and run record.
+- [x] Add explicit output contracts and bump all 12 style prompt versions to 1.1.
+- [x] Distinguish 2D paper/card cut-out from 3D clay miniature construction and avoid implying editable rigs or deterministic provider controls.
+- [x] Add explicit EN/FA/DE localization output contracts and owner-readable QA requirements.
+- [ ] Complete owner acceptance review of Sprint 2; no merge without explicit approval.
+- [ ] Verify push and pull_request Actions on the final exact PR #4 SHA after the final handoff commit.
+- [ ] Keep Sprint 1 production gated until full commercial-use USD 0 MCP generation and multi-shot cloud assembly are verified.

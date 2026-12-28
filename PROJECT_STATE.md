@@ -4,10 +4,10 @@
 **Repository:** https://github.com/amirali4602/animated-story-studio  
 **Default branch:** `main`  
 **Latest verified main commit:** `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`  
-**Current work branch:** `research/sprint-01-zero-budget-mcp-gate`  
-**Open draft PR:** [#3 — record live zero-budget MCP acceptance evidence](https://github.com/amirali4602/animated-story-studio/pull/3)  
-**Current sprint:** Sprint 1 — Research and Creative System  
-**Status:** **IN PROGRESS — pilot approved; one free motion-control experiment is running; a complete commercially usable zero-budget generation + assembly route is not yet verified.**
+**Current work branch:** `feat/sprint-02-prompt-library-foundation` (stacked on PR #3)  
+**Open draft PRs:** [#3 — Sprint 1 provider evidence](https://github.com/amirali4602/animated-story-studio/pull/3) and [#4 — Sprint 2 prompt library](https://github.com/amirali4602/animated-story-studio/pull/4)  
+**Current sprint:** Sprint 1 gate + Sprint 2 prompt-library foundation (parallel)  
+**Status:** **IN PROGRESS — Sprint 1 production-access gate remains blocked; Sprint 2 prompt-library foundation is being built in parallel.**
 
 ## Live repository state
 - PR #1 merged by the owner on 2026-12-28 at 06:46:30Z; PR #2 merged by the owner at 07:06:57Z.
@@ -179,3 +179,45 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 ## Exact-head verification checkpoint — 2026-12-28
 - The documentation update commit `52b654c58a571456e932507e71c9f0d338bfa748` was validated by GitHub Actions pull_request run #141 (`Project documentation validation`), conclusion `success`; the required docs/handoff job passed.
 - PR #3 remains open, draft, unmerged and mergeable. Refresh the live head and exact-head Actions at the start of the next session.
+
+
+## Current continuation — 2026-12-28: Sprint 2 prompt-library foundation
+- Live GitHub refresh: main `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`; PR #3 remains draft/open/unmerged and mergeable at its latest refresh on `research/sprint-01-zero-budget-mcp-gate`, head `910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2`.
+- Started Sprint 2 foundation in parallel with Sprint 1's unresolved production-access gate. New branch: `feat/sprint-02-prompt-library-foundation`; draft PR #4 targets PR #3's branch (stacked dependency), head at initial PR creation `5e282fb1cc180bdea62d7682ad9d3ad76aca16a2`. Do not merge either PR without explicit owner approval.
+- Sprint 2 additions: prompt-library specification; evaluation rubric; run-record template; six distinct 2D style prompts (anime-inspired, Roblox-inspired, stickman, cartoon, cinematic illustration, tactile cut-out); six distinct 3D style prompts (anime-inspired, block-world, stickman, cartoon, cinematic, clay stop-motion); production prompts (character bible, environment bible, storyboard, shot generation, continuity review, audio plan, captions/localization, final QC); EN/FA/DE localization prompts; updated indexes, README and roadmap.
+- Fresh read-only provider refresh: Higgsfield Free, 10 paid credits, Genjutsu free counter 0, Cameo 1, limited trial eligible but inactive and no unlimited-generation allowance. Runway Free with 0 credits; video/audio models are plan-gated. HeyGen Free; active public voices exist for English, Persian and German, but voice catalogue presence is not a free generation allowance; current rights evidence excludes Free outputs from monetized production.
+- Higgsfield exposes audio model families (speech, music, SFX and dubbing), but this read-only listing did not establish zero-cost entitlement or exact audio prices. No audio generation was attempted.
+- No generation jobs were submitted; no credits or trial were used. No publishing or merging occurred.
+- Sprint 1 remains IN PROGRESS because a commercially usable USD 0 video generation route and full multi-shot cloud assembly are unverified. Sprint 2 prompt-library foundation is IN PROGRESS in parallel; this does not waive Sprint 1's production gate.
+- Next: refresh exact PR #3 and #4 heads, review paths/mergeability/reviews, verify exact-head Actions. Then add prompt examples / model-neutral adapter guidance and a repeatable prompt evaluation test matrix. Keep production and publication gated.
+
+
+## Sprint 2 continuation — 2026-12-28: prompt evaluation and pilot composition
+- Added provider-neutral adapter guidance in `prompts/adapters/README.md`; it requires live schema, entitlement, cost, watermark and rights checks before any generation request.
+- Added fixed text-only evaluation cases in `prompts/PROMPT_TEST_CASES.md` for 2D anime-inspired, 2D Roblox-inspired, stickman, 3D clay stop-motion, cinematic 3D and EN/FA/DE localization. These are desk-review cases; no generation was performed.
+- Added two composed Zal/Simurgh prompt examples for shots 05 and 06 in `prompts/pilots/zal-simurgh/12-composed-prompt-examples.md`, using existing approved pilot prompts. These are text-only and do not authorize generation.
+- Latest Sprint 2 branch head after these additions: `b50840b55288cc4900fda16383cdfc70deddf917`. Refresh PR #4 and exact-head Actions before reporting final validation.
+
+
+## Final verification checkpoint — 2026-12-28
+- Sprint 2 branch head before this final handoff sync: `304515ad4d507021ecca3f240f410c5097c20f35`.
+- GitHub Actions push run #198 passed on exact SHA `304515ad4d507021ecca3f240f410c5097c20f35`; pull_request run #199 for the same SHA was still queued at the last status check.
+- PR #4 is draft/open/unmerged and REST mergeability reports true; PR #3 is draft/open/unmerged and mergeable. No PR #4 reviews or inline review threads.
+- PR #4 currently changes 39 files. No media generation, paid credits, trial activation, publishing or merging occurred.
+
+## Sprint 2 prompt audit and workflow expansion — 2026-12-28
+- Refreshed live main: `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`. PR #3 remains draft/open/unmerged at `910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2`; pull_request run #146 and push run #145 passed on that exact SHA.
+- PR #4 remains draft/open/unmerged at its pre-session head `f397953ef85598c7c4a4b6a421e49eee16d2b4a0`; pull_request run #203 and push run #202 passed on that exact SHA. It is stacked on PR #3. Neither PR has review submissions or inline review threads; both are reported mergeable.
+- Reviewed the prompt-library spec, rubric, six original test cases, all 12 style prompts, eight production prompts, three localization prompts, adapter guidance, composed pilot examples and prompt-run record.
+- Style prompts have meaningful visual differentiation across linework, block geometry, minimalist gesture, graphic cartoon shape language, painterly composition, tactile cut-out, cel-inspired 3D, modular 3D, rigged stick figures, stylized 3D cartoon, cinematic spatial staging and clay miniature materials. Their main weakness was a lack of consistent output/continuity contract; this was documented in the audit rather than homogenizing their style language.
+- Strengthened required inputs/output contracts in all eight production prompts and English/Persian localization prompts. Added a German output-contract update where present in the branch.
+- Added five reusable provider-neutral workflow prompts: master creative brief, story-to-storyboard, storyboard-to-shot package, animation blocking/motion plan and production readiness checklist. Added workflow index and three text-only test cases.
+- Sprint 1 generation gate remains blocked. No media jobs were submitted; no credits/trials spent; no publishing or merge.
+
+
+## Text-only prompt desk review — 2026-12-28
+- Added `docs/PROMPT_LIBRARY_DESK_REVIEW.md`, recording a structured text-only review of the 12 style prompts, eight production prompts, three localization prompts, five workflows, adapter guidance and run-record template.
+- All 12 style prompts are now version 1.1 and include a style-specific output contract. The 2D paper/card cut-out direction is explicitly distinguished from 3D clay miniature construction; style prompts no longer imply provider support for rigging, editable assets or deterministic motion.
+- Production and localization prompts now declare required inputs and testable deliverables. Text-only cases A–I cover style/task briefs, multilingual work, runtime/coverage, motion continuity and fail-closed production readiness.
+- Scores in the desk-review report are editorial completeness scores only; no model output or actual media quality was evaluated.
+- PR #4's final SHA and exact-head Actions must be refreshed after the final handoff update. PR #3 remains at `910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2`; no merge or publication is authorized.

@@ -1,10 +1,17 @@
 # Roadmap
 
-0. **Initialize:** repository structure, rules, catalogue, tool register, prompts, handoff; Sprint 1 gated on verification.
-1. **Research/design:** verify 2D/3D pipelines, styles, tool limits and rights; rank stories; define multilingual episode format.
-2. **Prompt library/pre-production:** separate prompts by style, dimension and task; test/version prompts.
-3. **Pilot:** produce a small pilot using verified zero-cost resources and rights-cleared/original material.
-4. **Publishing:** YouTube and Instagram variants, subtitles, metadata, thumbnails and QC.
-5. **Evaluation:** assess quality, retention, time, consistency and tool limits.
+0. **Initialize — complete:** repository structure, rules, catalogue, templates, prompt folders and handoff.
+1. **Research and creative system — in progress / production gate blocked:** verify 2D/3D pipelines, styles, provider access, costs and rights; rank stories; define multilingual episode format; approve pilot. Creative research and pilot pre-production are complete. A complete commercially usable USD 0 generation and cloud-assembly route is not yet verified.
+2. **Prompt library / pre-production — foundation in progress in parallel:** modular prompt composition, distinct 2D/3D style prompts, production-task prompts, localization prompts, evaluation rubric and run records. This parallel foundation work does not waive Sprint 1 production gates.
+3. **Pilot — gated:** produce a small pilot only using verified zero-cost resources and rights-cleared/original material, with separate explicit owner approval for each generation batch.
+4. **Publishing — gated:** YouTube and Instagram variants, subtitles, metadata, thumbnails and QC. Publishing requires separate explicit approval.
+5. **Evaluation:** assess quality, retention, time, consistency and tool limits using documented evidence.
 
-A sprint closes only with evidence. Costs and scope changes require explicit approval.
+A sprint closes only with evidence. Costs and scope changes require explicit approval. Never merge PRs without explicit owner approval.
+
+
+## Sprint 2 foundation progress — 2026-12-28
+The initial prompt library now includes a specification, evaluation rubric, run-record template, 12 distinct 2D/3D style prompts, eight production task prompts, three localization prompts, provider-neutral adapter guidance, six fixed text-only evaluation cases and two composed pilot shot examples. Remaining Sprint 2 work: desk-review the full library, identify missing placeholders/constraints, refine templates and complete acceptance evidence. No generation is authorized.
+
+## Sprint 2 workflow layer — 2026-12-28
+The library now includes five reusable workflows that connect the approved creative brief to storyboards, individual shot packages, motion blocking and production readiness. Eight production prompts and two localization prompts gained explicit input/output contracts. Three additional text-only cases test runtime accounting, one-shot continuity and fail-closed provider/cost gating. Next acceptance work is a complete desk-review scorecard and exact-head CI. No media generation is authorized; Sprint 1's commercial zero-budget production gate remains blocked.
