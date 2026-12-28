@@ -35,9 +35,18 @@ Summarize changes, exact commit/PR, verification, limitations, sprint gate and n
 - The owner selected “every age.” Treat the creative target as a family-friendly general audience, not specifically child-directed by default. Before upload, assess the finished content against YouTube's current Made for Kids factors; do not assume animation/all-ages automatically means or excludes Made for Kids.
 - The owner approved the first pilot: Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose, original 2.5D storybook/cut-out direction.
 - The owner explicitly authorized use of suitable included Higgsfield feature-specific free attempts. One Genjutsu motion-control attempt has been submitted. Do not spend paid credits or start the limited trial.
-- Live Higgsfield state after submission: 10 paid credits remain; Genjutsu/motion-control free counter is 0; Cameo counter remains 1; limited trial inactive.
-- Genjutsu job 22493e61-f7a7-4d15-81d3-299b02317c8f was last observed in_progress. Poll this exact job; do not resubmit.
+- Live Higgsfield state: Free plan, 10 paid credits; Genjutsu/motion-control free counter 0; Cameo counter 1; limited trial eligible but inactive; no general free video allowance.
+- Genjutsu job 22493e61-f7a7-4d15-81d3-299b02317c8f completed successfully: 7-second 1280×720 MP4, 0 paid credits. Result media ID f8663287-acd4-43cd-b99e-3cdcf838630f. Do not resubmit.
 - Cameo's current model description requires a video with people and photos of consenting people, so it is not appropriate for the Simurgh bird shot. Preserve that attempt for a separate approved use case.
 - The owner has not created a YouTube channel yet; country selection is not a blocker for creative development. Choose it truthfully during setup and check YouTube Studio eligibility later. Instagram residence/account country remains to be confirmed.
 - Pilot script/storyboard: stories/pilots/zal-simurgh/EPISODE_001.md. Reusable style, character and eight shot prompts: prompts/pilots/zal-simurgh/.
 - The first Genjutsu experiment uses a historical public-domain-mark Simurgh miniature only as a temporary test reference, not final pilot artwork, plus John Samuel's CC BY-SA 4.0 Flying Birds clip. Keep attribution and ShareAlike obligations if distributing a derivative. Final character/environment assets must be original.
+
+
+## Provider and experiment refresh — 2026-12-28
+- Genjutsu job completed; the 7-second 1280×720 result was displayed. Owner quality assessment is still required.
+- Higgsfield Free balance: 10 paid credits, Genjutsu/motion-control free counter 0, Cameo free counter 1, limited trial eligible but inactive. No general free video generation counter; do not spend credits or start trial.
+- Runway workspace rechecked: authenticated, fresh model availability; no video models available. All listed video generation models require a higher plan (Standard) in this workspace.
+- HeyGen account rechecked: Free plan; 1 regular video, 1 Video Agent video and 1 digital-twin allowance remaining, reset 2026-12-31 UTC. Existing project evidence says Free output is non-commercial; do not use for monetized pilot unless current terms establish otherwise.
+- Higgsfield Editing Room cloud renderer completed a single-clip MP4 test. Multi-shot episode, narration, captions and localization remain unverified.
+- Latest PR head at this refresh: cb8d2ec0fc72aa7e5a8dfb9a58b55f4ccce7d047. No Actions runs were returned for that SHA on push or pull_request; do not report CI success for it.
