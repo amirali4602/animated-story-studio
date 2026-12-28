@@ -9,7 +9,7 @@ Last reviewed: 2026-12-28. Detailed findings, official links and open gaps are i
 - **YouTube:** Germany is listed for the expanded YPP, but the owner's actual channel country and account/payment eligibility are not known. No account-specific eligibility claim is made.
 - **Instagram:** monetization requires residence in an eligible country for the specific product and an established compliant account; the actual account's Professional Dashboard remains authoritative.
 - **Audience:** pilot classification remains undecided (general audience vs child-directed).
-- **GitHub CI:** a standard-library Python documentation-integrity workflow is being added; no CI result is claimed until it runs against the exact PR head.
+- **GitHub CI:** a standard-library Python documentation-integrity workflow is present in PR #2 and active; GitHub has returned no run or status for the current PR head, so no CI result is claimed.
 
 ## Live connected-account snapshot (2026-12-27)
 
