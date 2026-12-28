@@ -18,8 +18,8 @@
 - [x] Cross-check Zal's birth/rescue/reunion narrative against the Persian Shahnameh and historical Atkinson scan; correct edition metadata (1892 scan, not 1900) and create conditional rights record.
 - [x] Replace the local animation-tool assumption with an AI-first cloud workflow using ChatGPT-connected MCP providers; document current account and model limits.
 - [ ] Confirm actual YouTube channel country and Instagram professional-account country/residence; inspect in-account eligibility.
-- [ ] Confirm audience classification (general audience vs child-directed).
-- [ ] Obtain explicit owner approval of the Zal and Simurgh story and 2.5D visual direction.
+- [x] Confirm audience direction: general audience / family-friendly for every age; not specifically child-directed by default.
+- [x] Obtain explicit owner approval of the Zal and Simurgh story and 2.5D visual direction (2026-12-28).
 - [x] GitHub Actions documentation-integrity check passed on exact final pre-handoff commit `bb2fae078fdfd427cda228f9cdc892a7f50d5fa4` (run #32); recheck the final head after the handoff update in this commit.
 - [ ] Verify a commercially usable, zero-budget MCP video-generation route and cloud editing/assembly path; do not use local animation software as a required fallback.
 - [ ] Complete Sprint 1 acceptance review before starting Sprint 2.
@@ -42,4 +42,18 @@
 - [ ] Owner confirms YouTube channel country and Instagram residence/account country; inspect in-account status.
 - [ ] Owner chooses general-audience vs child-directed classification.
 - [ ] Owner approves/declines Zal and the Simurgh pilot and proposed 2.5D storybook direction.
-- [ ] Do not spend remaining credits, consume feature-specific free attempts, or activate Higgsfield's eligible limited trial without explicit approval.
+- [x] Owner explicitly approved use of suitable feature-specific free attempts; one Genjutsu motion-control attempt submitted. No paid credits spent and no trial started. Cameo remains unused because its human-photo replacement workflow is not suitable for this bird shot.
+
+
+## Owner decisions and Zal pilot pre-production — 2026-12-28
+- [x] Confirm the pilot: Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose, original 2.5D storybook/cut-out direction.
+- [x] Confirm broad audience direction: family-friendly general audience / every age, not specifically child-directed by default.
+- [x] Create original English narration draft and eight-shot storyboard in stories/pilots/zal-simurgh/EPISODE_001.md.
+- [x] Create separate reusable style, character and per-shot prompts in prompts/pilots/zal-simurgh/.
+- [x] Use the owner-authorized included free Genjutsu attempt for a motion-transfer proof of concept; job 22493e61-f7a7-4d15-81d3-299b02317c8f.
+- [ ] Wait for Genjutsu job completion and review the result for motion fidelity, visual artifacts, output rights and usefulness.
+- [ ] Determine a no-cost, commercially usable generation route for the remaining shots and test cloud assembly using authorized episode clips.
+- [ ] Confirm Instagram residence/account country and later verify actual YouTube channel country and in-account eligibility after channel creation.
+- [ ] Reassess YouTube Made for Kids classification against the actual finished video before upload.
+- [ ] Keep the unused Cameo attempt unless a separate suitable workflow and consenting/owner-authorized human photo use case are approved.
+- [ ] Do not spend the remaining 10 paid Higgsfield credits or activate the eligible limited trial without explicit approval.
