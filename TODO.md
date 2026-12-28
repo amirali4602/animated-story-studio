@@ -113,3 +113,14 @@
 ## Final exact-head validation — 2026-12-28
 - [x] GitHub Actions push run #122 passed on exact PR head `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`.
 - [x] GitHub Actions pull_request run #123 passed on exact PR head `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`.
+
+
+## Live continuation refresh — 2026-12-28
+- [x] Refresh PR #3 state: open, draft, mergeable, unmerged; branch head `efdba524bfc90ba0e7da087cd86fb9a3233ce278`.
+- [x] Verify exact-head GitHub Actions: push run #126 and pull_request run #127 both succeeded on the exact head above.
+- [x] Recheck PR reviews and inline threads: none present.
+- [x] Record owner visual acceptance of the silent Genjutsu proof of concept; narration/music/SFX remain outstanding. Do not regenerate.
+- [ ] Owner connects Coverr remote MCP at https://mcp.coverr.co/mcp using their own credentials; no Coverr tools are currently exposed in this workspace.
+- [ ] After connection, perform read-only account, model, price, export/watermark and model-specific rights checks. No generation until zero cost and commercial permissions are verified.
+- [ ] Validate cloud audio, multi-shot assembly, subtitles/localization and final MP4 export.
+- [ ] Keep PR #3 draft/unmerged; never merge or publish without explicit approval.
