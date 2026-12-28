@@ -53,7 +53,7 @@ PLATFORM NOTES
 - Instagram monetization requires residence in an eligible country and compliance with account/content policies. Check Professional Dashboard / Meta Business Suite.
 - Avoid repetitive, high-volume template content with little individual creative/editorial contribution. Disclose realistic AI-generated content when required by platform rules.
 
-PERMANENT PROJECT CONSTRAINTS
+PERMANENT CONSTRAINTS
 - Support 2D and 3D, including anime-inspired, Roblox, stickman, cartoon, cinematic and clay/stop-motion styles.
 - Platforms: YouTube and Instagram. Languages: English, Persian and German.
 - Keep every reusable prompt in a separate file.
@@ -62,4 +62,7 @@ PERMANENT PROJECT CONSTRAINTS
 - Every work session must update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; update docs/CHATGPT_HANDOFF.md whenever rules change.
 - Verify exact final commit and changed paths; verify Actions against the exact tested SHA.
 - Final response must include a complete ready-to-copy next-session prompt, not just a summary or offer to continue.
+
+MANDATORY END-OF-SESSION DELIVERABLE
+Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md. Update docs/CHATGPT_HANDOFF.md whenever rules change. Verify exact final commit and changed paths; verify Actions against the exact tested SHA. Include the complete ready-to-copy continuation prompt in the final response.
 ```
