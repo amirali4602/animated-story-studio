@@ -1,7 +1,7 @@
 # 3D Style Prompt — Original Anime-Inspired 3D
 
 **ID:** STYLE-3D-ANIME-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Stylized 3D character and story scenes.
 
 ## Inputs
@@ -20,3 +20,6 @@ Do not reproduce named anime characters, franchise costumes, studio-specific sig
 
 ## Review
 Check model identity, rig plausibility, silhouette, material consistency and whether the lighting supports the graphic style.
+
+## Output contract
+Return one original stylized 3D frame or one clearly bounded shot in [ASPECT_RATIO]. Preserve volume, facial landmarks, designed hair clumps and controlled cel-inspired shading. Do not imply that the output includes an editable rig or reusable 3D asset unless the selected tool schema confirms it. Define motion separately.
