@@ -1,7 +1,7 @@
 # 2D Style Prompt — Tactile Paper and Clay Cut-Out
 
 **ID:** STYLE-2D-CUTOUT-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Tactile storybook scenes and layered cut-out animation.
 
 ## Inputs
@@ -20,3 +20,6 @@ Avoid copying a specific book or artist, plastic-looking gloss, melting shapes, 
 
 ## Review
 Check material consistency, layer order, stable silhouette, gentle motion potential and tactile rather than synthetic appearance.
+
+## Output contract
+Return one original layered 2D cut-out frame or one clearly bounded shot in [ASPECT_RATIO]. Make paper/card edges, layer order, material grain and contact shadows legible. This is a 2D layered construction, not a 3D clay model; describe parallax and holds separately from the still style.
