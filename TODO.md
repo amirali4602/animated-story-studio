@@ -203,3 +203,11 @@
 - [ ] Complete owner acceptance review of Sprint 2; no merge without explicit approval.
 - [ ] Verify push and pull_request Actions on the final exact PR #4 SHA after the final handoff commit.
 - [ ] Keep Sprint 1 production gated until full commercial-use USD 0 MCP generation and multi-shot cloud assembly are verified.
+
+## Post-merge status — 2026-12-28
+- [x] Owner approved and PR #3 was merged to main (`cb8d10421c489086abf1bd4f1d4a0d3a8b62e357`).
+- [x] PR #4 was retargeted to main and merged (`c60ff3cb07252436cfef1525fbde464ab9765023`).
+- [x] Push and pull_request Actions passed on PR #3 exact head `910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2`.
+- [x] Push and pull_request Actions passed on PR #4 exact head `0d4b235691f31ee61665586198814028eefabb48`.
+- [ ] Verify post-merge main Actions on the latest final main SHA.
+- [ ] Start Sprint 3 provider-independent production pipeline planning; retain the Sprint 1 generation gate until complete USD 0 commercial-use evidence and multi-shot cloud assembly are verified.
