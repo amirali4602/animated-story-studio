@@ -13,10 +13,10 @@ CURRENT LIVE STATE (2026-12-28)
 - Last branch listing: main, research/sprint-01-acceptance-evidence, research/sprint-01-creative-system.
 - No open issues were returned.
 - Sprint 1 — Research and Creative System — remains IN PROGRESS. Do not begin Sprint 2 until acceptance gates pass.
-- A research branch/PR for this session may be open; refresh live PR/branch state before doing anything.
+- PR #3 is the current draft: https://github.com/amirali4602/animated-story-studio/pull/3, branch `research/sprint-01-zero-budget-mcp-gate`. The last observed head before the final state/prompt sync was `b04b7e86a4b8380c9ef80b4d7bfbb4480be615eb`; refresh its actual latest head, checks and review state.
 
 MANDATORY FIRST ACTIONS
-1. Refresh live GitHub main SHA/tree, all branches, open PRs/issues, recent commits and Actions.
+1. Refresh live GitHub main SHA/tree, all branches, open PRs/issues, recent commits and Actions. PR #3 Actions run #46 was queued on `b04b7e86a4b8380c9ef80b4d7bfbb4480be615eb`; verify the latest run against the exact current PR head.
 2. Inspect any open PR's exact head SHA, diff, changed paths, reviews, checks and mergeability. Never merge without explicit owner approval.
 3. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/PROJECT_CONTEXT.md, docs/RESEARCH.md, docs/SPRINT_1_RESEARCH.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CONTENT_POLICY.md, docs/WORKFLOW.md, docs/CHATGPT_HANDOFF.md, stories/sources/zal-simurgh-rights.md and this prompt.
 4. Recheck live MCP provider accounts, current credit balances, model availability, commercial terms and cloud assembly capability before proposing any generation.
