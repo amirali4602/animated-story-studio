@@ -4,10 +4,10 @@
 **Repository:** https://github.com/amirali4602/animated-story-studio  
 **Default branch:** `main`  
 **Latest verified main commit:** `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`  
-**Current work branch:** `research/sprint-01-zero-budget-mcp-gate`  
-**Open draft PR:** [#3 — record live zero-budget MCP acceptance evidence](https://github.com/amirali4602/animated-story-studio/pull/3)  
-**Current sprint:** Sprint 1 — Research and Creative System  
-**Status:** **IN PROGRESS — pilot approved; one free motion-control experiment is running; a complete commercially usable zero-budget generation + assembly route is not yet verified.**
+**Current work branch:** `feat/sprint-02-prompt-library-foundation` (stacked on PR #3)  
+**Open draft PRs:** [#3 — Sprint 1 provider evidence](https://github.com/amirali4602/animated-story-studio/pull/3) and [#4 — Sprint 2 prompt library](https://github.com/amirali4602/animated-story-studio/pull/4)  
+**Current sprint:** Sprint 1 gate + Sprint 2 prompt-library foundation (parallel)  
+**Status:** **IN PROGRESS — Sprint 1 production-access gate remains blocked; Sprint 2 prompt-library foundation is being built in parallel.**
 
 ## Live repository state
 - PR #1 merged by the owner on 2026-12-28 at 06:46:30Z; PR #2 merged by the owner at 07:06:57Z.
