@@ -13,7 +13,7 @@
 - PR #1 merged by the owner on 2026-12-28 at 06:46:30Z; PR #2 merged by the owner at 07:06:57Z.
 - Current `main` baseline: `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`; post-merge documentation validation run #38 passed on that exact SHA.
 - Current work: draft PR #3, [live zero-budget MCP acceptance evidence](https://github.com/amirali4602/animated-story-studio/pull/3), branch `research/sprint-01-zero-budget-mcp-gate`.
-- Last verified PR #3 head before this state/handoff refresh: `bfc3066404e6dfa5dfd16e79bdbeb03e1ff1b471`; GitHub Actions run #51 completed successfully on that exact SHA. Refresh the actual current head and check its workflow result before reporting success.
+- PR #3 head at the latest refresh: `0b2e1060e3a43c59fe72e5c0dbbbf0f5c75ac666`. Actions run #54 passed on the older exact SHA `50ee3e7f65aadfc283e8d0b06bf1589b48d47827`; the newer storyboard/prompt commits require their own exact-head validation.
 - PR #3 changes five files: `PROJECT_STATE.md`, `TODO.md`, `docs/AI_GENERATION_ARCHITECTURE.md`, `docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md`, and `prompts/NEXT_STEP.md`.
 - Branches observed: `main`, `research/sprint-01-acceptance-evidence`, `research/sprint-01-creative-system`, and `research/sprint-01-zero-budget-mcp-gate`.
 - No open issues were returned. PR #3 remains a draft and must not be merged without explicit owner approval.
@@ -84,3 +84,16 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Genjutsu job 22493e61-f7a7-4d15-81d3-299b02317c8f was last observed in_progress. Free motion-control counter is now 0; Cameo counter remains 1; paid credit balance remains 10; limited trial remains inactive.
 - Cameo is not suitable for this bird shot because its current model description requires a video with people to replace and photos of consenting people. Do not spend that attempt without a separate approved use case.
 - No paid generation, trial activation, or publishing occurred. Keep Sprint 1 open until the test is reviewed and a commercially usable zero-budget route for remaining shots and cloud assembly is verified.
+
+
+## Latest session update — owner decisions and pilot experiment
+- Current PR #3 head before the final handoff prompt commit: 0b2e1060e3a43c59fe72e5c0dbbbf0f5c75ac666. PR #3 remains open, draft and unmerged.
+- Owner confirmed family-friendly general audience / every age, approved the Zal and the Simurgh 60–90 second vertical 9:16 original-prose 2.5D storybook pilot, and authorized suitable existing feature-specific free attempts.
+- No YouTube channel exists yet; channel country selection can wait until setup. Instagram residence/account country remains unconfirmed.
+- Added original narration and eight-shot storyboard in stories/pilots/zal-simurgh/EPISODE_001.md, plus separate style, character, eight shot and experiment prompt files under prompts/pilots/zal-simurgh/.
+- One Higgsfield Genjutsu motion-control free attempt was submitted: job 22493e61-f7a7-4d15-81d3-299b02317c8f. Last observed in_progress. Do not resubmit.
+- Higgsfield balance after submission: 10 paid credits; Genjutsu free counter 0; Cameo counter 1; limited trial inactive. No paid credits spent.
+- Cameo was preserved because its current model description requires a people-containing video and consenting people's photos; it is not appropriate for the Simurgh bird shot.
+- Test references: historical Shah Tahmasp Simurgh miniature (Public Domain Mark) as a temporary test reference only; John Samuel's Flying Birds clip (CC BY-SA 4.0) as driving motion. Preserve attribution/ShareAlike obligations if distributing a derivative. Final pilot assets must be original.
+- Run #54 success is tied to older SHA 50ee3e7f65aadfc283e8d0b06bf1589b48d47827 only; verify Actions for the latest branch head before claiming CI success.
+- Sprint 1 remains IN PROGRESS; review the test and verify a full zero-budget commercial generation plus cloud-assembly route before full production.
