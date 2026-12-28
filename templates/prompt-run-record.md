@@ -20,3 +20,15 @@
 - Notes and next iteration:
 
 Never record credentials, tokens, private URLs with embedded access signatures or other secrets.
+
+## Approval and evidence gates
+- Owner generation-batch approval reference (shot IDs, quantity, provider and settings):
+- Zero-cost evidence for complete batch, retries, audio, upscaling, storage and export:
+- Commercial-use / attribution evidence:
+- Watermark and export verification:
+- Publishing approval reference (separate; leave blank until granted):
+- Generation submitted? (no by default):
+- If submitted, exact submitted request and timestamp:
+- Final owner decision and date:
+
+A blank or UNKNOWN cost, rights or approval field means do not submit. Never record credentials, tokens, signed private URLs or other secrets.
