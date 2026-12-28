@@ -7,7 +7,7 @@ on:
       - "scripts/**"
       - ".github/workflows/**"
   push:
-    branches: [main]
+    branches: ["**"]
     paths:
       - "**/*.md"
       - "scripts/**"
