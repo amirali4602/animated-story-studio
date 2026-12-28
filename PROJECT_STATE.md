@@ -5,6 +5,7 @@
 **Default branch:** `main`  
 **Latest verified main commit at session start:** `9789b514fa6b2dd10a003d16c56a45c7f3419ebb`  
 **Current work branch:** `research/sprint-01-acceptance-evidence`  
+**Open draft PR:** [#2 — verify Zal source and add project documentation CI](https://github.com/amirali4602/animated-story-studio/pull/2)  
 **Current sprint:** Sprint 1 — Research and Creative System  
 **Status:** **IN PROGRESS — PR #1 merged; source cross-check completed; hardware, account-country and audience gates remain open.**
 
@@ -13,7 +14,7 @@
 - Merge commit: `9789b514fa6b2dd10a003d16c56a45c7f3419ebb`.
 - Branches observed: `main`, `research/sprint-01-creative-system`, and the current evidence branch.
 - No open issues were returned.
-- No GitHub Actions workflow runs or commit statuses were returned for the merge commit. The repository did not have a `.github` directory at the start of this session; a documentation-integrity workflow is being added in this branch. No tests are claimed as passed.
+- No GitHub Actions workflow runs or commit statuses were returned for the PR #2 head at the first check. This branch adds an active documentation-integrity workflow configured for pull requests and pushes to any branch. The workflow run must be verified against the final PR head before tests are claimed as passed.
 - PR #1 changed seven files and was merged by the owner. Its source branch remains visible.
 
 ## Project decisions and permanent constraints
@@ -42,7 +43,7 @@
 - [ ] Compare current DaVinci Resolve requirements with actual PC specifications; ask owner for OS, CPU, RAM, GPU/VRAM and free storage if needed.
 - [ ] Verify actual YouTube channel country and Instagram professional-account country/residence and in-account monetization eligibility.
 - [ ] Confirm intended audience classification and owner approval of pilot story/style.
-- [ ] Run and verify the new documentation-integrity GitHub Actions workflow against the exact PR head.
+- [ ] Verify the documentation-integrity GitHub Actions run against the exact final PR head.
 - [ ] Complete Sprint 1 acceptance review before beginning the prompt-library sprint.
 
 ## End-of-session handoff
