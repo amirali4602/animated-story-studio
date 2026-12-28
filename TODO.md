@@ -156,3 +156,11 @@
 - [ ] Create a prompt composition example for the approved Zal/Simurgh pilot using existing approved assets/prompts only; do not regenerate.
 - [ ] Review each style prompt for meaningful differences, missing variables and consistency.
 - [ ] Complete Sprint 2 acceptance review; keep draft PR #4 stacked on PR #3 until owner review.
+
+
+## Sprint 2 continuation — 2026-12-28
+- [x] Add provider-neutral adapter guidance; keep prices and model-specific parameters out of creative prompts.
+- [x] Add fixed text-only prompt evaluation cases across multiple 2D/3D styles and EN/FA/DE localization.
+- [x] Add composed Zal/Simurgh shot prompt examples for shots 05 and 06 without generating media.
+- [ ] Desk-review all prompt files for style differentiation, placeholder completeness, continuity and safety.
+- [ ] Verify Actions on the latest exact PR #4 head and refresh PR mergeability; keep draft and unmerged.
