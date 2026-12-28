@@ -151,3 +151,12 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Last fully verified PR head before this state-only note: `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`; GitHub Actions push run #122 and pull_request run #123 both passed on that exact SHA.
 - The current branch includes this final state note and a TODO update after that check; refresh Actions for the newest branch head before reporting tests for it.
 - PR #3 remains open, draft and unmerged. It is mergeable at last refresh. No reviews or inline review threads. No merge or publishing occurred.
+
+
+## Live continuation refresh — 2026-12-28 (latest session)
+- Refreshed GitHub: main baseline remains `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`; PR #3 is open, draft, mergeable and unmerged on `research/sprint-01-zero-budget-mcp-gate` at exact head `efdba524bfc90ba0e7da087cd86fb9a3233ce278`.
+- Exact-head GitHub Actions are now verified: push run #126 (ID 52256330011) and pull_request run #127 (ID 52256340526) both completed successfully on `efdba524bfc90ba0e7da087cd86fb9a3233ce278`.
+- PR #3 has no submitted reviews and no inline review threads. No merge was performed.
+- Owner has visually accepted the Genjutsu Simurgh motion-transfer clip as a proof of concept. It is silent; narration/music/SFX remain separate. Do not regenerate or spend credits.
+- Coverr is still not connected in this ChatGPT workspace: no Coverr MCP tools are exposed in the connected tool inventory. Therefore its live account, models, per-generation cost, exports and model-specific rights remain unverified. Next step requires owner to connect the remote MCP endpoint using their own credentials; never paste credentials into chat. No generation was started.
+- Sprint 1 remains IN PROGRESS. The previously proven cloud renderer covers one short clip only; full episode assembly/audio/captions/localization remain unverified. No paid credits, trial, publication or merge.
