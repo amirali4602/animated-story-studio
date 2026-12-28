@@ -145,3 +145,9 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 ## Final handoff refresh — 2026-12-28
 - `prompts/NEXT_STEP.md` was refreshed after the CI marker repair; TODO records the exact prior passing push run #111 on `7e1ddbb22739c61276ef0aced965c190b3d8e669` and pending validation for the newer handoff-only commit.
 - Current branch has subsequent documentation commits; refresh the exact PR head and Actions before reporting. PR #3 remains draft/unmerged; no merge was performed.
+
+
+## Final verification — 2026-12-28
+- Last fully verified PR head before this state-only note: `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`; GitHub Actions push run #122 and pull_request run #123 both passed on that exact SHA.
+- The current branch includes this final state note and a TODO update after that check; refresh Actions for the newest branch head before reporting tests for it.
+- PR #3 remains open, draft and unmerged. It is mergeable at last refresh. No reviews or inline review threads. No merge or publishing occurred.
