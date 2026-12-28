@@ -103,3 +103,24 @@ See [Sprint 1 Acceptance Evidence](SPRINT_1_ACCEPTANCE_EVIDENCE.md) for the full
 - **HeyGen:** Free plan; 1 regular video, 1 Video Agent video and 1 digital-twin allowance remaining (reset 2026-12-31 UTC). Existing rights evidence in this project says Free outputs are non-commercial; no pilot generation was started. Do not use for monetized pilot output unless current terms are independently verified to permit commercial use.
 - **Cloud assembly:** Higgsfield Editing Room completed a single-clip MP4 timeline render with no paid credits. Multi-shot episode assembly, narration, captions and localization remain unverified.
 - **Conclusion:** no complete commercially usable USD 0 MCP generation path is verified at this check.
+
+## New candidate: Coverr remote MCP — investigated 2026-12-28
+Official pages:
+- MCP overview and account/credit FAQ: https://coverr.co/mcp
+- Current license (dated Dec 14, 2026): https://coverr.co/license
+- Developers/API overview: https://coverr.co/developers
+
+What the provider currently states:
+- Remote MCP endpoint: `https://mcp.coverr.co/mcp`; no local server process is required by the provider's instructions.
+- Free API key: 50 calls/hour; official MCP FAQ states the Free account includes 1,000 AI-generation credits/month.
+- The MCP exposes stock video/music search, AI video/image/audio generation, asynchronous wait operations, and account/credit checks.
+- Coverr's license says user-created AI generations are owned by the user as between the user and Coverr and may be sold or used commercially. The license explicitly says model-provider terms also apply and puts output/IP review responsibility on the user.
+- Free API posts made with API content require one "Videos by Coverr (coverr.co)" credit in the post description/caption. Free stock content and AI-library content are licensed differently from a user's own generated outputs; do not confuse them.
+- The license prohibits using Coverr material to train AI models and warns against likeness, trademark, and third-party IP risks.
+
+Status for this project: **PROMISING — NOT YET ACCOUNT-VERIFIED OR APPROVED FOR GENERATION.**
+- The user has not connected Coverr in this ChatGPT workspace. No account balance, exact model availability, per-shot credit cost, watermark/export settings, or model-specific rights have been checked.
+- The stated 1,000 credits/month does not establish how many seconds or clips can be generated; the actual model price must be queried from the connected account.
+- Next safe step: owner connects Coverr MCP with their own account/API key using the provider's official setup flow. Then perform read-only account, model, price, license and export checks. Do not call generation until the exact job is confirmed to cost zero and model terms permit commercial use, or obtain separate explicit approval for any charge.
+- Candidate is not yet a complete production path: narration, music/SFX, multi-shot cloud assembly, subtitles/localization and final export must still be validated. Existing Higgsfield cloud MP4 renderer remains proven only for a single short clip.
+- Official pricing reference for comparison: Hugging Face Inference Providers currently lists no included monthly credits for Free users, so it is not a qualifying fallback: https://huggingface.co/docs/inference-providers/pricing.
