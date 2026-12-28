@@ -1,7 +1,7 @@
 # 2D Style Prompt — Original Graphic Cartoon
 
 **ID:** STYLE-2D-CARTOON-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Broad-audience comedic or heartfelt 2D scenes.
 
 ## Inputs
@@ -20,3 +20,6 @@ Do not imitate a known cartoon property, artist or character. Avoid random propo
 
 ## Review
 Check emotional readability, consistent construction, clean value hierarchy and clear separation between action and background.
+
+## Output contract
+Return one original 2D cartoon frame or one clearly bounded shot in [ASPECT_RATIO]. Prioritize graphic shape hierarchy, clean value grouping and expressive but identity-safe posing. Keep the style distinct from painterly cinematic illustration and tactile cut-out. Define motion separately.
