@@ -87,3 +87,14 @@
 - [x] Refresh the AI generation architecture provider snapshot with current Higgsfield, Runway and HeyGen entitlements.
 - [ ] Verify documentation-integrity Actions on the final exact PR head; no run has yet been returned for recent documentation commits.
 - [ ] Obtain owner assessment of the displayed Genjutsu experiment before accepting or rejecting motion transfer for the pilot.
+
+
+## Owner visual review and Coverr candidate — 2026-12-28
+- [x] Record owner visual acceptance of the Genjutsu motion-transfer experiment as a limited proof of concept.
+- [x] Record that the experiment is silent; narration, music and sound effects remain separate production requirements. Do not regenerate or spend credits.
+- [x] Research Coverr official MCP and license: Free FAQ states 1,000 AI credits/month and 50 API calls/hour; own AI generations are commercially usable/sellable under Coverr's license, with model-specific terms also applying and one API attribution per free-tier post.
+- [ ] Owner connects Coverr remote MCP (`https://mcp.coverr.co/mcp`) using their own account/API key. Do not request or store credentials in chat.
+- [ ] After connection, read account balance, model catalog, exact model prices, generation duration/resolution, watermarks/export limits and model-specific commercial terms. Do not generate until the selected shot is confirmed to cost zero and rights pass.
+- [ ] Validate cloud narration, music/SFX, multi-shot assembly, captions/localization and final export. Higgsfield single-clip render alone is insufficient.
+- [ ] Fix `prompts/NEXT_STEP.md` to include exact validator marker `MANDATORY END-OF-SESSION DELIVERABLE`; rerun Actions and verify success against the exact new PR head. Prior head `e90c64de518eae0e2c5560dec24009dcd4ba50c6` failed runs #104/#105 for this missing marker.
+- [ ] Keep PR #3 draft/unmerged; never merge without explicit owner approval.
