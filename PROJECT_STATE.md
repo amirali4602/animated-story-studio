@@ -221,3 +221,11 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Production and localization prompts now declare required inputs and testable deliverables. Text-only cases A–I cover style/task briefs, multilingual work, runtime/coverage, motion continuity and fail-closed production readiness.
 - Scores in the desk-review report are editorial completeness scores only; no model output or actual media quality was evaluated.
 - PR #4's final SHA and exact-head Actions must be refreshed after the final handoff update. PR #3 remains at `910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2`; no merge or publication is authorized.
+
+## PR merges — 2026-12-28
+- Owner explicitly authorized merging PR #3 and PR #4.
+- PR #3 merged into main using a merge commit: `cb8d10421c489086abf1bd4f1d4a0d3a8b62e357`. Its head was `910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2`; push run #145 and pull_request run #146 both passed on that exact head.
+- PR #4 was retargeted from the now-merged Sprint 1 branch to main, marked ready for review, and merged using a merge commit: `c60ff3cb07252436cfef1525fbde464ab9765023`. Its head was `0d4b235691f31ee61665586198814028eefabb48`; push run #257 and pull_request run #258 both passed on that exact head.
+- Both PRs are closed and merged. Main is now at `c60ff3cb07252436cfef1525fbde464ab9765023`.
+- Post-merge main push run #260 was queued at the time of this state update; verify it against the exact final main SHA before declaring the post-merge check green.
+- No media generation, credit spend, trial activation or publishing occurred. Sprint 1's zero-budget commercially usable production gate remains unresolved.
