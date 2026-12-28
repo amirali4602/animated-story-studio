@@ -16,15 +16,16 @@
 - [x] Research zero-budget 2D/3D pipelines and YouTube/Instagram content/monetization rules.
 - [x] Rank candidate stories and define multilingual EN/FA/DE episode continuity.
 - [x] Cross-check Zal's birth/rescue/reunion narrative against the Persian Shahnameh and historical Atkinson scan; correct edition metadata (1892 scan, not 1900) and create conditional rights record.
-- [ ] Verify current DaVinci Resolve hardware requirements against actual PC specs; use Kdenlive meanwhile.
+- [x] Replace the local animation-tool assumption with an AI-first cloud workflow using ChatGPT-connected MCP providers; document current account and model limits.
 - [ ] Confirm actual YouTube channel country and Instagram professional-account country/residence; inspect in-account eligibility.
 - [ ] Confirm audience classification (general audience vs child-directed).
 - [ ] Obtain explicit owner approval of the Zal and Simurgh story and 2.5D visual direction.
 - [ ] Verify GitHub Actions documentation-integrity checks on the exact final PR head.
+- [ ] Verify a commercially usable, zero-budget MCP video-generation route and cloud editing/assembly path; do not use local animation software as a required fallback.
 - [ ] Complete Sprint 1 acceptance review before starting Sprint 2.
 
 ## Ongoing maintenance
-- [ ] Preserve durable findings and official source links in docs/RESEARCH.md, docs/SPRINT_1_RESEARCH.md and rights records.
+- [ ] Preserve durable findings and official source links in docs/RESEARCH.md, docs/SPRINT_1_RESEARCH.md, docs/AI_GENERATION_ARCHITECTURE.md and rights records.
 - [ ] Never invent tool capability, credit, pricing or permission claims.
 - [ ] Verify exact final GitHub commit and changed paths before reporting completion.
 - [ ] Include the next-session prompt in the final response.
