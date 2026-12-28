@@ -141,3 +141,18 @@
 ## Verification checkpoint — 2026-12-28
 - [x] Verify GitHub Actions run #141 passed on exact documentation commit `52b654c58a571456e932507e71c9f0d338bfa748` (required docs and handoff prompt job).
 - [ ] Re-run/verify exact-head Actions after any subsequent repository changes; do not rely on run #141 for a newer SHA.
+
+
+## Sprint 2 — Prompt library foundation (in progress, parallel with Sprint 1 gate)
+- [x] Define modular prompt composition, metadata, versioning and provider-neutral boundaries.
+- [x] Add six distinct 2D style prompts: anime-inspired, Roblox-inspired, stickman, cartoon, cinematic illustration and tactile cut-out.
+- [x] Add six distinct 3D style prompts: anime-inspired, block-world, stickman, cartoon, cinematic and clay stop-motion.
+- [x] Add production task prompts: character bible, environment bible, storyboard, shot generation, continuity review, audio plan, captions/localization and final QC.
+- [x] Add English, Persian and German editorial/localization prompts, including Persian RTL checks.
+- [x] Add prompt evaluation rubric and prompt-run record template.
+- [x] Add prompt indexes and update README / ROADMAP.
+- [ ] Add model-neutral provider adapter guidance without assuming model capabilities or prices.
+- [ ] Create repeatable prompt evaluation test cases using fixed fictional briefs; do not generate media or spend credits.
+- [ ] Create a prompt composition example for the approved Zal/Simurgh pilot using existing approved assets/prompts only; do not regenerate.
+- [ ] Review each style prompt for meaningful differences, missing variables and consistency.
+- [ ] Complete Sprint 2 acceptance review; keep draft PR #4 stacked on PR #3 until owner review.
