@@ -20,7 +20,7 @@
 - [ ] Confirm actual YouTube channel country and Instagram professional-account country/residence; inspect in-account eligibility.
 - [ ] Confirm audience classification (general audience vs child-directed).
 - [ ] Obtain explicit owner approval of the Zal and Simurgh story and 2.5D visual direction.
-- [x] GitHub Actions documentation-integrity check passed on exact commit `756cad5d8ff26e7829c5a600718e22777faa282b` (run #28); recheck the final head after the handoff/state updates in this commit.
+- [x] GitHub Actions documentation-integrity check passed on exact final pre-handoff commit `bb2fae078fdfd427cda228f9cdc892a7f50d5fa4` (run #32); recheck the final head after the handoff update in this commit.
 - [ ] Verify a commercially usable, zero-budget MCP video-generation route and cloud editing/assembly path; do not use local animation software as a required fallback.
 - [ ] Complete Sprint 1 acceptance review before starting Sprint 2.
 
