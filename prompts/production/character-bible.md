@@ -18,3 +18,7 @@ Return:
 10. Rights/provenance notes for references.
 
 Include a compact reusable identity paragraph for image/video prompts. Flag any ambiguity rather than inventing canon.
+
+## Required inputs and output contract
+Inputs: [APPROVED_SCRIPT], [CANON_FACTS], [AUDIENCE], [PRIMARY_STYLE], [REFERENCE_ASSETS_AND_RIGHTS], [LANGUAGES].
+Return a canon/proposal/unknowns split, a stable identity sheet, proportion and scale notes, turnarounds in words, expression/pose limits, costume/prop state rules, voice direction, continuity invariants and a compact prompt-ready identity block. Do not invent age, cultural details, abilities or historical claims. Mark unknowns for owner review.
