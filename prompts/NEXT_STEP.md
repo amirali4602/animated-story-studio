@@ -177,3 +177,8 @@ THEN INVESTIGATE
 END-OF-SESSION REQUIREMENTS
 Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commit, changed paths and Actions on the exact final SHA. Include the complete ready-to-copy continuation prompt in the final response.
 ```
+
+
+## Latest exact-head CI checkpoint — 2026-12-28
+- GitHub Actions pull_request run #141 passed on exact head `52b654c58a571456e932507e71c9f0d338bfa748` (Project documentation validation; required docs and handoff prompt job successful).
+- This is the last verified SHA before the current handoff checkpoint commit. Refresh the live PR head and exact-head Actions before doing more work.
