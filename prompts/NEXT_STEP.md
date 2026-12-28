@@ -508,3 +508,57 @@ NEXT WORK
 END-OF-SESSION REQUIREMENTS
 Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md every session. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commits, changed paths and Actions on exact final SHAs. Include the complete ready-to-copy continuation prompt in the final response.
 ```
+
+## CURRENT CONTINUATION PROMPT — after PR #3 and PR #4 merges (2026-12-28)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+MANDATORY FIRST ACTIONS
+1. Refresh live GitHub main SHA, PRs, branches, issues and Actions.
+2. PR #3 is merged. Merge commit: cb8d10421c489086abf1bd4f1d4a0d3a8b62e357.
+   Head: 910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2.
+   Push run #145 and PR run #146 passed on that exact head.
+3. PR #4 is merged. Merge commit: c60ff3cb07252436cfef1525fbde464ab9765023.
+   Head: 0d4b235691f31ee61665586198814028eefabb48.
+   Push run #257 and PR run #258 passed on that exact head.
+4. Main was c60ff3cb07252436cfef1525fbde464ab9765023 before this post-merge state update. Verify current main and post-merge Actions; do not assume earlier CI validates a newer commit.
+5. Never merge or publish future PRs without explicit owner approval.
+6. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, docs/PROMPT_LIBRARY_DESK_REVIEW.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md and this file.
+
+PERMANENT REQUIREMENTS
+- Budget USD 0.
+- Actual image, video, audio and 3D generation must use cloud AI connected through MCP.
+- No local animation/rendering dependency.
+- No paid generation, subscriptions, credits, top-ups or trial activation without explicit approval.
+- Never publish or merge without explicit approval.
+- Preserve reusable prompts as separate files.
+- Never request credentials in chat.
+- Never assume catalogue availability means free generation or commercial rights.
+- Keep provider-specific parameters separate from provider-neutral creative prompts.
+
+APPROVED PILOT
+- Zal and the Simurgh; 60–90 seconds; vertical 9:16.
+- Original prose and original artwork.
+- 2.5D storybook/cut-out direction; family-friendly general audience.
+- Genjutsu experiment visually accepted as proof of concept only; it is silent. Do not regenerate. Narration/music/SFX remain separate.
+
+CURRENT PROJECT STATE
+- Sprint 1 research and evidence docs are merged, but commercial zero-budget production remains gated: complete image/video/audio/3D provider access, commercial rights and full multi-shot cloud assembly are not verified.
+- Sprint 2 prompt-library foundation is merged: 12 distinct 2D/3D style prompts, eight production prompts, EN/FA/DE localization prompts, five workflows, nine text-only cases, rubric and desk-review report.
+- PR #3 and PR #4 are merged. Do not recreate or reopen them.
+
+NEXT PRIORITIES
+1. Verify current main SHA and its exact post-merge GitHub Actions.
+2. Start Sprint 3 provider-independent production pipeline planning.
+3. Add a reusable shot continuity ledger and multilingual narration/subtitle timing workflow if not already present.
+4. Strengthen cross-shot character/environment continuity and asset/provenance tracking.
+5. Keep connected provider investigations read-only where possible; owner will connect additional plugins later.
+6. Do not generate, spend credits or activate trials.
+7. Keep Sprint 1 production gated until full commercial-use USD 0 MCP evidence and multi-shot cloud assembly are demonstrated.
+8. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md and verify exact final commit and Actions.
+
+END-OF-SESSION REQUIREMENTS
+Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md every session. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commits, changed paths and Actions on exact final SHAs. Include a complete ready-to-copy continuation prompt in the final response.
+```
