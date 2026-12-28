@@ -8,3 +8,7 @@
 5. **Evaluation:** assess quality, retention, time, consistency and tool limits using documented evidence.
 
 A sprint closes only with evidence. Costs and scope changes require explicit approval. Never merge PRs without explicit owner approval.
+
+
+## Sprint 2 foundation progress — 2026-12-28
+The initial prompt library now includes a specification, evaluation rubric, run-record template, 12 distinct 2D/3D style prompts, eight production task prompts, three localization prompts, provider-neutral adapter guidance, six fixed text-only evaluation cases and two composed pilot shot examples. Remaining Sprint 2 work: desk-review the full library, identify missing placeholders/constraints, refine templates and complete acceptance evidence. No generation is authorized.
