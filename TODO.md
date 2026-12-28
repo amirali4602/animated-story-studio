@@ -103,3 +103,8 @@
 ## Exact-head documentation validation — 2026-12-28
 - [x] Repair the required handoff heading marker in `prompts/NEXT_STEP.md`.
 - [x] GitHub Actions push run #111 completed successfully on exact commit `7e1ddbb22739c61276ef0aced965c190b3d8e669`; the PR #3 run #112 also completed its validation step successfully (cleanup was still running at the last observation).
+
+
+## Follow-up handoff refresh — 2026-12-28
+- [x] Refresh `prompts/NEXT_STEP.md` with the new Coverr-first next action and the exact prior successful validation SHA.
+- [ ] Verify GitHub Actions for the latest handoff-only commit `0fdcd3f2282b4be30f453607894054535eef3e0f` before reporting final CI status.
