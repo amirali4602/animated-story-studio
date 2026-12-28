@@ -140,3 +140,8 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - GitHub Actions push run #111 passed on that exact SHA. PR run #112 validation step passed; final cleanup was still in progress at last observation. Do not claim both runs fully completed until refreshed.
 - Changed documentation paths: `docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md`, `docs/AI_GENERATION_ARCHITECTURE.md`, `PROJECT_STATE.md`, `TODO.md`, `prompts/NEXT_STEP.md`.
 - Owner visually accepted the Genjutsu clip as a motion-transfer proof of concept and noted it is silent. Audio remains separate. Coverr MCP is a promising unverified candidate; owner connection and read-only account/model/price checks are required.
+
+
+## Final handoff refresh — 2026-12-28
+- `prompts/NEXT_STEP.md` was refreshed after the CI marker repair; TODO records the exact prior passing push run #111 on `7e1ddbb22739c61276ef0aced965c190b3d8e669` and pending validation for the newer handoff-only commit.
+- Current branch has subsequent documentation commits; refresh the exact PR head and Actions before reporting. PR #3 remains draft/unmerged; no merge was performed.
