@@ -323,3 +323,67 @@ LIVE PROVIDER SNAPSHOT
 END-OF-SESSION REQUIREMENTS
 Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md every session. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commits, changed paths and Actions on exact final SHAs. Include the complete ready-to-copy continuation prompt in the final response.
 ```
+
+
+## FINAL CURRENT CONTINUATION PROMPT — 2026-12-28
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+MANDATORY FIRST ACTIONS
+1. Refresh live GitHub main, PR #3 and PR #4, branches, issues, reviews, review threads, changed paths and Actions.
+2. PR #3: draft/open/unmerged on research/sprint-01-zero-budget-mcp-gate; last verified head 910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2.
+3. PR #4: draft/open/unmerged on feat/sprint-02-prompt-library-foundation, stacked on PR #3; previous head before this final handoff sync: 304515ad4d507021ecca3f240f410c5097c20f35.
+4. Push Actions run #198 passed on 304515ad4d507021ecca3f240f410c5097c20f35; PR run #199 for the same SHA was queued at the last check. Verify the new exact head's push and pull_request Actions before reporting success.
+5. Never merge either PR without explicit owner approval.
+6. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md and prompts/NEXT_STEP.md.
+
+PERMANENT REQUIREMENTS
+- Budget USD 0.
+- Actual image, video, audio and 3D generation must use cloud AI connected through MCP.
+- No local animation/rendering dependency.
+- No paid generation, subscriptions, credits, top-ups or trial activation without explicit approval.
+- Never publish or merge without explicit approval.
+- Preserve reusable prompts as separate files.
+- Never request or accept credentials in chat. If a key is disclosed, tell the owner to revoke/rotate it; never repeat or store it.
+- A model catalogue or public voice list is not proof of free generation or commercial rights.
+
+APPROVED PILOT
+- Zal and the Simurgh, 60–90 seconds, vertical 9:16.
+- Original prose and original artwork.
+- 2.5D storybook/cut-out direction.
+- Family-friendly general audience.
+- Genjutsu motion-transfer experiment visually accepted as proof of concept only; it is silent. Do not regenerate. Narration/music/SFX remain separate.
+
+SPRINT 1 — RESEARCH / CREATIVE SYSTEM
+- Story, source/rights review and pilot pre-production are done.
+- Still blocked on a complete commercially usable USD 0 MCP video-generation route and full multi-shot cloud assembly.
+- YouTube channel does not yet exist; later verify country/account eligibility. Instagram account country/residence and in-account eligibility remain unverified.
+- Do not use paid credits, start a trial, or use HeyGen Free output for monetized pilot production.
+- Keep production gate open until evidence exists.
+
+SPRINT 2 — PROMPT LIBRARY
+- Draft PR #4 contains:
+  * Prompt library specification and evaluation rubric.
+  * Six distinct 2D style prompts and six distinct 3D style prompts.
+  * Production prompts for character bible, environment bible, storyboard, shot generation, continuity, audio, captions/localization and final QC.
+  * English, Persian and German localization prompts.
+  * Prompt-run record template.
+  * Provider-neutral adapter guidance.
+  * Fixed text-only test cases.
+  * Composed Zal/Simurgh shot 05 and 06 prompt examples.
+- Next: desk-review every prompt for meaningful differences, missing placeholders, internal consistency and rights/safety constraints; refine the library and add test evidence.
+- Do not generate media for prompt tests. Use text-only review unless a verified zero-cost commercially usable route and separate owner batch approval are available.
+
+LIVE PROVIDER SNAPSHOT
+- Higgsfield Free: 10 paid credits, Genjutsu free counter 0, Cameo 1, limited trial eligible but inactive, unlimited-generation allowance unavailable.
+- Runway Free: 0 credits; video/audio catalogue reports Standard-plan gates.
+- HeyGen Free: public voices exist for English, Persian and German; that does not prove free speech/video generation. Existing rights research excludes Free outputs from monetized production.
+- Higgsfield audio tools exist for speech/music/SFX/dubbing, but zero-cost entitlement and exact audio prices remain unverified.
+- Coverr is not connected; owner may add plugins later. Continue provider-independent work in the meantime.
+- No generation jobs were submitted in the latest session. No credits/trial spent.
+
+END-OF-SESSION REQUIREMENTS
+Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md every session. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commits, changed paths and Actions on exact final SHAs. Include the complete ready-to-copy continuation prompt in the final response.
+```
