@@ -164,3 +164,11 @@
 - [x] Add composed Zal/Simurgh shot prompt examples for shots 05 and 06 without generating media.
 - [ ] Desk-review all prompt files for style differentiation, placeholder completeness, continuity and safety.
 - [ ] Verify Actions on the latest exact PR #4 head and refresh PR mergeability; keep draft and unmerged.
+
+
+## Latest sprint status refresh — 2026-12-28
+- [x] Start Sprint 2 prompt-library foundation on `feat/sprint-02-prompt-library-foundation`, stacked on PR #3.
+- [x] Create draft PR #4; keep it unmerged and owner-reviewable.
+- [x] Add provider-neutral adapter guidance, fixed prompt test cases and composed Zal/Simurgh shot 05/06 examples.
+- [ ] Verify exact-head PR and push Actions after the latest documentation status commit.
+- [ ] Desk-review prompt library for meaningful style differences, placeholder completeness and consistency.
