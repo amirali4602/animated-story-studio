@@ -18,8 +18,8 @@
 - [x] Cross-check Zal's birth/rescue/reunion narrative against the Persian Shahnameh and historical Atkinson scan; correct edition metadata (1892 scan, not 1900) and create conditional rights record.
 - [x] Replace the local animation-tool assumption with an AI-first cloud workflow using ChatGPT-connected MCP providers; document current account and model limits.
 - [ ] Confirm actual YouTube channel country and Instagram professional-account country/residence; inspect in-account eligibility.
-- [ ] Confirm audience classification (general audience vs child-directed).
-- [ ] Obtain explicit owner approval of the Zal and Simurgh story and 2.5D visual direction.
+- [x] Confirm audience direction: general audience / family-friendly for every age; not specifically child-directed by default.
+- [x] Obtain explicit owner approval of the Zal and Simurgh story and 2.5D visual direction (2026-12-28).
 - [x] GitHub Actions documentation-integrity check passed on exact final pre-handoff commit `bb2fae078fdfd427cda228f9cdc892a7f50d5fa4` (run #32); recheck the final head after the handoff update in this commit.
 - [ ] Verify a commercially usable, zero-budget MCP video-generation route and cloud editing/assembly path; do not use local animation software as a required fallback.
 - [ ] Complete Sprint 1 acceptance review before starting Sprint 2.
@@ -29,3 +29,115 @@
 - [ ] Never invent tool capability, credit, pricing or permission claims.
 - [ ] Verify exact final GitHub commit and changed paths before reporting completion.
 - [ ] Include the next-session prompt in the final response.
+
+
+## Sprint 1 acceptance evidence refresh — 2026-12-28
+- [x] Refresh live GitHub state after PR #2 merge; verify main SHA and exact main Actions run.
+- [x] Recheck Higgsfield, Runway and HeyGen live MCP account state, video model access and current free allowances.
+- [x] Price-check a minimal Seedance 2.6 vertical shot: 4 seconds at 720p costs 28 credits; Higgsfield balance is 10.
+- [x] Verify Higgsfield's documented no-cost Editing Room MP4 timeline renderer as a potential cloud assembly stage.
+- [x] Verify HeyGen Free output restrictions against current terms; not suitable for monetized outputs.
+- [x] Record official YouTube expanded YPP and Instagram partner monetization requirements.
+- [ ] Find a complete commercial-use, zero-budget MCP generation route before any production.
+- [ ] Owner confirms YouTube channel country and Instagram residence/account country; inspect in-account status.
+- [ ] Owner chooses general-audience vs child-directed classification.
+- [ ] Owner approves/declines Zal and the Simurgh pilot and proposed 2.5D storybook direction.
+- [x] Owner explicitly approved use of suitable feature-specific free attempts; one Genjutsu motion-control attempt submitted. No paid credits spent and no trial started. Cameo remains unused because its human-photo replacement workflow is not suitable for this bird shot.
+
+
+## Owner decisions and Zal pilot pre-production — 2026-12-28
+- [x] Confirm the pilot: Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose, original 2.5D storybook/cut-out direction.
+- [x] Confirm broad audience direction: family-friendly general audience / every age, not specifically child-directed by default.
+- [x] Create original English narration draft and eight-shot storyboard in stories/pilots/zal-simurgh/EPISODE_001.md.
+- [x] Create separate reusable style, character and per-shot prompts in prompts/pilots/zal-simurgh/.
+- [x] Use the owner-authorized included free Genjutsu attempt for a motion-transfer proof of concept; job 22493e61-f7a7-4d15-81d3-299b02317c8f.
+- [x] Wait for Genjutsu job completion; job completed and result displayed. [ ] Owner review of motion fidelity, artifacts and usefulness remains outstanding.
+- [ ] Determine a no-cost, commercially usable generation route for the remaining shots. [x] Single-clip cloud assembly test completed; full multi-shot episode workflow remains unverified.
+- [ ] Confirm Instagram residence/account country and later verify actual YouTube channel country and in-account eligibility after channel creation.
+- [ ] Reassess YouTube Made for Kids classification against the actual finished video before upload.
+- [ ] Keep the unused Cameo attempt unless a separate suitable workflow and consenting/owner-authorized human photo use case are approved.
+- [ ] Do not spend the remaining 10 paid Higgsfield credits or activate the eligible limited trial without explicit approval.
+
+
+## Live experiment and cloud assembly verification — 2026-12-28
+- [x] Poll the exact existing Genjutsu job to terminal: `22493e61-f7a7-4d15-81d3-299b02317c8f` completed; 7-second 1280×720 MP4, 0 paid credits.
+- [x] Open/display the completed motion-transfer result for owner review (media ID `f8663287-acd4-43cd-b99e-3cdcf838630f`).
+- [ ] Owner assesses motion fidelity, artifacts and whether this experiment is useful; do not treat it as final episode footage.
+- [x] Test cloud-only Editing Room MP4 timeline rendering using the authorized experiment clip; render job `2b5bf8c6-2d02-413b-a3e5-c10770eb0a66` completed and output displayed (same 7-second clip).
+- [ ] Validate a multi-shot 60–90 second episode timeline with narration, captions and localization once appropriate authorized assets exist.
+- [ ] Find a complete commercially usable zero-budget MCP generation path for the remaining shots. Model catalogue availability is not free access; balance still shows 10 paid credits, 0 Genjutsu free attempts and no unlimited trial allowance.
+- [ ] Continue to preserve Cameo attempt (1 remaining); do not spend it for the Simurgh bird shot.
+- [ ] Confirm Instagram residence/account country and later verify actual YouTube channel country/in-account eligibility.
+- [ ] Reassess Made for Kids classification against the actual finished video before upload.
+- [ ] Keep Sprint 1 open until all acceptance gates pass; no paid generation, trial activation, publishing or PR merge without explicit owner approval.
+
+
+## Provider refresh — 2026-12-28
+- [x] Recheck Higgsfield Free balance and free-generation counters: 10 paid credits, Genjutsu 0, Cameo 1, trial eligible but inactive; no general free video allowance.
+- [x] Recheck Runway: authenticated workspace, no currently available video models; generation models listed as Standard-plan required.
+- [x] Recheck HeyGen: Free plan, 1 regular video, 1 Video Agent video and 1 digital twin allowance remaining. Existing non-commercial restriction means it does not qualify for monetized pilot production unless terms are verified otherwise.
+- [ ] Owner assessment of the displayed Genjutsu output.
+- [ ] Verify a commercially usable USD 0 cloud MCP video-generation path; do not start a trial or spend credits.
+- [ ] Validate multi-shot cloud assembly, narration, captions and localization after suitable authorized clips exist.
+- [ ] Run documentation CI against the exact latest PR head; no Actions run was returned for cb8d2ec0fc72aa7e5a8dfb9a58b55f4ccce7d047.
+
+
+## Exact-head verification follow-up — 2026-12-28
+- [x] Recheck PR #3 review state: no submitted reviews or inline review threads; PR remains open, draft and mergeable.
+- [x] Refresh the AI generation architecture provider snapshot with current Higgsfield, Runway and HeyGen entitlements.
+- [ ] Verify documentation-integrity Actions on the final exact PR head; no run has yet been returned for recent documentation commits.
+- [ ] Obtain owner assessment of the displayed Genjutsu experiment before accepting or rejecting motion transfer for the pilot.
+
+
+## Owner visual review and Coverr candidate — 2026-12-28
+- [x] Record owner visual acceptance of the Genjutsu motion-transfer experiment as a limited proof of concept.
+- [x] Record that the experiment is silent; narration, music and sound effects remain separate production requirements. Do not regenerate or spend credits.
+- [x] Research Coverr official MCP and license: Free FAQ states 1,000 AI credits/month and 50 API calls/hour; own AI generations are commercially usable/sellable under Coverr's license, with model-specific terms also applying and one API attribution per free-tier post.
+- [ ] Owner connects Coverr remote MCP (`https://mcp.coverr.co/mcp`) using their own account/API key. Do not request or store credentials in chat.
+- [ ] After connection, read account balance, model catalog, exact model prices, generation duration/resolution, watermarks/export limits and model-specific commercial terms. Do not generate until the selected shot is confirmed to cost zero and rights pass.
+- [ ] Validate cloud narration, music/SFX, multi-shot assembly, captions/localization and final export. Higgsfield single-clip render alone is insufficient.
+- [x] Fix `prompts/NEXT_STEP.md` to include exact validator marker `MANDATORY END-OF-SESSION DELIVERABLE`; push run #111 passed on exact commit `7e1ddbb22739c61276ef0aced965c190b3d8e669` (PR run #112 also passed the validation step; final run completion was still processing at this check).
+- [ ] Keep PR #3 draft/unmerged; never merge without explicit owner approval.
+
+
+## Exact-head documentation validation — 2026-12-28
+- [x] Repair the required handoff heading marker in `prompts/NEXT_STEP.md`.
+- [x] GitHub Actions push run #111 completed successfully on exact commit `7e1ddbb22739c61276ef0aced965c190b3d8e669`; the PR #3 run #112 also completed its validation step successfully (cleanup was still running at the last observation).
+
+
+## Follow-up handoff refresh — 2026-12-28
+- [x] Refresh `prompts/NEXT_STEP.md` with the new Coverr-first next action and the exact prior successful validation SHA.
+- [x] Verify GitHub Actions for the final documentation head `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`: push run #122 and pull_request run #123 both passed.
+
+
+## Final exact-head validation — 2026-12-28
+- [x] GitHub Actions push run #122 passed on exact PR head `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`.
+- [x] GitHub Actions pull_request run #123 passed on exact PR head `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`.
+
+
+## Live continuation refresh — 2026-12-28
+- [x] Refresh PR #3 state: open, draft, mergeable, unmerged; branch head `efdba524bfc90ba0e7da087cd86fb9a3233ce278`.
+- [x] Verify exact-head GitHub Actions: push run #126 and pull_request run #127 both succeeded on the exact head above.
+- [x] Recheck PR reviews and inline threads: none present.
+- [x] Record owner visual acceptance of the silent Genjutsu proof of concept; narration/music/SFX remain outstanding. Do not regenerate.
+- [ ] Owner connects Coverr remote MCP at https://mcp.coverr.co/mcp using their own credentials; no Coverr tools are currently exposed in this workspace.
+- [ ] After connection, perform read-only account, model, price, export/watermark and model-specific rights checks. No generation until zero cost and commercial permissions are verified.
+- [ ] Validate cloud audio, multi-shot assembly, subtitles/localization and final MP4 export.
+- [ ] Keep PR #3 draft/unmerged; never merge or publish without explicit approval.
+
+
+## Live continuation update — 2026-12-28: Coverr connection blocked
+- [x] Refresh PR #3, main, branches, review state, changed paths and exact-head Actions.
+- [x] Verify PR #3 remains draft/open/unmerged and currently mergeable; exact pre-update head `5645f732709332c86dddccf1a9d92734c1570617`.
+- [x] Verify Actions run #133 passed on that exact head SHA.
+- [x] Recheck Coverr official MCP API docs, license and ChatGPT custom-MCP availability; record conflicting Free-generation statements.
+- [ ] Owner revokes the API key disclosed in chat and creates a replacement; never paste the replacement into chat or GitHub.
+- [ ] Resolve the ChatGPT custom-MCP access blocker without paid plan changes: current account is Free, while OpenAI's current custom MCP documentation lists Business and Enterprise/Edu. If no eligible workspace is already available, pause Coverr connection rather than recommend spending.
+- [ ] Once a secure Coverr connection is genuinely exposed as tools, perform read-only account status, model catalogue/prices, generation history, limits and model-provider rights checks. No generation until cost is confirmed zero and commercial terms are acceptable; obtain separate explicit batch approval.
+- [ ] Continue validating cloud narration, music/SFX, multi-shot assembly, captions/localization and final MP4 export only after a viable zero-budget connection path exists.
+- [ ] Verify Actions on the new exact final documentation commit; keep PR #3 unmerged absent explicit owner approval.
+
+
+## Verification checkpoint — 2026-12-28
+- [x] Verify GitHub Actions run #141 passed on exact documentation commit `52b654c58a571456e932507e71c9f0d338bfa748` (required docs and handoff prompt job).
+- [ ] Re-run/verify exact-head Actions after any subsequent repository changes; do not rely on run #141 for a newer SHA.

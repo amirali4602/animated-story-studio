@@ -29,3 +29,30 @@ Preserve research in GitHub. Never invent capabilities, credits, pricing, rights
 
 ## Final response
 Summarize changes, exact commit/PR, verification, limitations, sprint gate and next-step prompt. **The copyable next-session prompt is mandatory in every final response.**
+
+
+## Owner-approved pilot decisions — 2026-12-28
+- The owner selected “every age.” Treat the creative target as a family-friendly general audience, not specifically child-directed by default. Before upload, assess the finished content against YouTube's current Made for Kids factors; do not assume animation/all-ages automatically means or excludes Made for Kids.
+- The owner approved the first pilot: Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose, original 2.5D storybook/cut-out direction.
+- The owner explicitly authorized use of suitable included Higgsfield feature-specific free attempts. One Genjutsu motion-control attempt has been submitted. Do not spend paid credits or start the limited trial.
+- Live Higgsfield state: Free plan, 10 paid credits; Genjutsu/motion-control free counter 0; Cameo counter 1; limited trial eligible but inactive; no general free video allowance.
+- Genjutsu job 22493e61-f7a7-4d15-81d3-299b02317c8f completed successfully: 7-second 1280×720 MP4, 0 paid credits. Result media ID f8663287-acd4-43cd-b99e-3cdcf838630f. Do not resubmit.
+- Cameo's current model description requires a video with people and photos of consenting people, so it is not appropriate for the Simurgh bird shot. Preserve that attempt for a separate approved use case.
+- The owner has not created a YouTube channel yet; country selection is not a blocker for creative development. Choose it truthfully during setup and check YouTube Studio eligibility later. Instagram residence/account country remains to be confirmed.
+- Pilot script/storyboard: stories/pilots/zal-simurgh/EPISODE_001.md. Reusable style, character and eight shot prompts: prompts/pilots/zal-simurgh/.
+- The first Genjutsu experiment uses a historical public-domain-mark Simurgh miniature only as a temporary test reference, not final pilot artwork, plus John Samuel's CC BY-SA 4.0 Flying Birds clip. Keep attribution and ShareAlike obligations if distributing a derivative. Final character/environment assets must be original.
+
+
+## Provider and experiment refresh — 2026-12-28
+- Genjutsu job completed; the 7-second 1280×720 result was displayed. Owner quality assessment is still required.
+- Higgsfield Free balance: 10 paid credits, Genjutsu/motion-control free counter 0, Cameo free counter 1, limited trial eligible but inactive. No general free video generation counter; do not spend credits or start trial.
+- Runway workspace rechecked: authenticated, fresh model availability; no video models available. All listed video generation models require a higher plan (Standard) in this workspace.
+- HeyGen account rechecked: Free plan; 1 regular video, 1 Video Agent video and 1 digital-twin allowance remaining, reset 2026-12-31 UTC. Existing project evidence says Free output is non-commercial; do not use for monetized pilot unless current terms establish otherwise.
+- Higgsfield Editing Room cloud renderer completed a single-clip MP4 test. Multi-shot episode, narration, captions and localization remain unverified.
+- Latest PR head at this refresh: cb8d2ec0fc72aa7e5a8dfb9a58b55f4ccce7d047. No Actions runs were returned for that SHA on push or pull_request; do not report CI success for it.
+
+
+## Credential hygiene and custom MCP availability
+- Never ask the owner to paste API keys, OAuth secrets, access tokens or passwords into chat. Never copy secrets into GitHub, project documentation, prompts, issues or logs. Use the provider's secure connector authentication UI.
+- If a secret is accidentally disclosed in chat, treat it as compromised: tell the owner to revoke/rotate it before use. Do not repeat, store, test or attempt to use the disclosed value.
+- Before instructing the owner to add a custom remote MCP connector, verify current ChatGPT plan/workspace eligibility using current OpenAI documentation. As of 2026-12-28, OpenAI's help article lists custom MCP server connections for Business and Enterprise/Edu workspaces on web; do not assume the feature is available on Free. Never recommend a paid plan as a workaround while the project budget is USD 0. Source: https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt
