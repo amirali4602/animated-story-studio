@@ -7,7 +7,7 @@
 **Current work branch:** `research/sprint-01-zero-budget-mcp-gate`  
 **Open draft PR:** [#3 — record live zero-budget MCP acceptance evidence](https://github.com/amirali4602/animated-story-studio/pull/3)  
 **Current sprint:** Sprint 1 — Research and Creative System  
-**Status:** **IN PROGRESS — no complete commercially usable zero-budget MCP generation + assembly route is verified.**
+**Status:** **IN PROGRESS — pilot approved; one free motion-control experiment is running; a complete commercially usable zero-budget generation + assembly route is not yet verified.**
 
 ## Live repository state
 - PR #1 merged by the owner on 2026-12-28 at 06:46:30Z; PR #2 merged by the owner at 07:06:57Z.
@@ -37,17 +37,17 @@
 - Live 2026-12-28 check: Higgsfield exposes video/image/audio/3D generation tools and video models, but the currently visible free counters are feature-specific; Runway is Free with 0 credits and no video models available; HeyGen is Free and its free outputs are non-commercial under the previously checked terms.
 - Local animation/rendering tools are no longer the default or a required production dependency. Cloud assembly/editing through MCP is preferred; any local fallback requires owner approval.
 - The directly checked Atkinson scan is catalogued as a 1892 Routledge copy, not a 1900 edition. It was cross-checked against the Persian Shahnameh text on Ganjoor and scholarly reference material. Rights record: `stories/sources/zal-simurgh-rights.md`.
-- Top pilot candidate remains Zal and the Simurgh. Proposed format: 60–90 seconds, vertical 9:16, original-prose 2.5D storybook/cut-out animation, separate EN/FA/DE scripts and subtitles. This is a recommendation, not owner approval.
+- Owner approved the Zal and the Simurgh pilot on 2026-12-28: 60–90 seconds, vertical 9:16, original-prose 2.5D storybook/cut-out animation. An English script draft and eight-shot storyboard are in stories/pilots/zal-simurgh/EPISODE_001.md; reusable prompts are separate files under prompts/pilots/zal-simurgh/.
 - YouTube's expanded YPP includes Germany at country-list level; the owner's actual channel country/account eligibility is unknown. Instagram eligibility depends on residence, product availability and account standing; verify in Professional Dashboard.
-- Audience classification remains undecided (general audience vs child-directed).
+- Owner chose content suitable for every age. Project default is general audience / family-friendly, not specifically child-directed; reassess YouTube Made for Kids classification against the actual finished upload.
 
 ## Sprint 1 acceptance gates
 - [x] Cross-check the Persian Zal source against the historical Atkinson scan and scholarly references; document corrected edition metadata and conditional rights assessment.
 - [x] Record the owner's cloud AI/MCP-only animation-generation requirement and document connected provider capabilities and limitations.
 - [ ] Verify actual YouTube channel country and Instagram professional-account country/residence and in-account monetization eligibility.
-- [ ] Confirm intended audience classification and owner approval of pilot story/style.
+- [x] Confirm intended audience and owner approval of pilot story/style (general audience / family-friendly; Zal and the Simurgh approved).
 - [ ] Verify the documentation-integrity GitHub Actions run against the exact final PR head.
-- [ ] Verify commercial-capable zero-budget MCP generation path and cloud assembly feasibility before pilot production.
+- [ ] Verify a complete commercially usable zero-budget MCP generation path and cloud assembly feasibility before full pilot production.
 - [ ] Complete Sprint 1 acceptance review before beginning the prompt-library sprint.
 
 ## End-of-session handoff
@@ -71,3 +71,16 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - [ ] Confirm YouTube channel country and Instagram professional-account country/residence and in-account eligibility.
 - [ ] Confirm intended audience classification and owner approval of pilot story/style.
 - [ ] Complete Sprint 1 acceptance review before beginning Sprint 2.
+
+
+## Owner decisions and pilot pre-production — 2026-12-28
+- YouTube channel has not yet been created. Channel country is not a blocker for creative development; choose it truthfully during setup and verify YouTube Studio eligibility later.
+- Instagram country/residence and in-account monetization eligibility remain unverified.
+- Audience: owner chose “every age”; project default is general audience / family-friendly, not specifically child-directed. Assess the actual finished content against platform Made for Kids factors before upload.
+- Pilot approved: Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose, original 2.5D storybook/cut-out visual direction.
+- Episode script and eight-shot storyboard: stories/pilots/zal-simurgh/EPISODE_001.md.
+- Reusable visual style, character and per-shot prompts: prompts/pilots/zal-simurgh/.
+- Owner authorized suitable included Higgsfield free attempts. One Genjutsu motion-control attempt was submitted using a public-domain historical Simurgh reference and a CC BY-SA 4.0 bird-flight driving clip.
+- Genjutsu job 22493e61-f7a7-4d15-81d3-299b02317c8f was last observed in_progress. Free motion-control counter is now 0; Cameo counter remains 1; paid credit balance remains 10; limited trial remains inactive.
+- Cameo is not suitable for this bird shot because its current model description requires a video with people to replace and photos of consenting people. Do not spend that attempt without a separate approved use case.
+- No paid generation, trial activation, or publishing occurred. Keep Sprint 1 open until the test is reviewed and a commercially usable zero-budget route for remaining shots and cloud assembly is verified.
