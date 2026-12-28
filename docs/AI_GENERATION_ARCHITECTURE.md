@@ -124,3 +124,15 @@ Status for this project: **PROMISING — NOT YET ACCOUNT-VERIFIED OR APPROVED FO
 - Next safe step: owner connects Coverr MCP with their own account/API key using the provider's official setup flow. Then perform read-only account, model, price, license and export checks. Do not call generation until the exact job is confirmed to cost zero and model terms permit commercial use, or obtain separate explicit approval for any charge.
 - Candidate is not yet a complete production path: narration, music/SFX, multi-shot cloud assembly, subtitles/localization and final export must still be validated. Existing Higgsfield cloud MP4 renderer remains proven only for a single short clip.
 - Official pricing reference for comparison: Hugging Face Inference Providers currently lists no included monthly credits for Free users, so it is not a qualifying fallback: https://huggingface.co/docs/inference-providers/pricing.
+
+
+## Coverr MCP access correction — 2026-12-28
+The previous Coverr candidate notes need two important qualifications:
+
+1. **ChatGPT connection eligibility:** OpenAI's current custom-MCP help article says custom MCP server connections are available to ChatGPT Business and Enterprise/Edu workspaces on web. The current ChatGPT account for this project is Free, so a custom Coverr connector cannot presently be assumed available in this workspace. Do not recommend upgrading or paying; the project budget remains USD 0. If an already-available eligible workspace is supplied by the owner, use its secure connector UI. Otherwise pause and ask for direction. Source: https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt
+
+2. **Free-generation ambiguity:** Coverr's marketing MCP FAQ states 1,000 AI-generation credits/month on Free, but the technical MCP docs explicitly say generation requires an active subscription with available credits and is not part of the free API tier. The technical docs describe `get_account_status` as returning tier, subscription status, free/plan/extra/total credit breakdown and parallel limits. This conflict must be resolved from a read-only account-status response; do not infer that the free API key includes free generation and do not call a generation endpoint to test it. Sources: https://coverr.co/mcp and https://api.coverr.co/docs/mcp
+
+The technical docs specify that `list_ai_models` exposes active models, `key`, supported config/input fields, modes, `pricePerUnit`, generation time, and video duration/aspect-ratio/resolution support. Video pricing is per second. `list_generations` is read-only and costs no credits. Generation tools spend credits and require separate explicit owner approval after the USD 0 and commercial-rights gates pass.
+
+Security: never place provider API keys in repository files, prompts, issues, or chat. A Coverr key was disclosed in chat during this session; the owner must revoke it and create a replacement before future use. Replacement credentials must be entered only through secure connector authentication UI. No key value is recorded here.
