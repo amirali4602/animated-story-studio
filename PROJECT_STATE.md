@@ -179,3 +179,14 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 ## Exact-head verification checkpoint — 2026-12-28
 - The documentation update commit `52b654c58a571456e932507e71c9f0d338bfa748` was validated by GitHub Actions pull_request run #141 (`Project documentation validation`), conclusion `success`; the required docs/handoff job passed.
 - PR #3 remains open, draft, unmerged and mergeable. Refresh the live head and exact-head Actions at the start of the next session.
+
+
+## Current continuation — 2026-12-28: Sprint 2 prompt-library foundation
+- Live GitHub refresh: main `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`; PR #3 remains draft/open/unmerged and mergeable at its latest refresh on `research/sprint-01-zero-budget-mcp-gate`, head `910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2`.
+- Started Sprint 2 foundation in parallel with Sprint 1's unresolved production-access gate. New branch: `feat/sprint-02-prompt-library-foundation`; draft PR #4 targets PR #3's branch (stacked dependency), head at initial PR creation `5e282fb1cc180bdea62d7682ad9d3ad76aca16a2`. Do not merge either PR without explicit owner approval.
+- Sprint 2 additions: prompt-library specification; evaluation rubric; run-record template; six distinct 2D style prompts (anime-inspired, Roblox-inspired, stickman, cartoon, cinematic illustration, tactile cut-out); six distinct 3D style prompts (anime-inspired, block-world, stickman, cartoon, cinematic, clay stop-motion); production prompts (character bible, environment bible, storyboard, shot generation, continuity review, audio plan, captions/localization, final QC); EN/FA/DE localization prompts; updated indexes, README and roadmap.
+- Fresh read-only provider refresh: Higgsfield Free, 10 paid credits, Genjutsu free counter 0, Cameo 1, limited trial eligible but inactive and no unlimited-generation allowance. Runway Free with 0 credits; video/audio models are plan-gated. HeyGen Free; active public voices exist for English, Persian and German, but voice catalogue presence is not a free generation allowance; current rights evidence excludes Free outputs from monetized production.
+- Higgsfield exposes audio model families (speech, music, SFX and dubbing), but this read-only listing did not establish zero-cost entitlement or exact audio prices. No audio generation was attempted.
+- No generation jobs were submitted; no credits or trial were used. No publishing or merging occurred.
+- Sprint 1 remains IN PROGRESS because a commercially usable USD 0 video generation route and full multi-shot cloud assembly are unverified. Sprint 2 prompt-library foundation is IN PROGRESS in parallel; this does not waive Sprint 1's production gate.
+- Next: refresh exact PR #3 and #4 heads, review paths/mergeability/reviews, verify exact-head Actions. Then add prompt examples / model-neutral adapter guidance and a repeatable prompt evaluation test matrix. Keep production and publication gated.
