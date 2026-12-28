@@ -113,3 +113,10 @@ Keep Sprint 1 open. Wait for the Genjutsu job to reach a terminal state, review 
 ## Recommended next step
 
 Keep Sprint 1 open. Ask the owner for the three editorial/account decisions above. In parallel, research other genuinely zero-cost, commercially usable cloud MCP generation options and verify whether any can be used without trial activation or payment. Do not move to Sprint 2 or production until the acceptance gates pass.
+
+
+## Live completion update — 2026-12-28
+- Genjutsu job `22493e61-f7a7-4d15-81d3-299b02317c8f` completed successfully. Output: 7-second, 1280×720 MP4, motion-control proof of concept. Payment source was the included free generation; credits charged: 0. The output was displayed to the owner (result media ID `f8663287-acd4-43cd-b99e-3cdcf838630f`). Owner review of motion quality/artifacts and suitability remains outstanding. This experiment's historical miniature and CC BY-SA driving footage are not the final pilot asset set.
+- Cloud Editing Room timeline render test succeeded with that 7-second experiment clip. Render job `2b5bf8c6-2d02-413b-a3e5-c10770eb0a66` reached `completed`; its MP4 was displayed. This proves single-clip cloud MP4 assembly works at no credit cost; it does not prove complete episode assembly with multiple shots, narration, captions or translations.
+- Higgsfield account remains Free with 10 paid credits, Genjutsu counter 0, Cameo counter 1 and limited trial eligible but inactive. The current model catalogue includes text-to-video models, but the live balance has no general free text-to-video counter and `unlim_available=false`. A previously checked 4-second Seedance 2.6 720p generation cost 28 credits, exceeding the current 10-credit balance. Do not activate trial or spend credits.
+- Conclusion: the cloud assembly component is now technically validated for a simple clip; the zero-budget commercially usable generation gate remains blocked/unverified. Continue Sprint 1 only.
