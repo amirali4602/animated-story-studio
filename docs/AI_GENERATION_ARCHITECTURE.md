@@ -85,3 +85,13 @@ A provider's general commercial-use statement does not override restrictions of 
 The project repository stores prompts, references/provenance metadata, story/shot specifications, generation logs, review decisions, subtitle/script masters and links to cloud outputs. Do not commit credentials, private tokens or large generated media unless explicitly approved and appropriate.
 
 **Acceptance test:** a future pilot must be creatable from ChatGPT using connected MCP tools, without requiring the owner to animate or render locally. If the available free account cannot generate a commercially usable pilot, document the blocker and wait for owner direction rather than silently switching to local software or paid services.
+
+
+## Live account recheck — 2026-12-28 (after PR #2 merge)
+
+See [Sprint 1 Acceptance Evidence](SPRINT_1_ACCEPTANCE_EVIDENCE.md) for the full evidence and official links. Key corrections to the earlier provider snapshot:
+- Higgsfield Free balance is **10 credits**. A price-only quote for one 4-second, 720p, 9:16 Seedance 2.6 text-to-video shot returned **28 credits**. The two remaining free counters are feature-specific motion-control and Cameo attempts, not general text-to-video. A limited trial is eligible but inactive and must not be started without approval.
+- Higgsfield Editing Room's timeline renderer is described in the connected MCP tool as a no-cost MP4 assembly route for up to 200 clips, with optional audio. This is a promising cloud assembly capability but has not been tested with episode media.
+- Runway Free has 0 credits and no available video-generation models in the connected workspace.
+- HeyGen Free has a remaining video allowance, but Free Plan outputs are licensed only for personal, non-commercial and internal evaluation use under current Terms §3(c), so they are not acceptable for monetized pilot content.
+- **Decision:** no complete, commercially usable, zero-budget MCP generation + assembly path is currently verified. Keep Sprint 1 open; do not generate media or spend credits until the owner approves a route and pilot.
