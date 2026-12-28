@@ -11,7 +11,7 @@ CURRENT STATUS
 - PR #1 and #2 were merged by the owner. PR #3 remains open, draft, mergeable and unmerged:
   https://github.com/amirali4602/animated-story-studio/pull/3
 - Branch: research/sprint-01-zero-budget-mcp-gate.
-- Last known PR head before this session's documentation commits: e90c64de518eae0e2c5560dec24009dcd4ba50c6. Refresh live state first.
+- Latest verified PR head after documentation marker repair: 7e1ddbb22739c61276ef0aced965c190b3d8e669. Refresh live state first.
 - Main baseline at last refresh: 555dbb24c43f7cce05e25fbd30eacb1d66ff85e1.
 - Never merge PR #3 without explicit owner approval.
 
@@ -20,7 +20,7 @@ MANDATORY FIRST ACTIONS
 2. Fetch PR #3, inspect exact head, diff, changed paths, reviews, review threads, mergeability and exact-head Actions.
 3. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/PROJECT_CONTEXT.md, docs/RESEARCH.md, docs/SPRINT_1_RESEARCH.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CONTENT_POLICY.md, docs/WORKFLOW.md, docs/CHATGPT_HANDOFF.md, stories/sources/zal-simurgh-rights.md, stories/pilots/zal-simurgh/EPISODE_001.md, all pilot prompts and this file.
 4. Verify the docs and prompt on the exact current PR branch head.
-5. The previous exact head e90c64de518eae0e2c5560dec24009dcd4ba50c6 failed Actions runs #104 (push) and #105 (pull_request): scripts/validate_project.py requires the exact marker "MANDATORY END-OF-SESSION DELIVERABLE" in prompts/NEXT_STEP.md. This session should have repaired the marker; verify CI on the new exact head and inspect logs if it fails.
+5. The previous exact head e90c64de518eae0e2c5560dec24009dcd4ba50c6 failed Actions runs #104/#105 because the exact required handoff heading was missing. The marker has now been repaired. Push run #111 passed on exact head 7e1ddbb22739c61276ef0aced965c190b3d8e669; refresh PR run #112 completion and verify any later commits against their exact SHA.
 6. Do not repeat or resubmit the completed Genjutsu experiment.
 
 PERMANENT AI-FIRST PRODUCTION REQUIREMENT
