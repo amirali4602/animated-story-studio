@@ -48,3 +48,17 @@ Use the same brief when comparing prompt revisions. Evaluate prompt clarity, com
 - Is the expected output testable?
 - Does it avoid model-specific parameters unless the model adapter is attached?
 - Does it explicitly preserve the USD 0 / approval gate?
+
+## Case G — Story-to-storyboard workflow
+- Story: an original 75-second rescue tale with a clear beginning, discovery, choice, rescue and emotional resolution.
+- Inputs: approved script, character bible, environment bible, 9:16 target and six-shot limit.
+- Check: all canon beats covered, durations total 75 seconds, each shot has one main action, no invented plot events, continuity handoffs explicit.
+
+## Case H — Storyboard-to-shot package and motion plan
+- Shot: a large bird gently supports a wrapped infant with one wing and lifts slightly.
+- Invariants: bird silhouette and plumage, infant wrapping/scale, ledge geography, contact safety and screen direction.
+- Check: beginning/middle/end phases, one primary action, plausible support/contact, clear camera rationale, no anatomy morphing or unsupported rig/keyframe assumptions.
+
+## Case I — Production readiness gate
+- Scenario: model catalogue lists a video model, but account entitlement and exact batch cost are unknown.
+- Check: provider/model access, exact live schema, total batch/retry/audio/export cost, commercial rights and explicit owner batch approval are marked UNKNOWN or FAIL. Workflow must block production and must not submit a job.
