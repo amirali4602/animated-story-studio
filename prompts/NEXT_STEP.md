@@ -119,3 +119,61 @@ Then investigate cloud narration, music/SFX, multi-shot assembly, captions/local
 END-OF-SESSION REQUIREMENTS
 Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; update docs/CHATGPT_HANDOFF.md only if permanent rules change. Verify exact final commit, changed paths and Actions on the exact final SHA. Include the complete ready-to-copy next-session prompt in the final response.
 ```
+
+
+## CURRENT CONTINUATION PROMPT — 2026-12-28 Coverr access blocker
+This block supersedes all earlier Coverr connection and stale SHA/Actions notes above.
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+FIRST ACTIONS
+1. Refresh live GitHub main, PR #3, branches, issues, reviews, review threads, changed paths and Actions.
+2. PR #3 is draft/open/unmerged on branch:
+   research/sprint-01-zero-budget-mcp-gate
+3. Previous documentation head before this update:
+   5645f732709332c86dddccf1a9d92734c1570617
+4. Actions run #133 passed on that exact SHA. Verify Actions for the new exact head after the documentation update.
+5. The refreshed PR metadata reported mergeable=true. Never merge without explicit owner approval.
+6. Read PROJECT_STATE.md, TODO.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/CHATGPT_HANDOFF.md and prompts/NEXT_STEP.md.
+
+PERMANENT REQUIREMENTS
+- Budget USD 0.
+- Actual image, video, audio and 3D generation must use cloud AI connected through MCP.
+- No local animation/rendering dependency.
+- No paid generation, subscriptions, credits, top-ups or trial activation without explicit approval.
+- Never publish or merge without explicit approval.
+- Preserve reusable prompts as separate files.
+- Never request or accept credentials in chat. Use secure connector authentication only. If a key is disclosed, tell the owner to revoke/rotate it; never repeat or store it.
+
+APPROVED PILOT
+- Zal and the Simurgh.
+- 60–90 seconds, vertical 9:16.
+- Original prose and original artwork.
+- 2.5D storybook/cut-out direction.
+- Family-friendly general audience.
+- Genjutsu motion-transfer experiment visually accepted as proof of concept only. It is silent; narration/music/SFX remain separate. Do not regenerate.
+
+COVERR MCP — CURRENT BLOCKER
+Endpoint: https://mcp.coverr.co/mcp
+Official documentation: https://coverr.co/mcp
+Technical MCP API docs: https://api.coverr.co/docs/mcp
+License: https://coverr.co/license
+
+- No Coverr tools are currently exposed in this ChatGPT workspace.
+- Plugin-directory discovery did not find a Coverr connector.
+- OpenAI's current custom-MCP help article says custom MCP server connections are available for Business and Enterprise/Edu workspaces on web. The current ChatGPT account is Free. Do not tell the owner to connect it through a UI that is unavailable, and do not recommend a paid upgrade because the budget is USD 0. If an already-available eligible workspace exists, use its secure connector UI; otherwise pause and ask for direction.
+- The owner pasted an API key into chat during the prior session. Treat it as compromised and ask the owner to revoke it and create a replacement. Never use or repeat the exposed key. Never ask for the replacement in chat.
+- Coverr marketing FAQ claims Free includes 1,000 AI credits/month, but technical MCP docs say generation requires an active subscription and is not part of the free API tier. This conflict must be resolved with read-only get_account_status after a secure connection; do not infer free generation.
+- Once tools are actually exposed, read-only checks only: account plan/credit balance; active models and exact per-generation prices; duration/resolution/aspect-ratio limits; parallel limits; watermark/export restrictions; provider-specific commercial terms. Do not generate until zero cost and commercial usability are verified, and obtain separate explicit batch approval.
+- Coverr's own license permits commercial use/sale of user-created AI generations as between user and Coverr, but model-provider terms and IP/likeness checks apply. Free API stock-content posts need one Coverr attribution per post.
+
+THEN INVESTIGATE
+- Cloud narration, music/SFX, multi-shot assembly, captions/localization and final MP4 export.
+- Higgsfield cloud Editing Room is proven only for a single short clip, not a complete episode.
+- Do not use paid credits, start trials, publish, or merge.
+
+END-OF-SESSION REQUIREMENTS
+Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commit, changed paths and Actions on the exact final SHA. Include the complete ready-to-copy continuation prompt in the final response.
+```
