@@ -3,11 +3,14 @@
 ## Mission and scope
 Create a reusable studio workflow for animated story videos for YouTube and Instagram, including Roblox storytelling. Support 2D and 3D and distinct directions: anime-inspired, Roblox, stickman, cartoon, cinematic and clay/stop-motion. Languages: English, Persian and German. Budget: USD 0 until explicitly changed.
 
-## Creative production system
-See `docs/SPRINT_1_RESEARCH.md` for current evidence and the full comparison.
-- Recommended zero-budget core: Blender for 3D and Grease Pencil 2D; OpenToonz/Krita for dedicated 2D; Kdenlive default editor, Shotcut fallback; DaVinci Resolve optional after hardware check.
-- Roblox Studio is the specific free 3D rig/animation workflow for Roblox-style storytelling; audit each third-party asset/IP.
-- No AI video generation dependency in the pilot. Connected Runway workspace currently has 0 credits; Higgsfield Free has limited credits/watermark risk; HeyGen Free output is non-commercial.
+## Creative production system — AI-first and MCP-operated
+See `docs/AI_GENERATION_ARCHITECTURE.md` for the permanent production architecture and `docs/SPRINT_1_RESEARCH.md` for earlier tool research.
+- All animation and video generation must use cloud AI services connected to ChatGPT through MCP. The owner must not need to animate or render on the local PC.
+- ChatGPT handles creative direction, story/shot design, prompt construction, reference planning, connected generation, review and iteration.
+- Connected providers currently include Higgsfield, Runway and HeyGen. Their model availability, account balances, free-tier restrictions and commercial terms differ; connected does not mean usable at no cost.
+- Cloud video editing, stitching, captioning and localization are preferred when supported by a connected MCP tool. Do not silently substitute local software if cloud assembly is unavailable; explain the gap and ask first.
+- Blender, OpenToonz, Krita, Roblox Studio, Kdenlive and DaVinci Resolve are not required production dependencies. They may only be optional alternatives if the owner approves.
+- Roblox-inspired AI animation is distinct from actual Roblox gameplay capture; use authorized footage/assets if gameplay is specifically required.
 
 ## Pilot candidate and format
 - Candidate #1: Zal and the Simurgh, based on Ferdowsi's Shahnameh and the 1900 James Atkinson translation. Source transcription needs scan/Persian cross-check and a completed rights record before scripting/publishing.
