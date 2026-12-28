@@ -16,3 +16,7 @@ Check:
 - Rights/provenance, AI disclosures and audience classification.
 
 Return a blocker-first report with timestamps and accept / revise / reject. Do not infer platform compliance without current official requirements.
+
+## Required inputs and output contract
+Inputs: [FINAL_ASSEMBLY], [APPROVED_SCRIPT], [SHOT_LIST], [CONTINUITY_BIBLES], [AUDIO_PLAN], [SUBTITLE_FILES], [DELIVERY_SPEC], [RIGHTS_REGISTER].
+Return a blocker-first report with timestamp, category, expected condition, observed condition, severity, evidence and repair action. Separate technical validation from subjective editorial judgement. Verify all language versions independently. If a property cannot be inspected from supplied evidence, mark UNKNOWN. Do not claim platform compliance without current official rules and account-specific evidence.
