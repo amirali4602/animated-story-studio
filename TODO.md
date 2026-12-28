@@ -96,5 +96,10 @@
 - [ ] Owner connects Coverr remote MCP (`https://mcp.coverr.co/mcp`) using their own account/API key. Do not request or store credentials in chat.
 - [ ] After connection, read account balance, model catalog, exact model prices, generation duration/resolution, watermarks/export limits and model-specific commercial terms. Do not generate until the selected shot is confirmed to cost zero and rights pass.
 - [ ] Validate cloud narration, music/SFX, multi-shot assembly, captions/localization and final export. Higgsfield single-clip render alone is insufficient.
-- [ ] Fix `prompts/NEXT_STEP.md` to include exact validator marker `MANDATORY END-OF-SESSION DELIVERABLE`; rerun Actions and verify success against the exact new PR head. Prior head `e90c64de518eae0e2c5560dec24009dcd4ba50c6` failed runs #104/#105 for this missing marker.
+- [x] Fix `prompts/NEXT_STEP.md` to include exact validator marker `MANDATORY END-OF-SESSION DELIVERABLE`; push run #111 passed on exact commit `7e1ddbb22739c61276ef0aced965c190b3d8e669` (PR run #112 also passed the validation step; final run completion was still processing at this check).
 - [ ] Keep PR #3 draft/unmerged; never merge without explicit owner approval.
+
+
+## Exact-head documentation validation — 2026-12-28
+- [x] Repair the required handoff heading marker in `prompts/NEXT_STEP.md`.
+- [x] GitHub Actions push run #111 completed successfully on exact commit `7e1ddbb22739c61276ef0aced965c190b3d8e669`; the PR #3 run #112 also completed its validation step successfully (cleanup was still running at the last observation).
