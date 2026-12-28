@@ -13,7 +13,7 @@ CURRENT STATUS
 - PR #2 is an open draft:
   https://github.com/amirali4602/animated-story-studio/pull/2
 - Current branch: research/sprint-01-acceptance-evidence.
-- Refresh the live PR #2 head; the last known head before this update was 156d5c239060b4a3beae04f6cb6ed4aa890b7afa.
+- Refresh the live PR #2 head; the last verified PR head before the final handoff metadata refresh was 6b4062574bc3dad9e1798bcb8c04790b315f9a9e.
 - The owner clarified a permanent requirement: all animation/video generation must be done by cloud AI tools connected to ChatGPT through MCP. Do not require the owner's PC or local software for animation/rendering.
 - New architecture document: docs/AI_GENERATION_ARCHITECTURE.md.
 - PR #2 contains the historical source-rights correction, conditional Zal/Simurgh rights record and documentation-integrity GitHub Actions workflow. Never merge without explicit owner approval.
