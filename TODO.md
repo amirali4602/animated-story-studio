@@ -136,3 +136,8 @@
 - [ ] Once a secure Coverr connection is genuinely exposed as tools, perform read-only account status, model catalogue/prices, generation history, limits and model-provider rights checks. No generation until cost is confirmed zero and commercial terms are acceptable; obtain separate explicit batch approval.
 - [ ] Continue validating cloud narration, music/SFX, multi-shot assembly, captions/localization and final MP4 export only after a viable zero-budget connection path exists.
 - [ ] Verify Actions on the new exact final documentation commit; keep PR #3 unmerged absent explicit owner approval.
+
+
+## Verification checkpoint — 2026-12-28
+- [x] Verify GitHub Actions run #141 passed on exact documentation commit `52b654c58a571456e932507e71c9f0d338bfa748` (required docs and handoff prompt job).
+- [ ] Re-run/verify exact-head Actions after any subsequent repository changes; do not rely on run #141 for a newer SHA.
