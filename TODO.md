@@ -179,3 +179,18 @@
 - GitHub Actions push run #198 passed on exact SHA `304515ad4d507021ecca3f240f410c5097c20f35`; pull_request run #199 for the same SHA was still queued at the last status check.
 - PR #4 is draft/open/unmerged and REST mergeability reports true; PR #3 is draft/open/unmerged and mergeable. No PR #4 reviews or inline review threads.
 - PR #4 currently changes 39 files. No media generation, paid credits, trial activation, publishing or merging occurred.
+
+## Sprint 2 prompt quality audit and workflow expansion — 2026-12-28
+- [x] Review all 12 2D/3D style prompts for meaningful visual differentiation and rights-safe wording.
+- [x] Review all production, localization, adapter, composition and run-record prompts for missing inputs and unclear output contracts.
+- [x] Add explicit input/output contracts to production prompts and EN/FA localization prompts.
+- [x] Add master creative brief workflow with canon/proposal/unknown separation and provenance requirements.
+- [x] Add reusable story-to-storyboard workflow with beat coverage and runtime accounting.
+- [x] Add storyboard-to-shot-package workflow with continuity handoffs and one-shot scope.
+- [x] Add 2D/3D animation blocking and motion-planning workflow.
+- [x] Add production readiness checklist covering provider entitlement, exact schema, full batch cost, rights and separate owner approvals.
+- [x] Expand text-only prompt evaluation cases to cover workflows and fail-closed production gating.
+- [ ] Add consistent output-contract sections to the remaining German localization and prompt-run record template.
+- [ ] Run the fixed text-only cases against all workflow files and record a desk-review scorecard.
+- [ ] Verify push and pull_request Actions on the new exact PR #4 head after all changes.
+- [ ] Complete Sprint 2 acceptance review; keep PR #4 draft/unmerged and do not merge either PR without explicit owner approval.
