@@ -57,3 +57,16 @@
 - [ ] Reassess YouTube Made for Kids classification against the actual finished video before upload.
 - [ ] Keep the unused Cameo attempt unless a separate suitable workflow and consenting/owner-authorized human photo use case are approved.
 - [ ] Do not spend the remaining 10 paid Higgsfield credits or activate the eligible limited trial without explicit approval.
+
+
+## Live experiment and cloud assembly verification — 2026-12-28
+- [x] Poll the exact existing Genjutsu job to terminal: `22493e61-f7a7-4d15-81d3-299b02317c8f` completed; 7-second 1280×720 MP4, 0 paid credits.
+- [x] Open/display the completed motion-transfer result for owner review (media ID `f8663287-acd4-43cd-b99e-3cdcf838630f`).
+- [ ] Owner assesses motion fidelity, artifacts and whether this experiment is useful; do not treat it as final episode footage.
+- [x] Test cloud-only Editing Room MP4 timeline rendering using the authorized experiment clip; render job `2b5bf8c6-2d02-413b-a3e5-c10770eb0a66` completed and output displayed (same 7-second clip).
+- [ ] Validate a multi-shot 60–90 second episode timeline with narration, captions and localization once appropriate authorized assets exist.
+- [ ] Find a complete commercially usable zero-budget MCP generation path for the remaining shots. Model catalogue availability is not free access; balance still shows 10 paid credits, 0 Genjutsu free attempts and no unlimited trial allowance.
+- [ ] Continue to preserve Cameo attempt (1 remaining); do not spend it for the Simurgh bird shot.
+- [ ] Confirm Instagram residence/account country and later verify actual YouTube channel country/in-account eligibility.
+- [ ] Reassess Made for Kids classification against the actual finished video before upload.
+- [ ] Keep Sprint 1 open until all acceptance gates pass; no paid generation, trial activation, publishing or PR merge without explicit owner approval.
