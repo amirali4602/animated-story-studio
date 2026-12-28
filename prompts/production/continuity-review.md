@@ -17,3 +17,7 @@ Report findings under:
 - Accidental text, logos, watermarks or third-party IP.
 
 Classify each issue as blocker, major, minor or acceptable variation. Cite the exact visible moment/region where possible. Do not claim a detail is wrong if it cannot be observed. End with accept / revise / reject and concrete repair instructions.
+
+## Required inputs and output contract
+Inputs: [SHOT_OR_OUTPUT], [APPROVED_SCRIPT], [CHARACTER_BIBLE], [ENVIRONMENT_BIBLE], [PREVIOUS_SHOT], [NEXT_SHOT_PACKAGE], [STYLE_PROMPT], [ASPECT_RATIO].
+Return a finding table with severity, observed timestamp/region, expected invariant, actual observation, confidence and specific repair. Separate observable defects from unverified assumptions. End with accept/revise/reject and list unresolved items; never infer invisible details.
