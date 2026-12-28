@@ -107,4 +107,9 @@
 
 ## Follow-up handoff refresh — 2026-12-28
 - [x] Refresh `prompts/NEXT_STEP.md` with the new Coverr-first next action and the exact prior successful validation SHA.
-- [ ] Verify GitHub Actions for the latest handoff-only commit `0fdcd3f2282b4be30f453607894054535eef3e0f` before reporting final CI status.
+- [x] Verify GitHub Actions for the final documentation head `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`: push run #122 and pull_request run #123 both passed.
+
+
+## Final exact-head validation — 2026-12-28
+- [x] GitHub Actions push run #122 passed on exact PR head `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`.
+- [x] GitHub Actions pull_request run #123 passed on exact PR head `8bf8498b20c4d4f84f81ac721b7971e9d4139f14`.
