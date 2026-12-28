@@ -447,3 +447,64 @@ NEXT WORK
 END-OF-SESSION REQUIREMENTS
 Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md every session. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commits, changed paths and Actions on exact final SHAs. Include the complete ready-to-copy continuation prompt in the final response.
 ```
+
+
+## FINAL CURRENT CONTINUATION PROMPT — 2026-12-28 prompt desk review complete
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+MANDATORY FIRST ACTIONS
+1. Refresh live GitHub main, PR #3 and PR #4, branches, issues, reviews, review threads, changed paths and Actions.
+2. PR #3 is draft/open/unmerged on research/sprint-01-zero-budget-mcp-gate; last verified head 910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2. Its pull_request run #146 and push run #145 passed on that exact SHA.
+3. PR #4 is draft/open/unmerged on feat/sprint-02-prompt-library-foundation, stacked on PR #3. Previous head before this final handoff update: 2c5576f51462d9a4eebefc284a19029d5dc1bf45. Refresh the actual current head and never reuse older Actions as evidence for it.
+4. Verify push and pull_request Actions on the actual current PR #4 head. The immediately prior handoff head 048be742ce15ff37667956190358b62265e40294 had push run #237 and pull_request run #238 queued/in progress; neither had completed when last checked.
+5. PR #4's raw GitHub API reported mergeable=true, mergeable_state=unstable while checks were running. Refresh this; do not treat the connector's temporary mergeable=false response as final.
+6. Never merge either PR without explicit owner approval.
+7. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, docs/PROMPT_LIBRARY_DESK_REVIEW.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md and prompts/NEXT_STEP.md.
+
+PERMANENT REQUIREMENTS
+- Budget USD 0.
+- Actual image, video, audio and 3D generation must use cloud AI connected through MCP.
+- No local animation/rendering dependency.
+- No paid generation, subscriptions, credits, top-ups or trial activation without explicit approval.
+- Never publish or merge without explicit approval.
+- Preserve reusable prompts as separate files.
+- Never request or accept credentials in chat. If a key is disclosed, tell the owner to revoke/rotate it; never repeat or store it.
+- A model catalogue or public voice list is not proof of free generation or commercial rights.
+- Keep provider-specific parameters out of provider-neutral prompts until the connected model schema is inspected.
+
+APPROVED PILOT
+- Zal and the Simurgh, 60–90 seconds, vertical 9:16.
+- Original prose and original artwork.
+- 2.5D storybook/cut-out direction.
+- Family-friendly general audience.
+- Genjutsu motion-transfer experiment visually accepted as proof of concept only; it is silent. Do not regenerate. Narration/music/SFX remain separate.
+
+SPRINT 1 — PRODUCTION GATE
+- Creative research, source/rights review and pilot pre-production are complete.
+- Still blocked on a complete commercially usable USD 0 MCP video-generation route and full multi-shot cloud assembly.
+- YouTube channel does not yet exist; later verify country/account eligibility. Instagram account country/residence and in-account eligibility remain unverified.
+- Do not use paid credits, start a trial, or use HeyGen Free output for monetized pilot production.
+- Keep production gated until evidence exists.
+
+SPRINT 2 — PROMPT LIBRARY
+- Added five reusable story-to-shot workflows under prompts/workflows/.
+- Reviewed and strengthened all 12 style prompts; all are version 1.1 with style-specific output contracts.
+- Strengthened all eight production prompts and all three EN/FA/DE localization prompts with required inputs and output contracts.
+- Added text-only test cases G–I and `docs/PROMPT_LIBRARY_DESK_REVIEW.md`.
+- Desk-review scores are editorial completeness scores only; no model generation or media-output validation occurred.
+- Updated PROJECT_STATE.md, TODO.md, ROADMAP.md, README.md, prompt specification, rubric, indexes, run-record template and this handoff.
+
+NEXT WORK
+1. Refresh and verify Actions on the final exact PR #4 head, including run IDs, event, status, conclusion and SHA. Inspect workflow logs and fix any validator failure on the branch.
+2. If exact-head Actions pass, perform a final diff/changed-path and PR mergeability review. Keep PR #4 draft and both PRs unmerged pending owner approval.
+3. Do a focused second pass on any desk-review finding or missing placeholder; do not start media generation.
+4. If appropriate, add a reusable shot continuity ledger and multilingual narration/subtitle timing workflow, preserving separate files and provider neutrality.
+5. Continue provider-independent work while waiting for owner-added plugins. Keep provider checks read-only where possible; do not generate or spend credits.
+6. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md, then verify changed paths and Actions on the exact final SHA.
+
+END-OF-SESSION REQUIREMENTS
+Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md every session. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commits, changed paths and Actions on exact final SHAs. Include the complete ready-to-copy continuation prompt in the final response.
+```
