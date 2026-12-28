@@ -35,3 +35,19 @@ For each finding record exact claim, official URL, check date, account/region co
 ## Sprint 1 report
 
 See [docs/SPRINT_1_RESEARCH.md](SPRINT_1_RESEARCH.md) for official terms, style pipeline comparisons, platform policies, story-source audit, ranked candidates, multilingual continuity and zero-budget pilot workflow.
+
+
+## AI-first MCP production architecture — 2026-12-28
+
+The owner clarified that animation/video generation must be performed by cloud AI tools connected to ChatGPT through MCP, not by software running on the owner's PC. This supersedes the earlier local-software-first production recommendation. See [AI_GENERATION_ARCHITECTURE.md](AI_GENERATION_ARCHITECTURE.md) for the architecture and complete capability boundaries.
+
+### Live MCP connector check — 2026-12-28
+
+- **Higgsfield:** authenticated MCP connection. Live video model catalogue includes Seedance 2.6 as default, Kling 4.5 Preview, MAGI-2, Muse Video 2.0 and other providers/models. Free-generation counters currently expose one Genjutsu/motion-control group use and one Cameo use; these are feature-specific and do not establish a general text-to-video allowance. Do not start a trial or paid generation without owner approval.
+- **Runway:** authenticated MCP connection, personal workspace on Free plan, 0 plan credits and 0 purchased credits. Live account discovery returned no available video models on the current plan; video generation is plan-gated. Keep integration but do not assume current generation access.
+- **HeyGen:** authenticated MCP connection, Free plan. Current profile response did not expose a usable credit balance. The previously checked Free terms restrict output to personal/non-commercial use, so do not use Free outputs in monetized publishing.
+- MCP tools exposed by the connected services include image/video/audio/3D generation and, depending on provider, video editing, stitching, captions and localization. Each operation still requires current model/account verification.
+
+### Decision
+
+Cloud AI generation through MCP is now a permanent project requirement. Local animation/rendering software is not a required dependency. Prefer cloud editing and assembly through MCP; if unsupported by connected tools, explain the gap and ask before recommending local tools or paid alternatives. No paid plans, credits, generations or trials without explicit owner approval.
