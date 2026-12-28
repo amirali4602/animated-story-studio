@@ -13,7 +13,7 @@
 - PR #1 merged by the owner on 2026-12-28 at 06:46:30Z; PR #2 merged by the owner at 07:06:57Z.
 - Current `main` baseline: `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`; post-merge documentation validation run #38 passed on that exact SHA.
 - Current work: draft PR #3, [live zero-budget MCP acceptance evidence](https://github.com/amirali4602/animated-story-studio/pull/3), branch `research/sprint-01-zero-budget-mcp-gate`.
-- Last verified PR #3 head: `b04b7e86a4b8380c9ef80b4d7bfbb4480be615eb`; Actions run #46 is queued for that exact SHA at the latest check. Recheck before reporting success.
+- Last verified PR #3 head before this state/handoff refresh: `bfc3066404e6dfa5dfd16e79bdbeb03e1ff1b471`; GitHub Actions run #51 completed successfully on that exact SHA. Refresh the actual current head and check its workflow result before reporting success.
 - PR #3 changes five files: `PROJECT_STATE.md`, `TODO.md`, `docs/AI_GENERATION_ARCHITECTURE.md`, `docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md`, and `prompts/NEXT_STEP.md`.
 - Branches observed: `main`, `research/sprint-01-acceptance-evidence`, `research/sprint-01-creative-system`, and `research/sprint-01-zero-budget-mcp-gate`.
 - No open issues were returned. PR #3 remains a draft and must not be merged without explicit owner approval.
