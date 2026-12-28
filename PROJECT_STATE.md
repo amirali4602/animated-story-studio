@@ -1,20 +1,21 @@
 # Project State
 
-**Updated:** 2026-12-27  
+**Updated:** 2026-12-28  
 **Repository:** https://github.com/amirali4602/animated-story-studio  
 **Default branch:** `main`  
-**Current work branch:** `research/sprint-01-creative-system`  
-**Pull request:** [#1 — Sprint 1 research and zero-budget pilot workflow](https://github.com/amirali4602/animated-story-studio/pull/1)  
+**Latest verified main commit at session start:** `9789b514fa6b2dd10a003d16c56a45c7f3419ebb`  
+**Current work branch:** `research/sprint-01-acceptance-evidence`  
+**Open draft PR:** [#2 — verify Zal source and add project documentation CI](https://github.com/amirali4602/animated-story-studio/pull/2)  
 **Current sprint:** Sprint 1 — Research and Creative System  
-**Status:** **IN PROGRESS — research pass recorded in draft PR #1; final acceptance gates remain open.**
+**Status:** **IN PROGRESS — owner clarified that all animation/video generation must use cloud AI tools connected to ChatGPT through MCP; local animation/rendering is not a required workflow.**
 
-## Live repository baseline (refreshed 2026-12-27)
-- Default branch: `main`.
-- Latest main commit at session start: `0265633b534dcfd972c39109cbdfa56392ace2b8`.
-- Repository was public; one branch (`main`) existed before this work; no open issues or pull requests.
-- No GitHub Actions workflow runs or published releases were returned. No CI workflow is configured/verified in this snapshot.
-- Recursive tree at the baseline was complete (`truncated=false`) and included the expected foundation docs, story catalogue, templates and prompt/production/publishing folders.
-- Sprint 0 foundation is complete. Existing project rules and permanent next-session handoff requirement remain in force.
+## Live repository state
+- PR #1 “docs: Sprint 1 research and zero-budget pilot workflow” merged on 2026-12-28 at 06:46:30Z.
+- Merge commit: `9789b514fa6b2dd10a003d16c56a45c7f3419ebb`.
+- Branches observed: `main`, `research/sprint-01-creative-system`, and the current evidence branch.
+- No open issues were returned.
+- The documentation-integrity GitHub Actions workflow is active. Run #26 failed on `200e0b70580f1c0aa483cdb00d16b04a9037d0eb` because the handoff heading did not match the validator's required marker; the prompt heading was corrected. Run #28 passed on `756cad5d8ff26e7829c5a600718e22777faa282b`; after final state/prompt updates, run #32 also passed on exact current commit `bb2fae078fdfd427cda228f9cdc892a7f50d5fa4` (job: Required docs and handoff prompt). Verify again after any subsequent doc updates.
+- PR #1 changed seven files and was merged by the owner. Its source branch remains visible.
 
 ## Project decisions and permanent constraints
 - Support 2D and 3D.
@@ -22,42 +23,30 @@
 - Platforms: YouTube and Instagram.
 - Languages: English, Persian and German.
 - Budget: USD 0 unless explicitly changed by the owner.
-- No paid subscriptions, purchases or paid generation without explicit approval.
+- No paid subscriptions, purchases, paid generation or trial starts without explicit approval.
 - Keep every reusable prompt in a separate file.
-- Preserve research and evidence in GitHub.
-- Never invent tool capabilities, free credits, pricing, availability or copyright permissions.
-- Every work session must finish with a complete, ready-to-copy next-session prompt in both `prompts/NEXT_STEP.md` and the final response.
+- Preserve research and evidence in GitHub; never invent capabilities, credits, pricing, availability or copyright permissions.
+- Never merge a PR without explicit owner approval.
+- Every work session must finish with a complete, ready-to-copy next-session prompt in `prompts/NEXT_STEP.md` and the final response.
 
-## Sprint 1 research snapshot
-See `docs/SPRINT_1_RESEARCH.md` and `docs/RESEARCH.md`.
-- Higgsfield connected: Free plan, 10 credits; limited free-generation counters; MCP limited trial eligible but not active. No trial started.
-- Runway connected: Free plan, workspace reports 0 credits. Official Free plan page describes a one-time 125-credit allocation, but that is not present in the connected workspace reading.
-- HeyGen connected: Free plan; account reports 1 remaining video, 1 Video Agent and 1 digital-twin allowance. Official terms restrict Free output to personal/non-commercial use; excluded from monetized pilot.
-- Zero-budget production recommendation: Blender (3D and Grease Pencil 2D), OpenToonz/Krita (2D), Kdenlive/Shotcut (editing); Roblox Studio for Roblox-specific 3D.
-- Top pilot story candidate: Zal and the Simurgh, based on the Shahnameh. The 1900 Atkinson translation is a promising public-domain source, but the online transcription needs verification against the scan and Persian text before script approval.
-- Recommended pilot format: 60–90 seconds, vertical 9:16, one canonical beat sheet, separate English/Persian/German scripts, narration and subtitles; original-prose adaptation.
-- YouTube and Meta AI disclosure, child-directed content and monetization policies are recorded in the research doc.
+## Sprint 1 research status
+- Connected account snapshot from 2026-12-27 is documented in `docs/SPRINT_1_RESEARCH.md`; recheck balances before production.
+- Cloud-first AI generation architecture is documented in `docs/AI_GENERATION_ARCHITECTURE.md`; Higgsfield, Runway and HeyGen MCP integrations are connected.
+- Live 2026-12-28 check: Higgsfield exposes video/image/audio/3D generation tools and video models, but the currently visible free counters are feature-specific; Runway is Free with 0 credits and no video models available; HeyGen is Free and its free outputs are non-commercial under the previously checked terms.
+- Local animation/rendering tools are no longer the default or a required production dependency. Cloud assembly/editing through MCP is preferred; any local fallback requires owner approval.
+- The directly checked Atkinson scan is catalogued as a 1892 Routledge copy, not a 1900 edition. It was cross-checked against the Persian Shahnameh text on Ganjoor and scholarly reference material. Rights record: `stories/sources/zal-simurgh-rights.md`.
+- Top pilot candidate remains Zal and the Simurgh. Proposed format: 60–90 seconds, vertical 9:16, original-prose 2.5D storybook/cut-out animation, separate EN/FA/DE scripts and subtitles. This is a recommendation, not owner approval.
+- YouTube's expanded YPP includes Germany at country-list level; the owner's actual channel country/account eligibility is unknown. Instagram eligibility depends on residence, product availability and account standing; verify in Professional Dashboard.
+- Audience classification remains undecided (general audience vs child-directed).
 
-## Sprint 1 acceptance gates still open
-- [ ] Check DaVinci Resolve hardware requirements against the user's actual machine.
-- [ ] Verify the Atkinson source scan and Persian original; complete the story rights record.
-- [ ] Verify country/account-specific YouTube YPP and Instagram monetization eligibility.
-- [ ] Choose intended audience classification and secure owner approval for pilot story/style.
-- [ ] Finish the remaining research gaps and record evidence before marking Sprint 1 complete.
+## Sprint 1 acceptance gates
+- [x] Cross-check the Persian Zal source against the historical Atkinson scan and scholarly references; document corrected edition metadata and conditional rights assessment.
+- [x] Record the owner's cloud AI/MCP-only animation-generation requirement and document connected provider capabilities and limitations.
+- [ ] Verify actual YouTube channel country and Instagram professional-account country/residence and in-account monetization eligibility.
+- [ ] Confirm intended audience classification and owner approval of pilot story/style.
+- [ ] Verify the documentation-integrity GitHub Actions run against the exact final PR head.
+- [ ] Verify commercial-capable zero-budget MCP generation path and cloud assembly feasibility before pilot production.
+- [ ] Complete Sprint 1 acceptance review before beginning the prompt-library sprint.
 
-## Pull request and verification
-- Draft PR #1: https://github.com/amirali4602/animated-story-studio/pull/1
-- Branch: `research/sprint-01-creative-system`.
-- PR opened from base `main` at `0265633b534dcfd972c39109cbdfa56392ace2b8`.
-- PR creation snapshot: head `060d5ae82b4050e498c65fe580cd679dec6880e8`, 7 commits, 7 changed files.
-- No Actions workflow run is claimed; repository returned no runs.
-- PR is intentionally unmerged. Do not merge without explicit owner approval.
-- Refresh the live PR head SHA and changed paths before continuing; this state document itself is included in a subsequent update commit.
-
-## Mandatory end-of-session handoff
-**Every ChatGPT work session MUST finish with a complete, ready-to-copy next-action prompt for the next ChatGPT session.**
-- Update `prompts/NEXT_STEP.md` with repository, exact status, next authorized task, first checks, constraints and acceptance criteria.
-- Include the prompt in the final response in a copyable code block.
-- Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; update `docs/CHATGPT_HANDOFF.md` whenever project rules change.
-- Verify the prompt exists and is current before ending. A summary or offer to continue is not sufficient.
-- If interrupted, include a truthful continuation prompt with the blocker and safe next step.
+## End-of-session handoff
+Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; update `docs/CHATGPT_HANDOFF.md` whenever rules change. Verify exact final commit and changed paths. Include the complete ready-to-copy next-session prompt in the final response. A summary or offer to continue is not sufficient.

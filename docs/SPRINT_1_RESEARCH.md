@@ -1,6 +1,8 @@
+> **Architecture decision added 2026-12-28:** The owner requires all animation/video generation to be performed by cloud AI tools connected to ChatGPT through MCP, not by local software. This supersedes the local-toolchain-first pilot recommendation in the historical research below. The current architecture, live provider capability snapshot and generation controls are documented in [AI_GENERATION_ARCHITECTURE.md](AI_GENERATION_ARCHITECTURE.md). Local editor hardware checks are no longer a Sprint 1 gate; cloud assembly capability and commercially usable MCP generation access are the relevant gates. The remaining story/platform/audience acceptance gates still apply.
+
 # Sprint 1 Research — Creative System and Zero-Budget Pilot
 
-**Research snapshot:** 2026-12-27  
+**Research snapshot:** 2026-12-28 (evidence update; initial account snapshot remains 2026-12-27)  
 **Repository baseline:** `0265633b534dcfd972c39109cbdfa56392ace2b8`  
 **Status:** Research pass completed; Sprint 1 acceptance remains OPEN pending a local editor/hardware fit check and source-text verification before production.
 
@@ -205,3 +207,45 @@ Assign stable IDs to story, episode, character, environment, prop, costume, shot
 - Instagram monetization policy: https://srt.facebook.com/help/instagram/512371932629820
 - Wikisource 1900 edition index: https://en.wikisource.org/wiki/Index:Persian_Literature_(1900),_vol._1.djvu
 - Wikisource Atkinson Zal chapter: https://en.wikisource.org/wiki/Persian_Literature/Volume_1/The_Sh%C3%A1h_N%C3%A1meh/Z%C3%A1l,_the_Son_of_S%C3%A1m
+
+
+## 10. Sprint 1 evidence update — 2026-12-28
+
+### 10.1 Corrected Atkinson edition identification and source cross-check
+
+The earlier research note described the Atkinson source as a 1900 edition. That description was imprecise and is corrected here.
+
+- The digitized scan used for direct comparison is *The Sháh Námeh of the Persian Poet Firdausi*, translated and abridged by James Atkinson and edited by Rev. J. A. Atkinson. Wikimedia Commons/Internet Archive catalogue metadata identifies this particular scan as a Routledge publication dated **1892**; its title page names both translator and editor. The relevant chapter is headed “Zál, the Son of Sám” and begins on printed page 49 of the scan.
+- Encyclopaedia Iranica's bibliography distinguishes Atkinson's 1832 translation from the revised edition edited by James Augustus Atkinson in 1886 and a 1898 reprint. Do not call the checked scan a 1900 edition. The catalogue metadata and bibliographic record should be cited separately rather than conflated.
+- A separate Qatar National Library record identifies the 1832 edition as translated and abridged by James Atkinson and edited by J. A. Atkinson, with a “No Known Copyright” rights statement. This supports historical provenance but is not a substitute for jurisdiction-specific legal advice.
+- Cross-check completed against the Persian text of Ferdowsi's *Shahnameh*, “Manuchehr, section 2 — story of Zal, the white-haired newborn son of Sam” on Ganjoor. The Persian passage records the white-haired birth, Sam's rejection and abandonment of the infant, the Simurgh finding and raising him, Sam's remorseful dream, and the Simurgh returning Zal to his father with a feather as a future aid. The Atkinson scan covers the same core sequence, though it is an abridged English rendering and differs in details/wording.
+- Encyclopaedia Iranica's scholarly entry on Simorgh independently describes the bird as Zal's savior, tutor and guardian in Ferdowsi's Shahnameh. The Fitzwilliam Museum's manuscript entry independently summarizes the infant rescue and return-to-Sam episode.
+- Rights decision: the underlying medieval story is an appropriate candidate for an original adaptation. The 1892 scan is catalogued as public domain in the United States; the 1832 edition has a “No Known Copyright” statement in the Qatar National Library catalogue. This does **not** create a universal rights guarantee for every territory or every edition/editorial contribution. Write fresh prose from verified story events; do not copy Atkinson's wording, Ganjoor's modern commentary/translation, modern illustrations, scans' layout, or recordings. Create original Simurgh artwork and retain source attribution in the production record.
+
+Evidence checked 2026-12-28:
+- 1892 scan and metadata: https://commons.wikimedia.org/wiki/File:The_Shah_Nameh_of_the_Persian_poet_Firdausi_(IA_shahnamehofpersi00firdiala).pdf
+- Direct scan, “Zál, the Son of Sám”, printed pp. 49–52: https://upload.wikimedia.org/wikipedia/commons/8/84/The_Shah_Nameh_of_the_Persian_poet_Firdausi_%28IA_shahnamehofpersi00firdiala%29.pdf#page=85
+- Bibliography of English Shahnameh translations: https://www.iranicaonline.org/articles/sah-nama-translations-iii-english/
+- Persian source, Ganjoor, Manuchehr section 2: https://ganjoor.net/ferdousi/shahname/manoochehr/sh2
+- Scholarly Simorgh entry: https://www.iranicaonline.org/articles/simorg/
+- Fitzwilliam Museum manuscript context: https://shahnameh.fitzmuseum.cam.ac.uk/explore/objects/no-45-the-simorgh-restores-zal-to-sam
+- Qatar National Library 1832 edition record: https://ediscovery.qnl.qa/islandora/object/QNL:00021856
+
+### 10.2 DaVinci Resolve hardware gate
+
+- The current Blackmagic Design support catalogue identifies DaVinci Resolve 21 / 21.1 releases in 2026. The current download page states minimum OS versions, including Windows 10 Creators Update, but the public page inspected did not provide a complete current RAM/CPU/GPU/VRAM specification.
+- The project therefore must not repeat the older Resolve 20 feature/hardware assumptions as a confirmed Resolve 21 compatibility decision.
+- Hardware fit remains **UNVERIFIED** until the owner provides OS version, CPU, installed RAM, GPU model and dedicated/shared VRAM, and available free storage. Kdenlive remains the default zero-budget editor until then.
+- Evidence: https://www.blackmagicdesign.com/uk/support and https://www.blackmagicdesign.com/tw/event/davinciresolvedownload
+
+### 10.3 Publishing eligibility and audience gate
+
+- YouTube's current expanded YPP documentation lists Germany among supported countries/regions; the full YPP availability page is broader. This is only a country-level program availability check, not proof that this user's channel is based in Germany or eligible to monetize. Channel country and AdSense/payment eligibility must be confirmed from the owner's actual account.
+- Instagram Partner Monetization Policies state that creators must reside in an eligible country where the specific monetization product is available, maintain an established presence and comply with payment/content rules. High-volume repetitive template content without meaningful individual creative/editorial contribution may be ineligible. Country and product eligibility still require the account's Professional Dashboard.
+- Do not infer the publishing account country from device location, estimated location, residence history or language. Ask the owner for the country actually configured on the YouTube channel and the country/residence associated with the Instagram professional account.
+- Audience classification remains undecided. The owner must state whether the pilot is intended for a general audience or specifically directed to children; the creative brief and upload metadata must follow that decision.
+- Evidence: https://support.google.com/youtube/answer/13429240, https://support.google.com/youtube/answer/7101720, https://srt.facebook.com/help/instagram/512371932629820
+
+### 10.4 GitHub validation
+
+A lightweight GitHub Actions documentation-integrity workflow is included in PR #2. It checks required project documents and the mandatory next-session prompt using Python's standard library. GitHub has returned no workflow run or status for the current PR head; do not report tests as passing until a run is available and tied to the exact commit.

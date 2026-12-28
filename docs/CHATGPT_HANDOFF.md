@@ -24,6 +24,7 @@
 5. State what is verified, unknown and next.
 
 ## Rules
+- **AI-first generation requirement:** all animation/video generation must run through cloud AI providers connected to ChatGPT via MCP. Do not require the owner to animate or render locally. Prefer MCP cloud assembly/editing; ask before proposing local tools or paid alternatives when a cloud capability is missing. Check live plan/model access, balance, costs and commercial terms before generation.
 Preserve research in GitHub. Never invent capabilities, credits, pricing, rights or permissions. Keep reusable prompts separate. Support English, Persian and German. Budget stays USD 0 unless explicitly changed. No purchase/subscription/paid generation without approval. Never claim completion/testing without evidence. Do not start a later sprint before acceptance of the current sprint.
 
 ## Final response
