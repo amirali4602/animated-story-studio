@@ -1,7 +1,7 @@
 # 3D Style Prompt — Minimal Stylized Stick Figure
 
 **ID:** STYLE-3D-STICK-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Simple rigged 3D characters for action and comedy.
 
 ## Inputs
@@ -20,3 +20,6 @@ Avoid changing rig topology, disconnected joints, rubbery deformation, visual cl
 
 ## Review
 Check joint continuity, balance, contact, silhouette and whether the character remains identifiable from multiple angles.
+
+## Output contract
+Return one original minimal 3D character frame or one clearly bounded shot in [ASPECT_RATIO]. Keep connected simple forms, joint proportions, balance and negative space readable. Do not imply a downloadable rig, topology or deterministic keyframe control unless the selected tool supports it. Define motion separately.
