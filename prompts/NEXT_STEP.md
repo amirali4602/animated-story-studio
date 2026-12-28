@@ -13,7 +13,7 @@ CURRENT STATUS
 - PR #2 is an open draft:
   https://github.com/amirali4602/animated-story-studio/pull/2
 - Current branch: research/sprint-01-acceptance-evidence.
-- Refresh the live PR #2 head; the last verified PR head before the final handoff metadata refresh was 6b4062574bc3dad9e1798bcb8c04790b315f9a9e.
+- Refresh the live PR #2 head; the last verified PR head before this final state/prompt update was 756cad5d8ff26e7829c5a600718e22777faa282b.
 - The owner clarified a permanent requirement: all animation/video generation must be done by cloud AI tools connected to ChatGPT through MCP. Do not require the owner's PC or local software for animation/rendering.
 - New architecture document: docs/AI_GENERATION_ARCHITECTURE.md.
 - PR #2 contains the historical source-rights correction, conditional Zal/Simurgh rights record and documentation-integrity GitHub Actions workflow. Never merge without explicit owner approval.
@@ -23,7 +23,7 @@ MANDATORY FIRST ACTIONS
 2. Inspect PR #2 exact head SHA, diff, changed paths, reviews, checks and mergeability.
 3. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/PROJECT_CONTEXT.md, docs/RESEARCH.md, docs/SPRINT_1_RESEARCH.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/CONTENT_POLICY.md, docs/WORKFLOW.md, docs/CHATGPT_HANDOFF.md, stories/sources/zal-simurgh-rights.md and prompts/NEXT_STEP.md.
 4. Verify the docs and prompt files on the exact current branch head.
-5. Check GitHub Actions for the exact current PR head and run the docs validation workflow if needed. Do not claim tests passed without an exact-SHA successful run.
+5. Check GitHub Actions for the exact current PR head. The last confirmed success was run #28 on 756cad5d8ff26e7829c5a600718e22777faa282b; verify the latest run after this handoff update. Do not claim tests passed for a newer SHA until its own run succeeds.
 6. Recheck live MCP provider capabilities and account access before planning any generation; do not generate media in this research/documentation task.
 
 PERMANENT AI-FIRST PRODUCTION REQUIREMENT
