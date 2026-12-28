@@ -40,3 +40,22 @@ Each prompt file should include:
 - A prompt is not marked production-approved merely because it produces an attractive still image.
 - Record model, date, exact prompt version, parameters, job ID, output reference, cost source and reviewer decision in a run log.
 - No generation is authorized by this specification. Existing USD 0 and explicit approval gates always apply.
+
+## Reusable workflow layer
+The `prompts/workflows/` directory defines a provider-neutral sequence:
+1. Master creative brief.
+2. Approved story to storyboard.
+3. Storyboard to one-shot packages.
+4. Animation blocking and motion plan.
+5. Production readiness checklist.
+
+A workflow must declare required inputs, output structure, failure conditions and owner gates. If a required input is missing, mark it as an owner question instead of inventing it. Use stable IDs for stories, shots, characters, environments and assets so references can be traced across files.
+
+## Placeholder and output contract
+- Every bracketed placeholder must be defined in an Inputs section or inherited explicitly from a named approved document.
+- Use `[OWNER INPUT REQUIRED: ...]` for decisions that cannot be inferred safely.
+- Every production prompt must specify a testable output structure and review criteria.
+- Separate creative direction from provider-specific model parameters.
+- Keep image, video, audio and 3D operations distinct; do not assume one model or provider supports all modalities.
+- Distinguish planning approval, generation-batch approval and publishing approval. They are separate gates.
+- A zero-cost check must cover the entire batch and any retries, audio, upscaling, storage and export—not merely the first generation call.
