@@ -15,7 +15,7 @@ CURRENT VERIFIED STATUS (2026-12-28)
 - Draft PR #2: https://github.com/amirali4602/animated-story-studio/pull/2. Refresh its live head and PR status.
 - New evidence record: stories/sources/zal-simurgh-rights.md.
 - Important correction: the Atkinson scan directly checked is catalogued as a 1892 Routledge edition, not a 1900 edition. The Persian text cross-check is complete; rights remain conditional for specific territories and modern contributions.
-- No CI result is claimed. A documentation-integrity GitHub Actions workflow is being added in the current branch; run and inspect it against the exact PR head.
+- No CI result is claimed. A documentation-integrity GitHub Actions workflow is present and active in PR #2; GitHub returned no run/status for the current PR head. Recheck Actions after refreshing the head; do not claim tests passed without an exact-SHA run.
 - Never merge a PR without explicit owner approval.
 
 MANDATORY FIRST ACTIONS
@@ -27,7 +27,7 @@ MANDATORY FIRST ACTIONS
 6. Do not repeat the completed Persian-text/1892-scan cross-check unless new evidence contradicts it.
 
 REMAINING SPRINT 1 ACCEPTANCE GATES
-1. Resolve DaVinci Resolve 21 hardware fit. The public Blackmagic download page currently confirms OS minimums but did not expose a complete current RAM/CPU/GPU/VRAM specification. Ask the owner for OS version, CPU, installed RAM, GPU model and dedicated/shared VRAM, and free storage. Keep Kdenlive as default until verified.
+1. Verify DaVinci Resolve 21 hardware fit. The public Blackmagic download page currently confirms OS minimums but did not expose a complete current RAM/CPU/GPU/VRAM specification. Ask the owner for OS version, CPU, installed RAM, GPU model and dedicated/shared VRAM, and free storage. Keep Kdenlive as default until verified.
 2. Verify YouTube and Instagram monetization for the owner's actual publishing account country/residence and exact account eligibility. Do not infer it from estimated location. Germany is listed for expanded YPP, but the channel's configured country and payment eligibility are unknown; Instagram product availability must be checked in Professional Dashboard.
 3. Ask the owner to choose the pilot audience classification: general audience or child-directed.
 4. Present the ranked pilot recommendation and ask for explicit approval of Zal and the Simurgh in a 60–90 second vertical 9:16, original-prose, 2.5D storybook/cut-out style. Do not start production or publish before owner approval and rights review.
