@@ -29,3 +29,17 @@
 - [ ] Never invent tool capability, credit, pricing or permission claims.
 - [ ] Verify exact final GitHub commit and changed paths before reporting completion.
 - [ ] Include the next-session prompt in the final response.
+
+
+## Sprint 1 acceptance evidence refresh — 2026-12-28
+- [x] Refresh live GitHub state after PR #2 merge; verify main SHA and exact main Actions run.
+- [x] Recheck Higgsfield, Runway and HeyGen live MCP account state, video model access and current free allowances.
+- [x] Price-check a minimal Seedance 2.6 vertical shot: 4 seconds at 720p costs 28 credits; Higgsfield balance is 10.
+- [x] Verify Higgsfield's documented no-cost Editing Room MP4 timeline renderer as a potential cloud assembly stage.
+- [x] Verify HeyGen Free output restrictions against current terms; not suitable for monetized outputs.
+- [x] Record official YouTube expanded YPP and Instagram partner monetization requirements.
+- [ ] Find a complete commercial-use, zero-budget MCP generation route before any production.
+- [ ] Owner confirms YouTube channel country and Instagram residence/account country; inspect in-account status.
+- [ ] Owner chooses general-audience vs child-directed classification.
+- [ ] Owner approves/declines Zal and the Simurgh pilot and proposed 2.5D storybook direction.
+- [ ] Do not spend remaining credits, consume feature-specific free attempts, or activate Higgsfield's eligible limited trial without explicit approval.
