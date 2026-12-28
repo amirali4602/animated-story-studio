@@ -213,3 +213,11 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Strengthened required inputs/output contracts in all eight production prompts and English/Persian localization prompts. Added a German output-contract update where present in the branch.
 - Added five reusable provider-neutral workflow prompts: master creative brief, story-to-storyboard, storyboard-to-shot package, animation blocking/motion plan and production readiness checklist. Added workflow index and three text-only test cases.
 - Sprint 1 generation gate remains blocked. No media jobs were submitted; no credits/trials spent; no publishing or merge.
+
+
+## Text-only prompt desk review — 2026-12-28
+- Added `docs/PROMPT_LIBRARY_DESK_REVIEW.md`, recording a structured text-only review of the 12 style prompts, eight production prompts, three localization prompts, five workflows, adapter guidance and run-record template.
+- All 12 style prompts are now version 1.1 and include a style-specific output contract. The 2D paper/card cut-out direction is explicitly distinguished from 3D clay miniature construction; style prompts no longer imply provider support for rigging, editable assets or deterministic motion.
+- Production and localization prompts now declare required inputs and testable deliverables. Text-only cases A–I cover style/task briefs, multilingual work, runtime/coverage, motion continuity and fail-closed production readiness.
+- Scores in the desk-review report are editorial completeness scores only; no model output or actual media quality was evaluated.
+- PR #4's final SHA and exact-head Actions must be refreshed after the final handoff update. PR #3 remains at `910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2`; no merge or publication is authorized.
