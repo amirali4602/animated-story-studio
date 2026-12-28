@@ -246,4 +246,4 @@ Evidence checked 2026-12-28:
 
 ### 10.4 GitHub validation
 
-A lightweight GitHub Actions documentation-integrity workflow is being introduced with this evidence update. It checks required project documents and the mandatory next-session prompt using Python's standard library. A successful result must be verified on the exact PR head/commit before tests are reported as passing.
+A lightweight GitHub Actions documentation-integrity workflow is included in PR #2. It checks required project documents and the mandatory next-session prompt using Python's standard library. GitHub has returned no workflow run or status for the current PR head; do not report tests as passing until a run is available and tied to the exact commit.
