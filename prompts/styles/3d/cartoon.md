@@ -1,7 +1,7 @@
 # 3D Style Prompt — Original Stylized Cartoon 3D
 
 **ID:** STYLE-3D-CARTOON-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Family-friendly expressive 3D storytelling.
 
 ## Inputs
@@ -20,3 +20,6 @@ Do not imitate a specific studio, franchise, artist or existing character. Avoid
 
 ## Review
 Check appeal, facial readability, material consistency, grounded contact and stable identity.
+
+## Output contract
+Return one original stylized 3D cartoon frame or one clearly bounded shot in [ASPECT_RATIO]. Emphasize appealing broad forms, readable facial acting, tactile but restrained materials and grounded contact. Keep it distinct from cinematic realism and miniature clay stop-motion. Define motion separately.
