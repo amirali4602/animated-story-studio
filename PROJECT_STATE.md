@@ -14,7 +14,7 @@
 - Merge commit: `9789b514fa6b2dd10a003d16c56a45c7f3419ebb`.
 - Branches observed: `main`, `research/sprint-01-creative-system`, and the current evidence branch.
 - No open issues were returned.
-- No GitHub Actions workflow runs or commit statuses were returned for the PR #2 head at the first check. This branch adds an active documentation-integrity workflow configured for pull requests and pushes to any branch. The workflow run must be verified against the final PR head before tests are claimed as passed.
+- The documentation-integrity GitHub Actions workflow is active. Run #26 failed on `200e0b70580f1c0aa483cdb00d16b04a9037d0eb` because the handoff heading did not match the validator's required marker; the prompt heading was corrected. Run #28 passed on exact commit `756cad5d8ff26e7829c5a600718e22777faa282b` (job: Required docs and handoff prompt). Verify again against the final head after any subsequent doc updates.
 - PR #1 changed seven files and was merged by the owner. Its source branch remains visible.
 
 ## Project decisions and permanent constraints
