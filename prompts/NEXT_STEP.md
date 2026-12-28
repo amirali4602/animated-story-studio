@@ -88,3 +88,34 @@ PERMANENT CONSTRAINTS
 MANDATORY END-OF-SESSION DELIVERABLE
 Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; update docs/CHATGPT_HANDOFF.md if rules change. Verify exact final commit and changed paths. Verify GitHub Actions against the exact final SHA. Include the complete ready-to-copy next-session prompt in the final response.
 ```
+
+
+## CURRENT CONTINUATION PROMPT — refreshed 2026-12-28
+
+Copy this block for the next session; it supersedes stale head/CI notes earlier in this file.
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+FIRST: refresh live GitHub state (main, PR #3, branches, issues, reviews, review threads, changed paths and Actions). PR #3 is draft/open/unmerged on branch research/sprint-01-zero-budget-mcp-gate. Last confirmed head: efdba524bfc90ba0e7da087cd86fb9a3233ce278. Exact-head Actions passed: push run #126 (52256330011) and pull_request run #127 (52256340526). Reverify before relying on them. Never merge without explicit owner approval.
+
+Read PROJECT_STATE.md, TODO.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/CHATGPT_HANDOFF.md and prompts/NEXT_STEP.md.
+
+OWNER DECISIONS / PERMANENT RULES
+- USD 0 budget; no paid generation, subscriptions, top-ups or trials without explicit approval.
+- All actual image/video/audio/3D generation must use cloud AI connected through MCP; no local production dependency.
+- Approved pilot: Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose/art, 2.5D storybook/cut-out direction, family-friendly general audience.
+- Genjutsu motion-transfer experiment was visually accepted as proof of concept only. It is silent. Do not regenerate; narration/music/SFX remain separate.
+- Never publish or merge without explicit approval.
+
+CURRENT BLOCKER / NEXT ACTION
+Coverr remote MCP endpoint: https://mcp.coverr.co/mcp
+Official docs: https://coverr.co/mcp ; license: https://coverr.co/license
+Coverr is not currently exposed as a connected tool in this workspace. Ask the owner to connect it through ChatGPT's supported custom MCP connector using their own credentials; never ask for secrets in chat. Once connected, inspect account balance, exact models, per-shot costs, durations/resolutions, watermarks/export limits and model-provider commercial terms READ-ONLY. Do not generate until a selected workflow is verified to cost zero and commercially usable, and get separate explicit approval before any generation batch.
+
+Then investigate cloud narration, music/SFX, multi-shot assembly, captions/localization and final MP4 export. Higgsfield cloud Editing Room is proven only for a single short clip, not a complete episode. Keep remaining paid credits/trial untouched and Cameo unused for the bird shot.
+
+END-OF-SESSION REQUIREMENTS
+Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; update docs/CHATGPT_HANDOFF.md only if permanent rules change. Verify exact final commit, changed paths and Actions on the exact final SHA. Include the complete ready-to-copy next-session prompt in the final response.
+```
