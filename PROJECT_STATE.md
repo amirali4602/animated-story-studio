@@ -174,3 +174,8 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Security incident: an API key was pasted into chat. Do not copy it into any file, commit, issue, prompt, or tool call. Owner should revoke it and create a replacement before any future connection. Never request or accept replacement secrets in chat; use only the connector's secure authentication UI.
 - No Coverr account, model, cost, duration, resolution, watermark/export or model-provider terms were verified live. No generation was started. No paid credits, subscription, top-up or trial was used. No publishing or merge occurred.
 - Next: owner must first rotate the exposed key. Then determine whether an eligible ChatGPT workspace/custom-MCP connection is already available without additional spend. If not, report the platform blocker and wait for owner direction; do not silently substitute another provider or change the AI-via-ChatGPT-MCP requirement.
+
+
+## Exact-head verification checkpoint — 2026-12-28
+- The documentation update commit `52b654c58a571456e932507e71c9f0d338bfa748` was validated by GitHub Actions pull_request run #141 (`Project documentation validation`), conclusion `success`; the required docs/handoff job passed.
+- PR #3 remains open, draft, unmerged and mergeable. Refresh the live head and exact-head Actions at the start of the next session.
