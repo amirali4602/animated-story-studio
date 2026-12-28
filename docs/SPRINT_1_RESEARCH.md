@@ -1,3 +1,5 @@
+> **Architecture decision added 2026-12-28:** The owner requires all animation/video generation to be performed by cloud AI tools connected to ChatGPT through MCP, not by local software. This supersedes the local-toolchain-first pilot recommendation in the historical research below. The current architecture, live provider capability snapshot and generation controls are documented in [AI_GENERATION_ARCHITECTURE.md](AI_GENERATION_ARCHITECTURE.md). Local editor hardware checks are no longer a Sprint 1 gate; cloud assembly capability and commercially usable MCP generation access are the relevant gates. The remaining story/platform/audience acceptance gates still apply.
+
 # Sprint 1 Research — Creative System and Zero-Budget Pilot
 
 **Research snapshot:** 2026-12-28 (evidence update; initial account snapshot remains 2026-12-27)  
