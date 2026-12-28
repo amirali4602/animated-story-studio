@@ -190,3 +190,10 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - No generation jobs were submitted; no credits or trial were used. No publishing or merging occurred.
 - Sprint 1 remains IN PROGRESS because a commercially usable USD 0 video generation route and full multi-shot cloud assembly are unverified. Sprint 2 prompt-library foundation is IN PROGRESS in parallel; this does not waive Sprint 1's production gate.
 - Next: refresh exact PR #3 and #4 heads, review paths/mergeability/reviews, verify exact-head Actions. Then add prompt examples / model-neutral adapter guidance and a repeatable prompt evaluation test matrix. Keep production and publication gated.
+
+
+## Sprint 2 continuation — 2026-12-28: prompt evaluation and pilot composition
+- Added provider-neutral adapter guidance in `prompts/adapters/README.md`; it requires live schema, entitlement, cost, watermark and rights checks before any generation request.
+- Added fixed text-only evaluation cases in `prompts/PROMPT_TEST_CASES.md` for 2D anime-inspired, 2D Roblox-inspired, stickman, 3D clay stop-motion, cinematic 3D and EN/FA/DE localization. These are desk-review cases; no generation was performed.
+- Added two composed Zal/Simurgh prompt examples for shots 05 and 06 in `prompts/pilots/zal-simurgh/12-composed-prompt-examples.md`, using existing approved pilot prompts. These are text-only and do not authorize generation.
+- Latest Sprint 2 branch head after these additions: `b50840b55288cc4900fda16383cdfc70deddf917`. Refresh PR #4 and exact-head Actions before reporting final validation.
