@@ -124,3 +124,15 @@
 - [ ] After connection, perform read-only account, model, price, export/watermark and model-specific rights checks. No generation until zero cost and commercial permissions are verified.
 - [ ] Validate cloud audio, multi-shot assembly, subtitles/localization and final MP4 export.
 - [ ] Keep PR #3 draft/unmerged; never merge or publish without explicit approval.
+
+
+## Live continuation update — 2026-12-28: Coverr connection blocked
+- [x] Refresh PR #3, main, branches, review state, changed paths and exact-head Actions.
+- [x] Verify PR #3 remains draft/open/unmerged and currently mergeable; exact pre-update head `5645f732709332c86dddccf1a9d92734c1570617`.
+- [x] Verify Actions run #133 passed on that exact head SHA.
+- [x] Recheck Coverr official MCP API docs, license and ChatGPT custom-MCP availability; record conflicting Free-generation statements.
+- [ ] Owner revokes the API key disclosed in chat and creates a replacement; never paste the replacement into chat or GitHub.
+- [ ] Resolve the ChatGPT custom-MCP access blocker without paid plan changes: current account is Free, while OpenAI's current custom MCP documentation lists Business and Enterprise/Edu. If no eligible workspace is already available, pause Coverr connection rather than recommend spending.
+- [ ] Once a secure Coverr connection is genuinely exposed as tools, perform read-only account status, model catalogue/prices, generation history, limits and model-provider rights checks. No generation until cost is confirmed zero and commercial terms are acceptable; obtain separate explicit batch approval.
+- [ ] Continue validating cloud narration, music/SFX, multi-shot assembly, captions/localization and final MP4 export only after a viable zero-budget connection path exists.
+- [ ] Verify Actions on the new exact final documentation commit; keep PR #3 unmerged absent explicit owner approval.
