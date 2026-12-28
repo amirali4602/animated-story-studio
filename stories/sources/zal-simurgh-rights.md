@@ -47,5 +47,4 @@
 - [ ] Owner confirms pilot story and 2.5D storybook/cut-out visual direction.
 - [ ] Owner confirms intended audience: general audience or child-directed.
 - [ ] Owner provides the country set on the YouTube channel and the country/residence associated with the Instagram professional account; check each product's current eligibility in-account.
-- [ ] Owner provides PC specs if DaVinci Resolve is still under consideration.
 - [ ] Before monetized release, recheck current territorial rights and source edition status for the actual publishing territories.
