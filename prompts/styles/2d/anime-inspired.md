@@ -1,7 +1,7 @@
 # 2D Style Prompt — Original Anime-Inspired Animation
 
 **ID:** STYLE-2D-ANIME-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Original 2D character-led story scenes.
 
 ## Inputs
@@ -20,3 +20,6 @@ Do not imitate a named franchise, studio, living artist or existing character. A
 
 ## Review
 Check silhouette readability, model-sheet consistency, expression clarity, clean line hierarchy, colour separation and safe margins.
+
+## Output contract
+Return one original 2D frame or one clearly bounded shot in [ASPECT_RATIO]. Preserve the supplied model-sheet landmarks and costume identifiers. If animation is intended, treat motion timing as a separate task brief; this style description alone does not specify frame rate, duration or provider controls. The output must remain original and free of generated lettering, logos and watermarks.
