@@ -108,3 +108,11 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Current video model catalogue exposes text-to-video options (including Seedance 2.6, Kling 4.5 Preview, MAGI-2 and Muse Video 2.0), but account balance exposes no general text-to-video free generation counter and no unlimited trial allowance (`unlim_available=false`). The 10-credit balance is insufficient for the previously checked 4-second Seedance 2.6 720p quote of 28 credits. Thus a complete zero-budget commercially usable generation path remains unverified.
 - Editing Room project listing was empty before the timeline test; the successful direct timeline render is the concrete cloud assembly evidence.
 - Sprint 1 remains IN PROGRESS. Next: owner review of displayed Genjutsu result; continue checking for a commercially usable no-cost MCP video-generation route without using paid credits/trial; if none exists, report the blocker and ask the owner before any paid/local fallback. Keep Cameo unused for this bird shot. Do not publish or merge.
+
+
+## Live continuation checkpoint — 2026-12-28
+- Current main baseline remains 555dbb24c43f7cce05e25fbd30eacb1d66ff85e1. PR #3 remains open, draft, unmerged; branch research/sprint-01-zero-budget-mcp-gate; latest head at refresh cb8d2ec0fc72aa7e5a8dfb9a58b55f4ccce7d047; mergeable true. No open issues found.
+- Provider refresh: Higgsfield Free 10 paid credits, Genjutsu free counter 0, Cameo 1, limited trial eligible/inactive; no general video free counter. Runway workspace has no available video models (fresh availability check). HeyGen Free has 1 regular video and 1 Video Agent video allowance remaining, plus 1 digital-twin allowance; existing project rights evidence says Free output is non-commercial.
+- Cloud Editing Room single-clip MP4 render succeeded, but complete multi-shot episode assembly is not verified. No complete commercially usable zero-budget MCP generation path is verified.
+- No push or pull_request Actions runs were returned for exact head cb8d2ec0fc72aa7e5a8dfb9a58b55f4ccce7d047; run #83 applies only to older head d00ed947daa1d8f9c6c154b1632121b1cff8bde3.
+- Sprint 1 remains IN PROGRESS; no paid generation, trial activation, publishing or PR merge.
