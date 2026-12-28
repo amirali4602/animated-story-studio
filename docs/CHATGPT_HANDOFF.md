@@ -50,3 +50,9 @@ Summarize changes, exact commit/PR, verification, limitations, sprint gate and n
 - HeyGen account rechecked: Free plan; 1 regular video, 1 Video Agent video and 1 digital-twin allowance remaining, reset 2026-12-31 UTC. Existing project evidence says Free output is non-commercial; do not use for monetized pilot unless current terms establish otherwise.
 - Higgsfield Editing Room cloud renderer completed a single-clip MP4 test. Multi-shot episode, narration, captions and localization remain unverified.
 - Latest PR head at this refresh: cb8d2ec0fc72aa7e5a8dfb9a58b55f4ccce7d047. No Actions runs were returned for that SHA on push or pull_request; do not report CI success for it.
+
+
+## Credential hygiene and custom MCP availability
+- Never ask the owner to paste API keys, OAuth secrets, access tokens or passwords into chat. Never copy secrets into GitHub, project documentation, prompts, issues or logs. Use the provider's secure connector authentication UI.
+- If a secret is accidentally disclosed in chat, treat it as compromised: tell the owner to revoke/rotate it before use. Do not repeat, store, test or attempt to use the disclosed value.
+- Before instructing the owner to add a custom remote MCP connector, verify current ChatGPT plan/workspace eligibility using current OpenAI documentation. As of 2026-12-28, OpenAI's help article lists custom MCP server connections for Business and Enterprise/Edu workspaces on web; do not assume the feature is available on Free. Never recommend a paid plan as a workaround while the project budget is USD 0. Source: https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt
