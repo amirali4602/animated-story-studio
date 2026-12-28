@@ -12,3 +12,6 @@ A sprint closes only with evidence. Costs and scope changes require explicit app
 
 ## Sprint 2 foundation progress — 2026-12-28
 The initial prompt library now includes a specification, evaluation rubric, run-record template, 12 distinct 2D/3D style prompts, eight production task prompts, three localization prompts, provider-neutral adapter guidance, six fixed text-only evaluation cases and two composed pilot shot examples. Remaining Sprint 2 work: desk-review the full library, identify missing placeholders/constraints, refine templates and complete acceptance evidence. No generation is authorized.
+
+## Sprint 2 workflow layer — 2026-12-28
+The library now includes five reusable workflows that connect the approved creative brief to storyboards, individual shot packages, motion blocking and production readiness. Eight production prompts and two localization prompts gained explicit input/output contracts. Three additional text-only cases test runtime accounting, one-shot continuity and fail-closed provider/cost gating. Next acceptance work is a complete desk-review scorecard and exact-head CI. No media generation is authorized; Sprint 1's commercial zero-budget production gate remains blocked.
