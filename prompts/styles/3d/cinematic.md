@@ -1,7 +1,7 @@
 # 3D Style Prompt — Cinematic 3D Animation
 
 **ID:** STYLE-3D-CIN-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Dramatic 3D story shots with controlled camera language.
 
 ## Inputs
@@ -20,3 +20,6 @@ Avoid gratuitous camera movement, inconsistent shadows, physically impossible co
 
 ## Review
 Check spatial continuity, lighting motivation, camera readability, material stability and emotional purpose.
+
+## Output contract
+Return one original cinematic 3D frame or one clearly bounded shot in [ASPECT_RATIO]. Communicate spatial relationships, motivated lighting, atmospheric depth and deliberate lens/framing choices. Preserve physically coherent staging; avoid confusing camera motion with subject action. Define motion separately.
