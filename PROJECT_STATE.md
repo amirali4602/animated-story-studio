@@ -7,7 +7,7 @@
 **Current work branch:** `research/sprint-01-acceptance-evidence`  
 **Open draft PR:** [#2 — verify Zal source and add project documentation CI](https://github.com/amirali4602/animated-story-studio/pull/2)  
 **Current sprint:** Sprint 1 — Research and Creative System  
-**Status:** **IN PROGRESS — PR #1 merged; source cross-check completed; hardware, account-country and audience gates remain open.**
+**Status:** **IN PROGRESS — owner clarified that all animation/video generation must use cloud AI tools connected to ChatGPT through MCP; local animation/rendering is not a required workflow.**
 
 ## Live repository state
 - PR #1 “docs: Sprint 1 research and zero-budget pilot workflow” merged on 2026-12-28 at 06:46:30Z.
@@ -31,8 +31,9 @@
 
 ## Sprint 1 research status
 - Connected account snapshot from 2026-12-27 is documented in `docs/SPRINT_1_RESEARCH.md`; recheck balances before production.
-- Zero-budget toolchain: Blender, OpenToonz/Krita, Kdenlive/Shotcut; Roblox Studio for Roblox-specific 3D.
-- DaVinci Resolve current support catalogue has moved to Resolve 21; hardware fit is not verified.
+- Cloud-first AI generation architecture is documented in `docs/AI_GENERATION_ARCHITECTURE.md`; Higgsfield, Runway and HeyGen MCP integrations are connected.
+- Live 2026-12-28 check: Higgsfield exposes video/image/audio/3D generation tools and video models, but the currently visible free counters are feature-specific; Runway is Free with 0 credits and no video models available; HeyGen is Free and its free outputs are non-commercial under the previously checked terms.
+- Local animation/rendering tools are no longer the default or a required production dependency. Cloud assembly/editing through MCP is preferred; any local fallback requires owner approval.
 - The directly checked Atkinson scan is catalogued as a 1892 Routledge copy, not a 1900 edition. It was cross-checked against the Persian Shahnameh text on Ganjoor and scholarly reference material. Rights record: `stories/sources/zal-simurgh-rights.md`.
 - Top pilot candidate remains Zal and the Simurgh. Proposed format: 60–90 seconds, vertical 9:16, original-prose 2.5D storybook/cut-out animation, separate EN/FA/DE scripts and subtitles. This is a recommendation, not owner approval.
 - YouTube's expanded YPP includes Germany at country-list level; the owner's actual channel country/account eligibility is unknown. Instagram eligibility depends on residence, product availability and account standing; verify in Professional Dashboard.
@@ -40,10 +41,11 @@
 
 ## Sprint 1 acceptance gates
 - [x] Cross-check the Persian Zal source against the historical Atkinson scan and scholarly references; document corrected edition metadata and conditional rights assessment.
-- [ ] Compare current DaVinci Resolve requirements with actual PC specifications; ask owner for OS, CPU, RAM, GPU/VRAM and free storage if needed.
+- [x] Record the owner's cloud AI/MCP-only animation-generation requirement and document connected provider capabilities and limitations.
 - [ ] Verify actual YouTube channel country and Instagram professional-account country/residence and in-account monetization eligibility.
 - [ ] Confirm intended audience classification and owner approval of pilot story/style.
 - [ ] Verify the documentation-integrity GitHub Actions run against the exact final PR head.
+- [ ] Verify commercial-capable zero-budget MCP generation path and cloud assembly feasibility before pilot production.
 - [ ] Complete Sprint 1 acceptance review before beginning the prompt-library sprint.
 
 ## End-of-session handoff
