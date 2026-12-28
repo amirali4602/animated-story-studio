@@ -142,3 +142,8 @@ Keep Sprint 1 open. Ask the owner for the three editorial/account decisions abov
 - CI refresh for prior PR #3 head `e90c64de518eae0e2c5560dec24009dcd4ba50c6`: pull_request run #105 and push run #104 both failed. The validator failure is specific and reproducible: `prompts/NEXT_STEP.md` is missing the exact required heading marker `MANDATORY END-OF-SESSION DELIVERABLE`; the file used a different heading. Fix the heading and rerun CI on the new exact head. Do not report CI as passing until the new exact-head run succeeds.
 - PR #3 remains open, draft, mergeable and unmerged; no review submissions or inline review threads. Do not merge without explicit owner approval.
 - Sprint 1 remains IN PROGRESS. Coverr connection and read-only account/model/cost verification are the next gate. Do not use paid credits, start trials, publish, or move to Sprint 2 until the complete commercial zero-budget route and cloud audio/assembly path are validated.
+
+
+## Documentation CI repair — 2026-12-28
+- The previous exact PR head `e90c64de518eae0e2c5560dec24009dcd4ba50c6` failed push run #104 and PR run #105 because `prompts/NEXT_STEP.md` did not contain the validator's exact required marker `MANDATORY END-OF-SESSION DELIVERABLE`.
+- The marker was restored. Push run #111 passed on exact commit `7e1ddbb22739c61276ef0aced965c190b3d8e669`. PR run #112's validation step also passed; cleanup was still running at the last observation.
