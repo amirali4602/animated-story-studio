@@ -98,7 +98,7 @@ Copy this block for the next session; it supersedes stale head/CI notes earlier 
 Continue Animated Story Studio:
 https://github.com/amirali4602/animated-story-studio
 
-FIRST: refresh live GitHub state (main, PR #3, branches, issues, reviews, review threads, changed paths and Actions). PR #3 is draft/open/unmerged on branch research/sprint-01-zero-budget-mcp-gate. Last confirmed head: efdba524bfc90ba0e7da087cd86fb9a3233ce278. Exact-head Actions passed: push run #126 (52256330011) and pull_request run #127 (52256340526). Reverify before relying on them. Never merge without explicit owner approval.
+FIRST: refresh live GitHub state (main, PR #3, branches, issues, reviews, review threads, changed paths and Actions). PR #3 is draft/open/unmerged on branch research/sprint-01-zero-budget-mcp-gate. Previous head before this handoff correction: 32d4b874d3a21bb1be806b484406eb29bcdaedac. Push run #126 and pull_request run #127 passed on the older head efdba524bfc90ba0e7da087cd86fb9a3233ce278 only. No Actions runs were returned for 32d4b874... or any newer head; verify Actions on the live final head. The last PR metadata refresh reported mergeable=false (possibly recalculating); inspect fresh mergeability before any review/merge discussion. Never merge without explicit owner approval.
 
 Read PROJECT_STATE.md, TODO.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/CHATGPT_HANDOFF.md and prompts/NEXT_STEP.md.
 
