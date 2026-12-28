@@ -194,3 +194,12 @@
 - [ ] Run the fixed text-only cases against all workflow files and record a desk-review scorecard.
 - [ ] Verify push and pull_request Actions on the new exact PR #4 head after all changes.
 - [ ] Complete Sprint 2 acceptance review; keep PR #4 draft/unmerged and do not merge either PR without explicit owner approval.
+
+## Sprint 2 desk-review completion — 2026-12-28
+- [x] Add `docs/PROMPT_LIBRARY_DESK_REVIEW.md` with text-only scores and findings for style, production, localization, workflows, adapter guidance and run record.
+- [x] Add explicit output contracts and bump all 12 style prompt versions to 1.1.
+- [x] Distinguish 2D paper/card cut-out from 3D clay miniature construction and avoid implying editable rigs or deterministic provider controls.
+- [x] Add explicit EN/FA/DE localization output contracts and owner-readable QA requirements.
+- [ ] Complete owner acceptance review of Sprint 2; no merge without explicit approval.
+- [ ] Verify push and pull_request Actions on the final exact PR #4 SHA after the final handoff commit.
+- [ ] Keep Sprint 1 production gated until full commercial-use USD 0 MCP generation and multi-shot cloud assembly are verified.
