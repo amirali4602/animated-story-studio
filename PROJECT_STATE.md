@@ -133,3 +133,10 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Hugging Face Inference Providers Free accounts currently have no included inference credits; not a zero-budget video alternative.
 - Exact prior PR head CI: run #105 (pull_request) and #104 (push) failed on `e90c64de518eae0e2c5560dec24009dcd4ba50c6`. Validator requires exact marker `MANDATORY END-OF-SESSION DELIVERABLE` in `prompts/NEXT_STEP.md`; fix it before relying on CI.
 - Sprint 1 remains IN PROGRESS. Next: repair the handoff heading, rerun exact-head CI, and wait for owner to connect Coverr before read-only entitlement/cost verification. No paid generation, trial activation, publishing, or PR merge.
+
+
+## Verification after owner review — 2026-12-28
+- Documentation updates are on PR #3 branch. Latest observed commit after marker repair: `7e1ddbb22739c61276ef0aced965c190b3d8e669`.
+- GitHub Actions push run #111 passed on that exact SHA. PR run #112 validation step passed; final cleanup was still in progress at last observation. Do not claim both runs fully completed until refreshed.
+- Changed documentation paths: `docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md`, `docs/AI_GENERATION_ARCHITECTURE.md`, `PROJECT_STATE.md`, `TODO.md`, `prompts/NEXT_STEP.md`.
+- Owner visually accepted the Genjutsu clip as a motion-transfer proof of concept and noted it is silent. Audio remains separate. Coverr MCP is a promising unverified candidate; owner connection and read-only account/model/price checks are required.
