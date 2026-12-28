@@ -80,3 +80,10 @@
 - [ ] Verify a commercially usable USD 0 cloud MCP video-generation path; do not start a trial or spend credits.
 - [ ] Validate multi-shot cloud assembly, narration, captions and localization after suitable authorized clips exist.
 - [ ] Run documentation CI against the exact latest PR head; no Actions run was returned for cb8d2ec0fc72aa7e5a8dfb9a58b55f4ccce7d047.
+
+
+## Exact-head verification follow-up — 2026-12-28
+- [x] Recheck PR #3 review state: no submitted reviews or inline review threads; PR remains open, draft and mergeable.
+- [x] Refresh the AI generation architecture provider snapshot with current Higgsfield, Runway and HeyGen entitlements.
+- [ ] Verify documentation-integrity Actions on the final exact PR head; no run has yet been returned for recent documentation commits.
+- [ ] Obtain owner assessment of the displayed Genjutsu experiment before accepting or rejecting motion transfer for the pilot.
