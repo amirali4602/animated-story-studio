@@ -51,8 +51,8 @@
 - [x] Create original English narration draft and eight-shot storyboard in stories/pilots/zal-simurgh/EPISODE_001.md.
 - [x] Create separate reusable style, character and per-shot prompts in prompts/pilots/zal-simurgh/.
 - [x] Use the owner-authorized included free Genjutsu attempt for a motion-transfer proof of concept; job 22493e61-f7a7-4d15-81d3-299b02317c8f.
-- [ ] Wait for Genjutsu job completion and review the result for motion fidelity, visual artifacts, output rights and usefulness.
-- [ ] Determine a no-cost, commercially usable generation route for the remaining shots and test cloud assembly using authorized episode clips.
+- [x] Wait for Genjutsu job completion; job completed and result displayed. [ ] Owner review of motion fidelity, artifacts and usefulness remains outstanding.
+- [ ] Determine a no-cost, commercially usable generation route for the remaining shots. [x] Single-clip cloud assembly test completed; full multi-shot episode workflow remains unverified.
 - [ ] Confirm Instagram residence/account country and later verify actual YouTube channel country and in-account eligibility after channel creation.
 - [ ] Reassess YouTube Made for Kids classification against the actual finished video before upload.
 - [ ] Keep the unused Cameo attempt unless a separate suitable workflow and consenting/owner-authorized human photo use case are approved.
@@ -70,3 +70,13 @@
 - [ ] Confirm Instagram residence/account country and later verify actual YouTube channel country/in-account eligibility.
 - [ ] Reassess Made for Kids classification against the actual finished video before upload.
 - [ ] Keep Sprint 1 open until all acceptance gates pass; no paid generation, trial activation, publishing or PR merge without explicit owner approval.
+
+
+## Provider refresh — 2026-12-28
+- [x] Recheck Higgsfield Free balance and free-generation counters: 10 paid credits, Genjutsu 0, Cameo 1, trial eligible but inactive; no general free video allowance.
+- [x] Recheck Runway: authenticated workspace, no currently available video models; generation models listed as Standard-plan required.
+- [x] Recheck HeyGen: Free plan, 1 regular video, 1 Video Agent video and 1 digital twin allowance remaining. Existing non-commercial restriction means it does not qualify for monetized pilot production unless terms are verified otherwise.
+- [ ] Owner assessment of the displayed Genjutsu output.
+- [ ] Verify a commercially usable USD 0 cloud MCP video-generation path; do not start a trial or spend credits.
+- [ ] Validate multi-shot cloud assembly, narration, captions and localization after suitable authorized clips exist.
+- [ ] Run documentation CI against the exact latest PR head; no Actions run was returned for cb8d2ec0fc72aa7e5a8dfb9a58b55f4ccce7d047.
