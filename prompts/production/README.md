@@ -11,3 +11,5 @@ Available reusable task prompts:
 - [Final episode QC](final-qc.md)
 
 Use the prompt library specification for composition and versioning, and the evaluation rubric for review. Do not treat any prompt as authorization to spend credits or generate media.
+- [Reusable story-to-shot workflows](../workflows/README.md)
+- [Production readiness checklist](../workflows/production-readiness-checklist.md)
