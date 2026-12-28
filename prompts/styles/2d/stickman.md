@@ -1,7 +1,7 @@
 # 2D Style Prompt — Expressive Stick-Figure Animation
 
 **ID:** STYLE-2D-STICK-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Minimalist action, comedy and explainer storytelling.
 
 ## Inputs
@@ -20,3 +20,6 @@ Avoid accidental changes to limb count or joint placement, overcomplicated detai
 
 ## Review
 Check that the action is understandable in silhouette alone and that character identity survives pose changes.
+
+## Output contract
+Return one minimal 2D frame or one clearly bounded action shot in [ASPECT_RATIO]. The pose and action must remain understandable in silhouette, with stable character marks and line weight. Define timing separately from this visual style prompt; do not assume editable vector layers or deterministic keyframes.
