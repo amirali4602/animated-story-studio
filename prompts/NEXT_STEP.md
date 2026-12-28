@@ -56,7 +56,7 @@ STORY SOURCE STATUS
 - Use original prose and original character/environment artwork; do not copy modern translations, illustrations, recordings or third-party assets.
 - Rights record: stories/sources/zal-simurgh-rights.md.
 
-PERMANENT PROJECT CONSTRAINTS
+PERMANENT CONSTRAINTS
 - Support 2D and 3D; styles include anime-inspired, Roblox, stickman, cartoon, cinematic and clay/stop-motion.
 - Languages: English, Persian and German.
 - Every reusable prompt in its own file.
