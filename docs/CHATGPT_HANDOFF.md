@@ -29,3 +29,15 @@ Preserve research in GitHub. Never invent capabilities, credits, pricing, rights
 
 ## Final response
 Summarize changes, exact commit/PR, verification, limitations, sprint gate and next-step prompt. **The copyable next-session prompt is mandatory in every final response.**
+
+
+## Owner-approved pilot decisions — 2026-12-28
+- The owner selected “every age.” Treat the creative target as a family-friendly general audience, not specifically child-directed by default. Before upload, assess the finished content against YouTube's current Made for Kids factors; do not assume animation/all-ages automatically means or excludes Made for Kids.
+- The owner approved the first pilot: Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose, original 2.5D storybook/cut-out direction.
+- The owner explicitly authorized use of suitable included Higgsfield feature-specific free attempts. One Genjutsu motion-control attempt has been submitted. Do not spend paid credits or start the limited trial.
+- Live Higgsfield state after submission: 10 paid credits remain; Genjutsu/motion-control free counter is 0; Cameo counter remains 1; limited trial inactive.
+- Genjutsu job 22493e61-f7a7-4d15-81d3-299b02317c8f was last observed in_progress. Poll this exact job; do not resubmit.
+- Cameo's current model description requires a video with people and photos of consenting people, so it is not appropriate for the Simurgh bird shot. Preserve that attempt for a separate approved use case.
+- The owner has not created a YouTube channel yet; country selection is not a blocker for creative development. Choose it truthfully during setup and check YouTube Studio eligibility later. Instagram residence/account country remains to be confirmed.
+- Pilot script/storyboard: stories/pilots/zal-simurgh/EPISODE_001.md. Reusable style, character and eight shot prompts: prompts/pilots/zal-simurgh/.
+- The first Genjutsu experiment uses a historical public-domain-mark Simurgh miniature only as a temporary test reference, not final pilot artwork, plus John Samuel's CC BY-SA 4.0 Flying Birds clip. Keep attribution and ShareAlike obligations if distributing a derivative. Final character/environment assets must be original.
