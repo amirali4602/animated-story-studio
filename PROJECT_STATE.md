@@ -50,3 +50,22 @@
 
 ## End-of-session handoff
 Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; update `docs/CHATGPT_HANDOFF.md` whenever rules change. Verify exact final commit and changed paths. Include the complete ready-to-copy next-session prompt in the final response. A summary or offer to continue is not sufficient.
+
+
+## Live state refresh — 2026-12-28 after PR #2 merge
+- PR #2 was merged by the owner at 2026-12-28 07:06:57Z. Current main baseline: `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`.
+- GitHub Actions documentation validation run #38 passed on that exact main SHA. PRs #1 and #2 are merged; no open issues were returned. Branches: `main`, `research/sprint-01-acceptance-evidence`, `research/sprint-01-creative-system`.
+- New live MCP gate evidence: Higgsfield Free balance 10 credits; 4-second Seedance 2.6 720p vertical price quote = 28 credits. Feature-specific motion-control/Cameo counters do not provide general prompt-only video generation. Higgsfield Editing Room offers a documented no-cost cloud MP4 timeline renderer, not yet tested on episode media.
+- Runway Free: 0 credits, no available video models. HeyGen Free: 1 regular video and 1 Video Agent video allowance remaining in account snapshot, but Free Plan output is non-commercial under current terms.
+- Result: no complete commercially usable USD 0 MCP generation + assembly route verified. See `docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md`.
+- YouTube expanded YPP country list includes Germany, but actual channel country and account eligibility remain unknown. Instagram eligibility depends on residence, product availability and account standing; check the in-account dashboard.
+- Sprint 1 remains IN PROGRESS. Owner decisions pending: actual account countries, audience classification, and pilot/story/style approval. No media generated, no trial started, no credits spent.
+
+## Updated Sprint 1 acceptance gates
+- [x] Recheck connected MCP account balances, model access, feature-specific free counters and current provider terms.
+- [x] Verify the Higgsfield Editing Room cloud MP4 timeline-render capability from its MCP tool contract.
+- [x] Research official YouTube expanded YPP country/threshold and Instagram monetization eligibility/policy pages.
+- [ ] Find a complete commercially usable zero-budget MCP generation route; current provider accounts do not pass this gate.
+- [ ] Confirm YouTube channel country and Instagram professional-account country/residence and in-account eligibility.
+- [ ] Confirm intended audience classification and owner approval of pilot story/style.
+- [ ] Complete Sprint 1 acceptance review before beginning Sprint 2.
