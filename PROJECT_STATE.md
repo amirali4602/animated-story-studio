@@ -204,3 +204,12 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - GitHub Actions push run #198 passed on exact SHA `304515ad4d507021ecca3f240f410c5097c20f35`; pull_request run #199 for the same SHA was still queued at the last status check.
 - PR #4 is draft/open/unmerged and REST mergeability reports true; PR #3 is draft/open/unmerged and mergeable. No PR #4 reviews or inline review threads.
 - PR #4 currently changes 39 files. No media generation, paid credits, trial activation, publishing or merging occurred.
+
+## Sprint 2 prompt audit and workflow expansion — 2026-12-28
+- Refreshed live main: `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`. PR #3 remains draft/open/unmerged at `910498f42cb9d7de3ddcfb20b5c00c0ba19c7dc2`; pull_request run #146 and push run #145 passed on that exact SHA.
+- PR #4 remains draft/open/unmerged at its pre-session head `f397953ef85598c7c4a4b6a421e49eee16d2b4a0`; pull_request run #203 and push run #202 passed on that exact SHA. It is stacked on PR #3. Neither PR has review submissions or inline review threads; both are reported mergeable.
+- Reviewed the prompt-library spec, rubric, six original test cases, all 12 style prompts, eight production prompts, three localization prompts, adapter guidance, composed pilot examples and prompt-run record.
+- Style prompts have meaningful visual differentiation across linework, block geometry, minimalist gesture, graphic cartoon shape language, painterly composition, tactile cut-out, cel-inspired 3D, modular 3D, rigged stick figures, stylized 3D cartoon, cinematic spatial staging and clay miniature materials. Their main weakness was a lack of consistent output/continuity contract; this was documented in the audit rather than homogenizing their style language.
+- Strengthened required inputs/output contracts in all eight production prompts and English/Persian localization prompts. Added a German output-contract update where present in the branch.
+- Added five reusable provider-neutral workflow prompts: master creative brief, story-to-storyboard, storyboard-to-shot package, animation blocking/motion plan and production readiness checklist. Added workflow index and three text-only test cases.
+- Sprint 1 generation gate remains blocked. No media jobs were submitted; no credits/trials spent; no publishing or merge.
