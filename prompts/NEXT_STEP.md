@@ -11,7 +11,8 @@ CURRENT VERIFIED STATUS (2026-12-28)
 - Sprint 1 — Research and Creative System — remains IN PROGRESS.
 - PR #1 was merged by the owner.
 - Merge commit / main SHA at last verification: 9789b514fa6b2dd10a003d16c56a45c7f3419ebb.
-- Current evidence branch: research/sprint-01-acceptance-evidence. Refresh its live head and PR status.
+- Current evidence branch: research/sprint-01-acceptance-evidence.
+- Draft PR #2: https://github.com/amirali4602/animated-story-studio/pull/2. Refresh its live head and PR status.
 - New evidence record: stories/sources/zal-simurgh-rights.md.
 - Important correction: the Atkinson scan directly checked is catalogued as a 1892 Routledge edition, not a 1900 edition. The Persian text cross-check is complete; rights remain conditional for specific territories and modern contributions.
 - No CI result is claimed. A documentation-integrity GitHub Actions workflow is being added in the current branch; run and inspect it against the exact PR head.
