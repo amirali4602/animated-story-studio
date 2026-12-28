@@ -1,7 +1,7 @@
 # 3D Style Prompt — Original Block-World 3D
 
 **ID:** STYLE-3D-ROBLOX-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Original modular game-world 3D animation.
 
 ## Inputs
@@ -20,3 +20,6 @@ No Roblox logo, branded UI, catalog avatar copying, named game-world recreation,
 
 ## Review
 Check modular construction, collision/ground logic, stable avatar proportions and clear objective/action.
+
+## Output contract
+Return one original 3D block-world frame or one clearly bounded shot in [ASPECT_RATIO]. Preserve modular grid logic, avatar proportions, scale and grounded contact. This is an original game-world visual direction, not a request for Roblox assets, branded UI or a recreation of an existing experience. Define motion separately.
