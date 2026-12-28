@@ -2,7 +2,7 @@
 
 **Checked:** 2026-12-28  
 **Repository baseline:** `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`  
-**Scope:** Read-only provider/account checks and official platform policy research. No media generation, trial activation, paid action, publishing, or local rendering was performed.
+**Scope:** Live provider/account checks, official platform policy research, owner decisions, and one explicitly authorized free Genjutsu motion-transfer experiment. No paid generation, trial activation, publishing, or local rendering was performed.
 
 ## Executive decision
 
@@ -65,7 +65,7 @@ Official references:
 | Cloud assembly to one MP4 | Higgsfield Editing Room documents a no-cost timeline render; not yet tested on episode media | Partial |
 | Complete zero-budget commercial episode path | No source-generation route verified | **Not passed** |
 
-Do not spend the remaining Higgsfield credits, use feature-specific free attempts, or start the eligible limited trial without explicit owner approval. Do not generate any media until the owner has approved the story/style and the commercial-use route is viable.
+Owner approval was received on 2026-12-28 for the Zal/Simurgh pilot and use of suitable included feature-specific free attempts. One Genjutsu attempt was consumed for the motion-transfer test below. No paid credits were spent and no trial was started. Do not spend the remaining 10 paid credits or start the eligible limited trial without further explicit approval.
 
 ## YouTube and Instagram monetization research
 
@@ -83,12 +83,32 @@ Official references:
 - https://business.facebook.com/business/learn/lessons/understand-monetization-eligibility-status
 - https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/
 
-## Owner decisions still required
+## Owner decisions — confirmed 2026-12-28
 
-1. Confirm the country configured for the YouTube channel and the country of residence / account country relevant to the Instagram professional account. Do not infer either from the current device/IP estimate.
-2. Choose the intended audience classification: **general audience** or **child-directed**.
-3. Approve or decline the proposed pilot: **Zal and the Simurgh**, 60–90 seconds, vertical 9:16, original prose, proposed 2.5D storybook/cut-out direction.
-4. Decide whether to authorize any future use of the already-included Higgsfield feature-specific free attempts or limited trial after reviewing exact use, output rights, watermark and limitations. No such use is authorized by this document.
+- **YouTube country:** No channel has been created yet. This does not block creative development. Choose the channel country truthfully when creating the channel; verify current YouTube Studio settings and monetization eligibility then.
+- **Instagram country/residence:** Still unconfirmed. Verify actual residence and in-account eligibility in Professional Dashboard / Meta Business Suite before monetization planning.
+- **Audience:** Owner chose “every age.” Operational classification for this project is **general audience / family-friendly**, not specifically child-directed. Reassess the actual finished content against YouTube's Made for Kids factors before upload; an all-ages tone alone does not settle the legal/platform classification.
+- **Pilot:** Owner explicitly approved *Zal and the Simurgh*, 60–90 seconds, vertical 9:16, original prose, proposed original 2.5D storybook/cut-out visual direction.
+- **Free experiment:** Owner explicitly authorized use of suitable existing Higgsfield feature-specific free attempts. One Genjutsu motion-control attempt was submitted. Do not use paid credits or start a trial.
+
+## Free Genjutsu motion-transfer experiment
+
+- Provider/account: Higgsfield Free; balance before and after submission remained **10 paid credits**.
+- Free counter: Genjutsu / motion-control group changed from 1 remaining to **0 remaining**. Cameo remains **1**.
+- Model: hf_mult_motion_control (Genjutsu), 480p.
+- Job ID: 22493e61-f7a7-4d15-81d3-299b02317c8f.
+- Last observed status: **in_progress** after multiple 15-second waits; no completed output has been verified yet.
+- Subject reference: public-domain-mark reproduction of a Shah Tahmasp Shahnameh Simurgh miniature, circa 1525–1530: https://commons.wikimedia.org/wiki/File:S%C3%AEmurgh.jpg. It is a temporary experiment reference only, not the original final pilot design.
+- Driving video: John Samuel, “Flying Birds.webm”, 6.7 seconds, own work, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Flying_Birds.webm. If the result is distributed, comply with attribution and applicable ShareAlike obligations.
+- The direct Wikimedia image URL initially returned HTTP 429 before a job was submitted. The source image and a trimmed 6.5-second, 720p MP4 driving clip were then uploaded through Higgsfield's confirmed media-upload flow.
+- Uploaded media IDs: image 1dab56e5-01cb-436b-a8e5-417fd82c868c; video b9aa5716-d06e-460f-983d-e346c1dbcf49.
+- Prompt and source credits are stored in prompts/pilots/zal-simurgh/11-genjutsu-flight-test.md.
+- **Cameo was not used:** its live model description says it replaces people in a source video with photos of consenting people. That does not fit a mythical bird shot; preserve the remaining attempt unless the owner approves a separate use case with appropriate photo ownership/consent.
+- No paid credits were spent, no trial was activated, and no content was published.
+
+## Recommended next step
+
+Keep Sprint 1 open. Wait for the Genjutsu job to reach a terminal state, review the result for motion fidelity and artifact quality, and decide whether the motion-control route is useful for the pilot. Continue searching for a commercially usable zero-budget route for the remaining shots and test the no-cost cloud assembly stage only when there are authorized episode clips.
 
 ## Recommended next step
 
