@@ -20,7 +20,7 @@
 - [ ] Confirm actual YouTube channel country and Instagram professional-account country/residence; inspect in-account eligibility.
 - [ ] Confirm audience classification (general audience vs child-directed).
 - [ ] Obtain explicit owner approval of the Zal and Simurgh story and 2.5D visual direction.
-- [ ] Run and verify GitHub Actions documentation-integrity checks on the exact PR head.
+- [ ] Verify GitHub Actions documentation-integrity checks on the exact final PR head.
 - [ ] Complete Sprint 1 acceptance review before starting Sprint 2.
 
 ## Ongoing maintenance
