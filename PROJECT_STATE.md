@@ -10,12 +10,14 @@
 **Status:** **IN PROGRESS — no complete commercially usable zero-budget MCP generation + assembly route is verified.**
 
 ## Live repository state
-- PR #1 “docs: Sprint 1 research and zero-budget pilot workflow” merged on 2026-12-28 at 06:46:30Z.
-- Merge commit: `9789b514fa6b2dd10a003d16c56a45c7f3419ebb`.
-- Branches observed: `main`, `research/sprint-01-creative-system`, and the current evidence branch.
-- No open issues were returned.
-- The documentation-integrity GitHub Actions workflow is active. Run #26 failed on `200e0b70580f1c0aa483cdb00d16b04a9037d0eb` because the handoff heading did not match the validator's required marker; the prompt heading was corrected. Run #28 passed on `756cad5d8ff26e7829c5a600718e22777faa282b`; after final state/prompt updates, run #32 also passed on exact current commit `bb2fae078fdfd427cda228f9cdc892a7f50d5fa4` (job: Required docs and handoff prompt). Verify again after any subsequent doc updates.
-- PR #1 changed seven files and was merged by the owner. Its source branch remains visible.
+- PR #1 merged by the owner on 2026-12-28 at 06:46:30Z; PR #2 merged by the owner at 07:06:57Z.
+- Current `main` baseline: `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`; post-merge documentation validation run #38 passed on that exact SHA.
+- Current work: draft PR #3, [live zero-budget MCP acceptance evidence](https://github.com/amirali4602/animated-story-studio/pull/3), branch `research/sprint-01-zero-budget-mcp-gate`.
+- Last verified PR #3 head: `b04b7e86a4b8380c9ef80b4d7bfbb4480be615eb`; Actions run #46 is queued for that exact SHA at the latest check. Recheck before reporting success.
+- PR #3 changes five files: `PROJECT_STATE.md`, `TODO.md`, `docs/AI_GENERATION_ARCHITECTURE.md`, `docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md`, and `prompts/NEXT_STEP.md`.
+- Branches observed: `main`, `research/sprint-01-acceptance-evidence`, `research/sprint-01-creative-system`, and `research/sprint-01-zero-budget-mcp-gate`.
+- No open issues were returned. PR #3 remains a draft and must not be merged without explicit owner approval.
+- The documentation-integrity GitHub Actions workflow is active. Earlier runs #26 failed on a missing heading marker; run #28 passed on `756cad5d8ff26e7829c5a600718e22777faa282b`; run #32 passed on `bb2fae078fdfd427cda228f9cdc892a7f50d5fa4`; run #36 passed on `a4184c88adf1cefc896720099ef793132f662b1a`; run #38 passed on the current main merge SHA above.
 
 ## Project decisions and permanent constraints
 - Support 2D and 3D.
