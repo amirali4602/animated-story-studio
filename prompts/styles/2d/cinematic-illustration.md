@@ -1,7 +1,7 @@
 # 2D Style Prompt — Cinematic Story Illustration
 
 **ID:** STYLE-2D-CIN-01  
-**Version:** 1.0  
+**Version:** 1.1  
 **Task:** Painterly, dramatic 2D narrative shots.
 
 ## Inputs
@@ -21,3 +21,6 @@ Avoid photorealistic inconsistency, arbitrary lens effects, copied film frames, 
 
 ## Review
 Check focal hierarchy, lighting motivation, depth planes, palette continuity and emotional framing.
+
+## Output contract
+Return one original painterly 2D story frame or one clearly bounded shot in [ASPECT_RATIO]. The image should communicate focal hierarchy, depth planes, motivated light and emotional scale; it should not become photorealistic or rely on arbitrary lens effects. Define motion separately.
