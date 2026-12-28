@@ -3,11 +3,11 @@
 **Updated:** 2026-12-28  
 **Repository:** https://github.com/amirali4602/animated-story-studio  
 **Default branch:** `main`  
-**Latest verified main commit at session start:** `9789b514fa6b2dd10a003d16c56a45c7f3419ebb`  
-**Current work branch:** `research/sprint-01-acceptance-evidence`  
-**Open draft PR:** [#2 — verify Zal source and add project documentation CI](https://github.com/amirali4602/animated-story-studio/pull/2)  
+**Latest verified main commit:** `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`  
+**Current work branch:** `research/sprint-01-zero-budget-mcp-gate`  
+**Open draft PR:** [#3 — record live zero-budget MCP acceptance evidence](https://github.com/amirali4602/animated-story-studio/pull/3)  
 **Current sprint:** Sprint 1 — Research and Creative System  
-**Status:** **IN PROGRESS — owner clarified that all animation/video generation must use cloud AI tools connected to ChatGPT through MCP; local animation/rendering is not a required workflow.**
+**Status:** **IN PROGRESS — no complete commercially usable zero-budget MCP generation + assembly route is verified.**
 
 ## Live repository state
 - PR #1 “docs: Sprint 1 research and zero-budget pilot workflow” merged on 2026-12-28 at 06:46:30Z.
