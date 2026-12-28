@@ -116,3 +116,11 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Cloud Editing Room single-clip MP4 render succeeded, but complete multi-shot episode assembly is not verified. No complete commercially usable zero-budget MCP generation path is verified.
 - No push or pull_request Actions runs were returned for exact head cb8d2ec0fc72aa7e5a8dfb9a58b55f4ccce7d047; run #83 applies only to older head d00ed947daa1d8f9c6c154b1632121b1cff8bde3.
 - Sprint 1 remains IN PROGRESS; no paid generation, trial activation, publishing or PR merge.
+
+
+## Final provider refresh — 2026-12-28
+- PR #3 remains open/draft/unmerged and mergeable. No review submissions or review threads; no open issues. Current head before this state sync: 71b80f3ebec76a4b7109777fc8f6a911a4a83dce.
+- Genjutsu experiment completed and displayed; owner quality assessment remains outstanding. Cloud Editing Room single-clip render completed; full episode assembly is not validated.
+- Fresh Runway workspace check found no available video models. Fresh HeyGen account check found Free plan with 1 regular video, 1 Video Agent video and 1 digital-twin allowance remaining; existing project evidence says Free output is non-commercial. Fresh Higgsfield balance: 10 paid credits, Genjutsu 0, Cameo 1, trial eligible but inactive, no general free video allowance.
+- There is still no verified commercially usable USD 0 MCP video-generation route. No generation, paid credits or trial started during this session.
+- GitHub Actions returned no push or pull_request run for the checked latest PR head; run #83 passed only on the older SHA d00ed947daa1d8f9c6c154b1632121b1cff8bde3. Exact-head CI is pending.
