@@ -251,3 +251,11 @@ NEXT WORK
 END-OF-SESSION REQUIREMENTS
 Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md every session. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commits, changed paths and Actions on exact final SHAs. Include the complete ready-to-copy continuation prompt in the final response.
 ```
+
+
+## Latest Sprint 2 additions — 2026-12-28
+- Provider-neutral adapter guidance: prompts/adapters/README.md.
+- Fixed text-only test cases: prompts/PROMPT_TEST_CASES.md.
+- Composed Zal/Simurgh shot 05 and 06 examples: prompts/pilots/zal-simurgh/12-composed-prompt-examples.md.
+- Latest branch head before this handoff update: b50840b55288cc4900fda16383cdfc70deddf917.
+- No media generated, no credits spent and no trials started.
