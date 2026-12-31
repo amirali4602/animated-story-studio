@@ -319,3 +319,6 @@
 - [ ] Define father design and approve infant wrap, nest/ledge details and exact continuity reference views.
 - [ ] Keep all eight shots BLOCKED until provider schema, complete USD 0/retry evidence, commercial rights, export restrictions and multi-shot assembly are verified.
 - [ ] Verify Actions against the exact final branch SHA after this session's commits. PR #5 remains draft/unmerged; no merge without explicit approval.
+
+- [x] Restore required continuation-prompt markers after validator failure; push #388 and pull_request #387 passed on exact head `a13dc5bf1c250fc287631209f8abd18119d16098`.
+- [ ] Verify exact final SHA after state/handoff synchronization.
