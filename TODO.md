@@ -301,3 +301,9 @@
 - [x] Refresh PR #5 changed paths and counts: 15 files, 1,609 additions, 17 deletions; no reviews or inline threads.
 - [ ] Verify new exact-head push and pull_request Actions after final documentation sync; earlier #339/#340 only validate SHA 324dba72c49cecfcb292da64be701dec4ff3e075.
 - [ ] Recheck mergeability; keep draft/unmerged until explicit owner approval.
+
+
+## Exact-head batch manifest CI — 2026-12-31
+- [x] Push run #363 passed on `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`.
+- [x] Pull_request run #364 passed on the same exact SHA.
+- [ ] Verify the final state/handoff sync commit's own exact-head push and pull_request runs.
