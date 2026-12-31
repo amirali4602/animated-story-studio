@@ -8,7 +8,7 @@ https://github.com/amirali4602/animated-story-studio
 
 MANDATORY FIRST ACTIONS
 1. Refresh live main SHA, PR #5, branch head, PR state/draft/mergeability, changed paths, reviews, review threads, issues and Actions.
-2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. Current branch head after editorial audit corrections: 6562020e4e02f99db6ee4feecc4fe632d06e5fe9. Earlier exact-head push #53029121971 and pull_request #53029127579 passed on dffc006fdb9614341771cf27605d8abb10242848; verify both events on the current head.
+2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. Latest branch head before this continuation-prompt synchronization: 96859c81767647dccdca50c2c234b263f724c6ae. Earlier exact-head push #53029121971 and pull_request #53029127579 passed on dffc006fdb9614341771cf27605d8abb10242848; no new runs had appeared for 4c191d2fb406281aad3315b8717126a322498eb9 at last check. Refresh the actual final head and verify both events.
 3. Never merge PR #5 or any future PR without explicit owner approval.
 4. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/CHATGPT_HANDOFF.md, prompts/workflows/README.md, prompts/workflows/shot-package-detailing.md, prompts/workflows/shot-package-validation.md, all five design/prop bibles, EPISODE_001.md, EPISODE_001_SHOT_PACKAGES.md, EPISODE_001_CONTINUITY.md and EPISODE_001_BATCH_MANIFEST.md.
 
