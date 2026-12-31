@@ -5,6 +5,13 @@
 **State:** PLANNING ONLY — no final media or per-shot generated assets are represented here.  
 **Format:** 60–90 seconds, vertical 9:16; storyboard estimate 63–79 seconds.
 
+## Canonical design references
+
+- [Zal character bible](../../../prompts/pilots/zal-simurgh/13-zal-character-bible.md) — proposed text-only identity invariants and newborn/child variants; no approved reference sheet exists.
+- [Simurgh character bible](../../../prompts/pilots/zal-simurgh/14-simurgh-character-bible.md) — proposed anatomy, silhouette, palette and motion invariants; no approved reference sheet exists.
+- [Environment bible](../../../prompts/pilots/zal-simurgh/15-environment-bible.md) — proposed palace, Alborz ledge and nest geography/landmarks; no approved reference sheet exists.
+- [Self-contained shot packages](EPISODE_001_SHOT_PACKAGES.md) — detailed planning for all eight shots.
+
 ## Canonical entities
 
 | ID | Type | Invariant | Allowed evolution |
