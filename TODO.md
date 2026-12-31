@@ -358,3 +358,5 @@
 - [ ] Reassess NAR-008 density and the provisional 72-second timing without claiming measured pacing.
 - [ ] Native Persian/German review and actual subtitle safe-area/player QA remain pending.
 - [ ] Refresh exact final SHA and verify push + pull_request Actions. Keep PR #5 draft/unmerged; no merge approval.
+
+- [x] Follow-up SH-007 entity audit: include ZAL-NB, PROP-WRAP and ENV-ALBORZ through the opening flight/nest-placement phases; preserve wrap until the explicit time jump. Batch manifest and validation case V-08 aligned.
