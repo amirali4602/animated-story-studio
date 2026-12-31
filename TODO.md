@@ -274,3 +274,14 @@
 - [ ] Obtain native German and Persian review; confirm the German grammatical-gender choice.
 - [ ] Perform subtitle line-length, reading-speed, safe-area and RTL/bidi QA in a real player only when a lawful approved export workflow exists.
 - [ ] Keep PR #5 draft and unmerged until explicit owner approval.
+
+
+## Provider-neutral cloud batch preflight — 2026-12-31
+- [x] Add reusable cloud production batch manifest workflow with stable IDs, per-shot specs, dependency order and recovery planning.
+- [x] Add read-only provider adapter mapping rules; unknown tool fields remain unsupported/unknown rather than guessed.
+- [x] Add fail-closed cost, retry, rights, watermark, export and owner-approval gates; manifest is explicitly non-executable.
+- [x] Link the workflow from the central workflow index.
+- [ ] Apply the manifest to all eight Zal/Simurgh shots and identify missing shot-package fields before any provider integration.
+- [ ] Refresh provider/account entitlement, exact prices, export and commercial terms only after owner connects additional plugins; no generation until separately approved.
+- [x] Verify exact-head push and pull_request Actions on prior checkpoint `324dba72c49cecfcb292da64be701dec4ff3e075` (runs #339/#340 passed); reverify final head after this documentation update.
+- [ ] Keep PR #5 draft/unmerged until explicit owner approval.
