@@ -1,28 +1,28 @@
 # Project State
 
-**Updated:** 2026-12-31  
+**Updated:** 2027-01-01  
 **Repository:** https://github.com/amirali4602/animated-story-studio  
 **Default branch:** `main`  
 **Latest verified main SHA:** `913d81d0e4af786f96d032d5f90a72715a1b7e67`  
 **Current work:** Sprint 3 continuity/localization pipeline and provider-neutral cloud batch preflight  
 **Work branch:** `feat/sprint-03-continuity-and-localization-pipeline`  
 **Open PR:** [#5 — Continuity and multilingual production pipeline](https://github.com/amirali4602/animated-story-studio/pull/5)  
-**Latest verified branch head before current session's additions:** `3372500d00eec648c39d580dbb5c02c76957e163` (push #393 and pull_request #394 passed on this exact SHA; current additions require fresh exact-head verification).  
+**Latest verified branch head before current session's additions:** `15cf678543c8d342d0ec6b0dbff3f0796ffab183` (push #53038383255 and pull_request #53038388801 passed on this exact SHA; current additions require fresh exact-head verification).  
 **Status:** PR #5 remains draft, clean and unmerged. Sprint 1 media-production gate remains blocked.
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
-- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; current PR #5 head before final state sync is `7314bb815900f9774eaaeea3e5def0dc11c69b7f`; both exact-head Actions passed.
-- Exact-head GitHub Actions passed on `7314bb815900f9774eaaeea3e5def0dc11c69b7f`: push #53038308280 and pull_request #53038314338.
+- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; current PR #5 head before this session's changes was `15cf678543c8d342d0ec6b0dbff3f0796ffab183`; both exact-head Actions passed.
+- Exact-head GitHub Actions passed on `15cf678543c8d342d0ec6b0dbff3f0796ffab183`: push #53038383255 and pull_request #53038388801.
 - PR #5 currently has 23 changed paths, 1,574 additions and 564 deletions. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
-- No open issues were returned.
+- No standalone open issues were returned; issue #5 is the pull-request-linked issue for PR #5.
 - Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected narration cue-to-shot alignment across EN/FA/DE cue matrices and SRT drafts; NAR-008 remains dense, native review and actual player QA remain outstanding.
 - Added `prompts/workflows/cloud-production-batch-manifest.md` and applied it to the eight-shot pilot in `stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md`. The manifest is explicitly BLOCKED: provider/tool mapping, complete USD 0 entitlement, retry-inclusive costs, rights/export evidence and multi-shot assembly remain unverified; it never submits jobs.
 - No new media generation, audio synthesis, rendering, credit spend, trial activation or publishing occurred.
 - Provider/account details in historical sections are snapshots, not current entitlement evidence. Refresh read-only before any production gate review.
 
 ## Current work and next actions
-1. Continue provider-independent preflight by validating character/environment bibles and self-contained shot packages; add deterministic planning checks.
+1. Continue provider-independent preflight by validating character/environment bibles and self-contained shot packages; 14 text-only validation cases have now been reviewed and recorded.
 2. Correct stale project-status and handoff references when encountered; historical log entries remain for traceability.
 3. Keep PR #5 draft/unmerged until the owner explicitly approves merge.
 4. Keep Sprint 1 production blocked until a complete commercially usable USD 0 MCP generation route and multi-shot cloud assembly are evidenced.
@@ -335,3 +335,12 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - [ ] Keep PR #5 draft/unmerged until explicit owner approval; all shots/batch remain BLOCKED.
 
 - [x] Re-align the eight EN/FA/DE narration cues and all three SRT drafts to the storyboard beats; NAR-008 remains flagged as dense and all timing remains provisional.
+
+
+## Entity and shot validation continuation — 2027-01-01
+- [x] Reconciled the continuity ledger's canonical entity table with every versioned entity used in the shot packages: CHAR-ZAL / ZAL-NB / ZAL-CH, CHAR-FATHER, CHAR-SIMURGH, PROP-WRAP, ENV-EP001 and ENV-PALACE / ENV-ALBORZ / ENV-NEST.
+- [x] Replaced the stale continuity statement that no narration cue IDs exist; NAR-001–NAR-008 are now mapped to SH-001–SH-008 and the EN/FA/DE draft tracks.
+- [x] Reviewed V-01 through V-14 in the shot-package validation workflow. All pass as text-only planning checks; phase ranges were programmatically checked and adjacent handoffs were manually compared. No generated-media QA is implied.
+- [x] Made infant airway, non-compressive wrap, continuous head/body support and stable sheltered surface requirements explicit in the shared shot-package constraints.
+- [ ] Recheck NAR-008 density, native Persian/German adaptations and actual subtitle safe-area/player behaviour when lawful approved media/export is available.
+- [ ] Verify exact-head Actions after the current documentation commits; PR #5 remains draft/unmerged.
