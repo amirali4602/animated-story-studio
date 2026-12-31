@@ -264,3 +264,13 @@
 
 - [x] Audit relative Markdown links across all 13 PR-changed files; 35 targets checked, three broken paths corrected, second pass reports zero broken links.
 - [x] Verify exact-head push and pull_request Actions after link corrections and final handoff update (runs #323/#324 on 704a7e799b09866f9e19d1f507acb5b3fe7a069f).
+
+
+## Sprint 3 editorial review — 2026-12-31
+- [x] Perform text-only read-through of English, Persian and German narration/subtitle drafts.
+- [x] Correct inconsistent German Simurgh agreement in narration cue 5 and SRT.
+- [x] Restore the mountain-wind detail in German subtitle cue 7.
+- [x] Explicitly flag cue 5 as too dense to accept the provisional nine-second estimate as validated pacing.
+- [ ] Obtain native German and Persian review; confirm the German grammatical-gender choice.
+- [ ] Perform subtitle line-length, reading-speed, safe-area and RTL/bidi QA in a real player only when a lawful approved export workflow exists.
+- [ ] Keep PR #5 draft and unmerged until explicit owner approval.
