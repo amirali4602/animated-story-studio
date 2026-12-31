@@ -24,3 +24,7 @@ The [Zal/Simurgh Episode 001 batch manifest](stories/pilots/zal-simurgh/EPISODE_
 
 ## Character and shot design system
 The pilot now has separate text-only [Zal](prompts/pilots/zal-simurgh/13-zal-character-bible.md), [Simurgh](prompts/pilots/zal-simurgh/14-simurgh-character-bible.md) and [environment](prompts/pilots/zal-simurgh/15-environment-bible.md) bibles. These are proposed design canon, not generated or owner-approved reference sheets. The reusable [shot-package detailing workflow](prompts/workflows/shot-package-detailing.md) is applied in the [eight-shot Episode 001 package](stories/pilots/zal-simurgh/EPISODE_001_SHOT_PACKAGES.md), with explicit states, action phases, continuity locks, pass criteria and blocked inputs.
+
+
+### Pilot design references and editorial validation
+The pilot now includes proposed text-only [father](prompts/pilots/zal-simurgh/16-father-character-bible.md) and [infant-wrap](prompts/pilots/zal-simurgh/17-infant-wrap-prop-bible.md) specifications. The eight shot packages have explicit entity/version references and clarified infant-support and ledge-to-nest handoffs. Use the [text-only shot package validation workflow](prompts/workflows/shot-package-validation.md) for document-level checks; it does not constitute generated-media QA. All design references remain unapproved and all shots remain blocked.
