@@ -6,6 +6,11 @@
 **Format:** 60–90 seconds, vertical 9:16; storyboard estimate 63–79 seconds.
 
 ## Canonical design references
+- [Father character bible](../../../prompts/pilots/zal-simurgh/16-father-character-bible.md) — proposed adult identity, restrained portrayal and safe infant-carry blocking; not approved visually.
+- [Infant wrap prop bible](../../../prompts/pilots/zal-simurgh/17-infant-wrap-prop-bible.md) — proposed stable swaddle design and contact/safety continuity; not approved visually.
+- [Text-only shot package validation](../../../prompts/workflows/shot-package-validation.md) — planning acceptance cases for all eight handoffs.
+
+## Canonical design references
 
 - [Zal character bible](../../../prompts/pilots/zal-simurgh/13-zal-character-bible.md) — proposed text-only identity invariants and newborn/child variants; no approved reference sheet exists.
 - [Simurgh character bible](../../../prompts/pilots/zal-simurgh/14-simurgh-character-bible.md) — proposed anatomy, silhouette, palette and motion invariants; no approved reference sheet exists.
