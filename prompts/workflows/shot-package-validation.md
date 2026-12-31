@@ -27,7 +27,7 @@ For every shot:
 | V-05 | SH-003 end at ledge transitions to SH-004 start at same ledge, weather and carry orientation. |
 | V-06 | SH-004 end infant-on-padded-surface and father exit transitions to SH-005 start without infant or weather reset. |
 | V-07 | SH-005 end Simurgh beside infant transitions to SH-006 start with same stance, scale and wing position. |
-| V-08 | SH-006 end supported airborne carry transitions to SH-007 arrival at nest; the flight bridge is explicitly represented, not an unexplained teleport. |
+| V-08 | SH-006 end supported airborne carry transitions through the SH-007 ledge-to-nest flight; ENV-ALBORZ remains the opening geography, ENV-NEST is revealed continuously, ZAL-NB and PROP-WRAP persist through safe nest placement, then age/time transition to ZAL-CH occurs without an unexplained teleport. |
 | V-09 | SH-007 declares a deliberate age/time discontinuity; SH-008 inherits the child and Simurgh identity plus nest landmarks. |
 | V-10 | Every character/prop/environment ID resolves to a bible; no unversioned invented visual details. |
 | V-11 | Infant safety checks pass for SH-001–SH-006, including visible support and unobstructed face/airway. |
@@ -41,8 +41,8 @@ For every shot:
 
 - V-01: Confirmed exactly eight unique headings, SH-001 through SH-008.
 - V-02: Checked every action phase sequence: all eight start at 0%, end at 100%, are ordered, contiguous, non-overlapping and positive-duration. Phase splits were also checked by a small text parser; this does not validate motion.
-- V-03–V-09: Manually compared each adjacent shot's end/start state. Palace/infant state, supported father carry, ledge approach, infant placement/weather, Simurgh stance/wing position, continuous flight to nest and explicit growth/time discontinuity are represented.
-- V-10: Reconciled all entity IDs used in the shot packages against the canonical continuity ledger and the five design/prop bibles. Newborn/child states are variants under CHAR-ZAL v1.0; environment variants resolve under ENV-EP001 v1.0.
+- V-03–V-09: Manually compared each adjacent shot's end/start state. Palace/infant state, supported father carry, ledge approach, infant placement/weather, Simurgh stance/wing position, continuous flight from ENV-ALBORZ to ENV-NEST, wrap retention through nest placement and explicit growth/time discontinuity are represented.
+- V-10: Reconciled all entity IDs used in the shot packages against the canonical continuity ledger and the five design/prop bibles. Newborn/child states are variants under CHAR-ZAL v1.0; environment variants resolve under ENV-EP001 v1.0. A follow-up audit explicitly includes ZAL-NB, PROP-WRAP and ENV-ALBORZ during the opening/placement phases of SH-007.
 - V-11: Cross-checked SH-001–SH-006 against the wrap bible and added explicit shared constraints to the shot packages: unobstructed face/nose/mouth, non-compressive wrap, continuous head/body support and stable sheltered support.
 - V-12: Each shot has observable pass criteria and explicit blocked inputs.
 - V-13–V-14: Provider controls/settings remain UNKNOWN; every shot and the batch manifest remain BLOCKED with no owner execution approval.
@@ -51,3 +51,5 @@ The review does not approve the proposed character/environment designs, prove pr
 
 ## Failure handling
 A failed planning check blocks the affected shot and dependent handoffs. Correct the source package, update the continuity ledger and batch manifest, then rerun the entire episode checklist. Do not silently downgrade a failed criterion or claim media-level QA from text-only checks.
+
+- Follow-up SH-007 continuity audit: the first two phases still contain newborn Zal and PROP-WRAP; ENV-ALBORZ is the opening flight geography before ENV-NEST is reached. Updated the shot package, continuity ledger and batch manifest together. Rechecked the V-08 handoff requirement; no media-level continuity claim is made.
