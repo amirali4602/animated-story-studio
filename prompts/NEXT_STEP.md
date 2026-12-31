@@ -804,3 +804,55 @@ NEXT WORK
 8. End with a complete ready-to-copy next-session prompt in the final response.
 
 ```
+
+
+## LATEST VERIFIED CHECKPOINT — 2026-12-31
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+FIRST
+1. Refresh GitHub main, PR #5, branch, reviews, review threads, changed paths and Actions.
+2. Main baseline: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+3. PR #5 is open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline.
+4. Branch head at last refresh: bb4cdfe59bf545604b89a7611bc57bb9bb5f5e9c.
+5. Push run #306 was queued on that exact head; verify its terminal conclusion. Check for the pull_request run on the same exact head and verify it too.
+6. PR #5 had 13 changed paths, 939 additions and 17 deletions at last refresh. No submitted reviews or inline review threads were present. Mergeability was temporarily unknown while GitHub recalculated.
+7. Never merge without explicit owner approval.
+
+READ
+PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, docs/PROMPT_LIBRARY_DESK_REVIEW.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md, prompts/workflows/README.md, stories/pilots/zal-simurgh/EPISODE_001.md, stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md, stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md, stories/pilots/zal-simurgh/EPISODE_001_AUDIO_CUE_SHEET.md and stories/pilots/zal-simurgh/EPISODE_001_ASSET_REGISTER.md.
+
+SPRINT 3 WORK
+- Shot continuity and asset provenance templates.
+- Zal/Simurgh eight-shot continuity planning seed.
+- Provider-neutral EN/FA/DE narration/subtitle timing workflow.
+- Provisional episode narration/SRT drafts (72 seconds, eight 9-second cues; cue 5 dense).
+- New planning-only audio cue sheet; no audio sourced or generated.
+- New initial asset register records original script, temporary historical image, CC BY-SA bird motion reference, silent Genjutsu POC and single-clip cloud render. Test-only status and rights caveats preserved.
+- README, workflow index, continuity ledger, PROJECT_STATE.md, TODO.md, ROADMAP.md and this handoff updated.
+
+PERMANENT RULES
+- USD 0 budget; cloud MCP generation only; no local animation/rendering dependency.
+- No paid credits, subscriptions, top-ups, trial activation, generation, rendering or publishing without explicit owner approval.
+- Never request credentials in chat.
+- Catalogue availability is not proof of free entitlement or commercial rights.
+- Keep prompts reusable and separate; owner will connect more plugins later.
+- Never merge PRs without explicit owner approval.
+
+PILOT
+- Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose/artwork, 2.5D storybook/cut-out, family-friendly general audience.
+- Genjutsu POC is silent, test-only and visually accepted as a proof of concept. Do not regenerate or use as final footage.
+- The complete commercially usable zero-cost MCP generation and multi-shot cloud assembly gate remains blocked. Single-clip cloud render does not satisfy it.
+
+NEXT
+1. Verify exact-head push and pull_request Actions for bb4cdfe59bf545604b89a7611bc57bb9bb5f5e9c.
+2. Review every changed file and all markdown link targets; correct stale/conflicting project status.
+3. Improve narration cue timing and subtitle segmentation using editorial read-aloud analysis only. Keep timing provisional and avoid audio/player QA claims.
+4. Keep Persian/German drafts awaiting native review; confirm German Simurgh grammatical gender.
+5. Keep PR #5 draft and unmerged. No media generation, audio synthesis, rendering, credit spend, trial activation or publishing.
+6. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md, then verify final exact SHA and Actions.
+7. End with a full copyable next-session prompt.
+
+```
