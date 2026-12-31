@@ -9,6 +9,13 @@
 **Asset register:** [EPISODE_001_ASSET_REGISTER.md](EPISODE_001_ASSET_REGISTER.md)  
 **Audio plan:** [EPISODE_001_AUDIO_CUE_SHEET.md](EPISODE_001_AUDIO_CUE_SHEET.md)
 
+## 0. Design and shot package references
+
+- [Zal character bible](../../../prompts/pilots/zal-simurgh/13-zal-character-bible.md) — text-only proposed canon; reference not created/approved.
+- [Simurgh character bible](../../../prompts/pilots/zal-simurgh/14-simurgh-character-bible.md) — text-only proposed canon; reference not created/approved.
+- [Environment bible](../../../prompts/pilots/zal-simurgh/15-environment-bible.md) — palace, Alborz ledge and nest proposals; reference not created/approved.
+- [Detailed eight-shot packages](EPISODE_001_SHOT_PACKAGES.md) — planning specs; no provider execution mapping.
+
 ## 1. Episode-level plan
 
 | Field | Planned value | Evidence / status |
