@@ -1064,3 +1064,47 @@ NEXT WORK
 ## Verification note — final state sync (2026-12-31)
 
 The latest state-document sync commit was `20ba46d749320129f9c96a50978d42eef5d3d75b`. Refresh the branch head after this note and verify both push and pull_request Actions on the exact resulting SHA. Runs #333 (push) and #334 (pull_request) were queued on the earlier SHA `4d694cf04c3bda2898e87990b70aad6fe412d400`; they do not validate later commits. Do not report CI green until exact final-head runs complete successfully.
+
+
+## LATEST CONTINUATION PROMPT — cloud batch preflight (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+MANDATORY FIRST ACTIONS
+1. Refresh live main, PR #5, branch head, changed paths, mergeability, reviews, review threads and Actions.
+2. PR #5 remains open/draft/unmerged. Never merge without explicit owner approval: https://github.com/amirali4602/animated-story-studio/pull/5
+3. Main SHA at last refresh: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+4. Branch head at last verified checkpoint: 324dba72c49cecfcb292da64be701dec4ff3e075. Push #339 and pull_request #340 passed on that exact SHA. Refresh actual branch head and verify exact-head runs after any further commits.
+5. PR #5 was open/draft/clean/mergeable, 13 changed paths, 1,234 additions, 17 deletions; no reviews or inline review threads at last refresh.
+
+PERMANENT RULES
+- USD 0 budget. Actual image/video/audio/3D generation only through cloud AI connected via MCP; no local animation/rendering dependency.
+- No paid credits, subscriptions, top-ups, trial activation, generation, audio synthesis, rendering, upload or publishing without explicit owner approval.
+- Never request credentials. Catalogue availability is not proof of free entitlement or commercial rights.
+- Never merge PRs without explicit owner approval.
+- Owner will connect additional plugins later; continue provider-independent work meanwhile.
+- Every session updates PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md, and ends with a complete continuation prompt.
+
+PILOT
+- Zal and the Simurgh; 60–90 seconds; vertical 9:16; original prose/artwork; 2.5D storybook/cut-out; family-friendly general audience.
+- Genjutsu proof of concept is silent, test-only and not final footage; do not regenerate.
+- Sprint 1 production gate remains blocked: no complete commercially usable USD 0 MCP generation route or validated full multi-shot cloud assembly.
+
+SPRINT 3 STATE
+- Continuity and asset provenance templates, eight-shot continuity seed, EN/FA/DE narration/subtitle planning, audio cue sheet and initial asset register exist.
+- Text-only review made German Simurgh agreement consistent in narration cue 5 and restored mountain-wind detail in German subtitle cue 7. Native review remains pending.
+- Cue 5 remains too dense to accept the provisional nine-second timing as validated. No recorded audio, waveform measurement, player QA or native-language review is claimed.
+- New workflow: prompts/workflows/cloud-production-batch-manifest.md. It defines stable per-shot job specs, dependency order, exact provider-schema mapping, retries, total cost, rights, export limits and explicit owner approval. It is planning-only and never submits jobs.
+
+NEXT WORK
+1. Apply the batch-manifest workflow to all eight Zal/Simurgh shots using existing shot prompt files and continuity seed. Identify missing references, state transitions, camera/motion, output metadata, audio/subtitle dependencies and review criteria. Do not invent missing canon; mark owner input required.
+2. Produce an episode-level manifest and per-shot planning entries in a new episode file, with every job blocked until account entitlement, exact USD 0 cost including retries, rights, export limits and cloud assembly are evidenced.
+3. Review asset provenance and audio cue sheet for accuracy; keep unknowns unresolved.
+4. Keep Persian/German drafts awaiting native review; confirm German grammatical gender.
+5. Check changed paths and relative links.
+6. Keep PR #5 draft/unmerged. No media/audio jobs, credit spend, trials, rendering or publishing.
+7. Update state/TODO/NEXT_STEP and verify exact final SHA and both Actions events.
+8. End with a complete copyable continuation prompt.
+```
