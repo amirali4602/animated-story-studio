@@ -3,7 +3,7 @@
 Copy this complete prompt into the next ChatGPT session.
 
 ```text
-Continue Animated Story Studio:
+Continue Animated Story Studio development:
 https://github.com/amirali4602/animated-story-studio
 
 MANDATORY FIRST ACTIONS
@@ -12,7 +12,7 @@ MANDATORY FIRST ACTIONS
 3. Never merge PR #5 or any future PR without explicit owner approval.
 4. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/CHATGPT_HANDOFF.md, prompts/workflows/README.md, prompts/workflows/shot-package-detailing.md, all three new design bibles, EPISODE_001_SHOT_PACKAGES.md, EPISODE_001_CONTINUITY.md and EPISODE_001_BATCH_MANIFEST.md.
 
-PERMANENT RULES
+PERMANENT CONSTRAINTS
 - Budget USD 0. Actual image/video/audio/3D generation must use cloud AI connected through MCP; no local animation/rendering dependency.
 - No paid generation, subscriptions, credits, top-ups or trial activation without explicit approval.
 - No generation jobs, rendering, upload or publishing without explicit approval.
@@ -45,7 +45,7 @@ NEXT WORK — PROVIDER-INDEPENDENT
 6. Keep all shots and the batch BLOCKED until account-specific USD 0 entitlement, retry-inclusive cost, commercial rights, export limits, exact provider schemas and full multi-shot cloud assembly are evidenced. Require separate explicit batch approval before any execution.
 7. Update PROJECT_STATE.md, TODO.md, prompts/NEXT_STEP.md and relevant indexes; audit relative links and verify exact final-head push and pull_request Actions. Keep PR #5 draft/unmerged.
 
-END-OF-SESSION REQUIREMENTS
+MANDATORY END-OF-SESSION DELIVERABLE
 - No merge without explicit owner approval.
 - Report exact final SHA, changed paths, PR status and exact-head Actions.
 - State clearly whether any generation or credits were used (expected: none).
