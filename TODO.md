@@ -336,3 +336,15 @@
 - [ ] Keep all eight shots and the batch manifest BLOCKED until account-specific USD 0 cost, retry, commercial rights, export, exact provider schema, full multi-shot assembly and separate owner approval are established.
 
 - [x] Push #53029050299 and pull_request #53029056278 passed on exact head `7ee76ee45d69cb9bd816aeaf9b24768a40f6c0d5`; final synchronization requires another check.
+
+
+## Editorial audit — 2027-01-01
+- [x] Refresh live GitHub state: main `913d81d0e4af786f96d032d5f90a72715a1b7e67`; PR #5 open/draft/unmerged, head `6562020e4e02f99db6ee4feecc4fe632d06e5fe9`, clean/mergeable; no reviews or review threads.
+- [x] Check all 23 changed files for relative Markdown links against the exact branch tree: 91 targets, zero missing paths.
+- [x] Repair literal escaped-newline text artifacts in shot-package and batch-manifest Markdown.
+- [x] Split SH-007's flight, nest arrival/placement and growth montage into explicit action phases.
+- [ ] Re-align all eight narration cues with the corresponding storyboard shot; current NAR-002 through NAR-006 contain beats that visually belong to later shots. Update English, Persian, German and all SRT tracks in lockstep.
+- [ ] Reassess cue density and provisional 72-second runtime after alignment; do not claim measured pacing.
+- [ ] Native Persian/German review, subtitle safe-area/player QA remain pending.
+- [ ] Verify push and pull_request Actions against exact final branch head after documentation sync.
+- [ ] Keep PR #5 draft/unmerged; no owner merge approval.
