@@ -211,3 +211,154 @@
 - [x] Push and pull_request Actions passed on PR #4 exact head `0d4b235691f31ee61665586198814028eefabb48`.
 - [ ] Verify post-merge main Actions on the latest final main SHA.
 - [ ] Start Sprint 3 provider-independent production pipeline planning; retain the Sprint 1 generation gate until complete USD 0 commercial-use evidence and multi-shot cloud assembly are verified.
+
+
+## Sprint 3 — provider-independent production pipeline (2026-12-31)
+- [x] Refresh live GitHub state; verify main post-merge run #263 on exact SHA `913d81d0e4af786f96d032d5f90a72715a1b7e67`.
+- [x] Add reusable shot continuity ledger template with stable IDs, per-shot states, cut-to-cut bridges and review/change tracking.
+- [x] Seed the Zal/Simurgh eight-shot continuity ledger as planning-only content.
+- [x] Add multilingual narration/subtitle timing workflow with EN/FA/DE tracks, timing validation, Persian RTL/bidi checks and SRT/WebVTT deliverables.
+- [x] Add asset provenance/lineage register and export manifest template.
+- [ ] Add episode-specific narration cue/timing draft and validate total runtime against the approved script and eight-shot storyboard.
+- [ ] Link the new ledger, timing workflow and provenance register from all relevant indexes/README.
+- [ ] Review Sprint 3 diff and verify push + pull_request Actions on exact PR head.
+- [ ] Keep Sprint 1 media production gated until full USD 0 commercial-use MCP generation and multi-shot cloud assembly are proven.
+- [ ] No generation, credit spend, trial activation or publishing without explicit owner approval.
+- [ ] Do not merge the Sprint 3 PR without explicit owner approval.
+
+- [x] Draft episode-specific eight-cue EN/FA/DE narration and subtitle timing for the Zal/Simurgh pilot; label timing provisional and identify dense cue/native-review issues.
+- [ ] Native review Persian/German, resolve German Simurgh grammatical gender, and revise subtitle cue splits after read-aloud/player testing.
+- [ ] Replace provisional 9-second cue estimates with measured narration timings only after a separately approved and verified zero-cost audio path exists.
+
+## Sprint 3 PR #5 verification checkpoint
+- [x] Open draft PR #5 against main; no merge performed.
+- [x] Confirm 11 changed paths and no review submissions/threads at checkpoint.
+- [x] Verify push run #278 passed on exact PR head `f7fb078b77edbe1f67e4677fe0e94f60e9a18edd`.
+- [ ] Verify pull_request run #279 on the same exact head; it was queued at last check.
+- [ ] Refresh PR mergeability after checks. Keep draft and do not merge without explicit owner approval.
+
+## Sprint 3 final verification — 2026-12-31
+- [x] Push run #282 passed on exact PR #5 head `24996e44068d15fefbcbe0bb5e9f8cff453cd867`.
+- [x] Pull_request run #283 passed on the same exact SHA.
+- [x] PR #5 is mergeable/clean with no reviews or inline review threads; remains draft and unmerged.
+- [ ] Await owner review/explicit merge approval; do not merge autonomously.
+- [ ] Native Persian/German review and final subtitle/player QA remain outstanding.
+- [ ] Keep Sprint 1 generation gate closed until a complete commercially usable USD 0 MCP path and full multi-shot cloud assembly are proven.
+
+
+## Sprint 3 — audio and asset provenance follow-through (2026-12-31)
+- [x] Add a planning-only Zal/Simurgh audio cue sheet with narration-first mix direction, ambience/music/SFX intentions and explicit rights/cost approval gates.
+- [x] Seed the pilot asset register with original script, temporary references, silent Genjutsu proof of concept and single-clip cloud render; preserve test-only status and parent lineage.
+- [x] Link audio cue sheet and asset register from README/workflow index/continuity ledger.
+- [ ] Review cue timings and subtitle density with a read-aloud timing pass; no audio synthesis or player claims.
+- [ ] Native-speaker review Persian/German, confirm German Simurgh grammatical gender and check Persian RTL/bidi in a real player when a lawful/approved output workflow exists.
+- [ ] Verify every changed path and latest exact-head push/pull_request CI; keep PR #5 draft and unmerged without explicit owner approval.
+
+
+## Current PR #5 follow-through checkpoint
+- [x] Add pilot-specific audio cue sheet; no audio assets generated or licensed.
+- [x] Seed pilot asset register with known script, temporary references, POC and render lineage; test-only rights caveats retained.
+- [x] Correct canonical PROJECT_STATE header and refresh README sprint status.
+- [x] Verify push run #323 and pull_request run #324 passed on exact checkpoint SHA 704a7e799b09866f9e19d1f507acb5b3fe7a069f.
+- [ ] Review links, stale status, source accuracy and changed paths. Keep PR draft/unmerged without explicit owner approval.
+
+- [x] Audit relative Markdown links across all 13 PR-changed files; 35 targets checked, three broken paths corrected, second pass reports zero broken links.
+- [x] Verify exact-head push and pull_request Actions after link corrections and final handoff update (runs #323/#324 on 704a7e799b09866f9e19d1f507acb5b3fe7a069f).
+
+
+## Sprint 3 editorial review — 2026-12-31
+- [x] Perform text-only read-through of English, Persian and German narration/subtitle drafts.
+- [x] Correct inconsistent German Simurgh agreement in narration cue 5 and SRT.
+- [x] Restore the mountain-wind detail in German subtitle cue 7.
+- [x] Explicitly flag cue 5 as too dense to accept the provisional nine-second estimate as validated pacing.
+- [ ] Obtain native German and Persian review; confirm the German grammatical-gender choice.
+- [ ] Perform subtitle line-length, reading-speed, safe-area and RTL/bidi QA in a real player only when a lawful approved export workflow exists.
+- [ ] Keep PR #5 draft and unmerged until explicit owner approval.
+
+
+## Provider-neutral cloud batch preflight — 2026-12-31
+- [x] Add reusable cloud production batch manifest workflow with stable IDs, per-shot specs, dependency order and recovery planning.
+- [x] Add read-only provider adapter mapping rules; unknown tool fields remain unsupported/unknown rather than guessed.
+- [x] Add fail-closed cost, retry, rights, watermark, export and owner-approval gates; manifest is explicitly non-executable.
+- [x] Link the workflow from the central workflow index.
+- [ ] Apply the manifest to all eight Zal/Simurgh shots and identify missing shot-package fields before any provider integration.
+- [ ] Refresh provider/account entitlement, exact prices, export and commercial terms only after owner connects additional plugins; no generation until separately approved.
+- [x] Verify exact-head push and pull_request Actions on prior checkpoint `324dba72c49cecfcb292da64be701dec4ff3e075` (runs #339/#340 passed); reverify final head after this documentation update.
+- [ ] Keep PR #5 draft/unmerged until explicit owner approval.
+
+
+## Episode 001 batch manifest application — 2026-12-31
+- [x] Apply batch preflight to SH-001 through SH-008 and link existing shot prompts.
+- [x] Record episode-level dependency order and exact shared technical/economic/rights blockers.
+- [x] Identify per-shot missing references, continuity handoffs, motion/camera specifications and QC fields without inventing canon.
+- [x] Mark all shots and the batch BLOCKED; no generation/rendering authorization.
+- [ ] Complete original character sheets, environment design sheets and self-contained shot packages with owner-approved references.
+- [ ] Verify exact final-head CI after all manifest/documentation commits.
+
+
+## Final manifest branch audit — 2026-12-31
+- [x] Audit all 52 relative Markdown links across 15 PR-changed files against the live branch tree; zero broken links.
+- [x] Refresh PR #5 changed paths and counts: 15 files, 1,609 additions, 17 deletions; no reviews or inline threads.
+- [ ] Verify new exact-head push and pull_request Actions after final documentation sync; earlier #339/#340 only validate SHA 324dba72c49cecfcb292da64be701dec4ff3e075.
+- [ ] Recheck mergeability; keep draft/unmerged until explicit owner approval.
+
+
+## Exact-head batch manifest CI — 2026-12-31
+- [x] Push run #363 passed on `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`.
+- [x] Pull_request run #364 passed on the same exact SHA.
+- [ ] Verify the final state/handoff sync commit's own exact-head push and pull_request runs.
+
+
+## Character, environment and shot package foundation — 2026-12-31
+- [x] Create separate canonical text-only character bibles for Zal newborn/young child and the Simurgh.
+- [x] Create a text-only environment bible for palace, Alborz pass/sheltered ledge and high nest.
+- [x] Create reusable self-contained shot-package detailing workflow.
+- [x] Expand all eight pilot shots with start/end states, action phases, camera proposals, continuity locks, observable pass criteria and explicit unresolved inputs.
+- [x] Link bibles and shot packages from continuity, batch manifest, workflow index and README.
+- [ ] Owner review and approve original character/environment reference designs before any reference generation.
+- [ ] Define father design and approve infant wrap, nest/ledge details and exact continuity reference views.
+- [ ] Keep all eight shots BLOCKED until provider schema, complete USD 0/retry evidence, commercial rights, export restrictions and multi-shot assembly are verified.
+- [ ] Verify Actions against the exact final branch SHA after this session's commits. PR #5 remains draft/unmerged; no merge without explicit approval.
+
+- [x] Restore required continuation-prompt markers after validator failure; push #388 and pull_request #387 passed on exact head `a13dc5bf1c250fc287631209f8abd18119d16098`.
+- [ ] Verify exact final SHA after state/handoff synchronization.
+
+
+## Editorial continuity and deterministic planning checks — 2026-12-31
+- [x] Add proposed father character bible for SH-002–SH-004, with restrained portrayal and explicit safe infant-carry blocking.
+- [x] Add stable infant-wrap prop bible covering non-compressive swaddle, visible airway and continuity through SH-006.
+- [x] Tighten SH-002→SH-003 carry handoff and SH-003→SH-004 ledge arrival continuity.
+- [x] Tighten SH-004→SH-005 infant/support/weather handoff.
+- [x] Clarify continuous supported flight from SH-006 into SH-007 nest arrival and explicit age/time discontinuity.
+- [x] Add reusable text-only shot-package validation workflow with 14 episode acceptance cases.
+- [x] Manually review phase coverage and critical shot handoffs against the 14 planning cases.\n- [x] Check newly added links against the exact target paths.\n- [x] Run the full relative Markdown link audit across all 23 PR #5 changed files: 91 links, zero missing targets.
+- [ ] Verify push and pull_request Actions against the final exact SHA; PR #5 remains draft/unmerged and requires explicit approval to merge.
+- [ ] Keep all eight shots and the batch manifest BLOCKED until account-specific USD 0 cost, retry, commercial rights, export, exact provider schema, full multi-shot assembly and separate owner approval are established.
+
+- [x] Push #53029050299 and pull_request #53029056278 passed on exact head `7ee76ee45d69cb9bd816aeaf9b24768a40f6c0d5`; final synchronization requires another check.
+
+
+## Editorial audit — 2027-01-01
+- [x] Refresh live GitHub state: main `913d81d0e4af786f96d032d5f90a72715a1b7e67`; PR #5 open/draft/unmerged, head `7314bb815900f9774eaaeea3e5def0dc11c69b7f`, mergeability not yet recomputed; no reviews or review threads.
+- [x] Check all 23 changed files for relative Markdown links against the exact branch tree: 91 targets, zero missing paths.
+- [x] Repair literal escaped-newline text artifacts in shot-package and batch-manifest Markdown.
+- [x] Split SH-007's flight, nest arrival/placement and growth montage into explicit action phases.
+- [x] Re-align all eight narration cues with their storyboard shots; update English, Persian and German cue matrix and SRT tracks in lockstep.
+- [ ] Reassess cue density and provisional 72-second runtime after alignment; NAR-008 remains dense and pacing is not measured.
+- [ ] Native Persian/German review, subtitle safe-area/player QA remain pending.
+- [x] Push #53038383255 and pull_request #53038388801 passed on exact head `15cf678543c8d342d0ec6b0dbff3f0796ffab183`; later documentation commits require fresh checks.
+- [ ] Keep PR #5 draft/unmerged; no owner merge approval.
+
+
+## Entity and shot validation — 2027-01-01
+- [x] Reconcile canonical entity IDs/versions in the continuity ledger with the shot packages and all five design/prop bibles.
+- [x] Map NAR-001–NAR-008 to SH-001–SH-008 and the English, Persian and German draft tracks; remove the obsolete no-cue-IDs statement.
+- [x] Review V-01–V-14; all pass as text-only planning checks. Phase coverage checked programmatically; cut-to-cut handoffs checked manually.
+- [x] Add explicit infant airway, wrap, support and sheltered-surface constraints to the shot package.
+- [ ] Reassess NAR-008 density and the provisional 72-second timing without claiming measured pacing.
+- [ ] Native Persian/German review and actual subtitle safe-area/player QA remain pending.
+- [ ] Refresh exact final SHA and verify push + pull_request Actions. Keep PR #5 draft/unmerged; no merge approval.
+
+- [x] Follow-up SH-007 entity audit: include ZAL-NB, PROP-WRAP and ENV-ALBORZ through the opening flight/nest-placement phases; preserve wrap until the explicit time jump. Batch manifest and validation case V-08 aligned.
+
+- [x] Confirmed exact-head push #53039935223 and pull_request #53039940774 both passed on `1f333ba9ef5afeabd2e7c9e122cf6a2de1d2aedc`; refreshed final status after the next documentation sync.
