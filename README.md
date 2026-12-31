@@ -20,3 +20,7 @@ The [cloud production batch manifest workflow](prompts/workflows/cloud-productio
 
 
 The [Zal/Simurgh Episode 001 batch manifest](stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md) applies this preflight to all eight pilot shots. It records dependencies and missing inputs while explicitly blocking all generation until cost, rights, provider schema, export and assembly gates pass.
+
+
+## Character and shot design system
+The pilot now has separate text-only [Zal](prompts/pilots/zal-simurgh/13-zal-character-bible.md), [Simurgh](prompts/pilots/zal-simurgh/14-simurgh-character-bible.md) and [environment](prompts/pilots/zal-simurgh/15-environment-bible.md) bibles. These are proposed design canon, not generated or owner-approved reference sheets. The reusable [shot-package detailing workflow](prompts/workflows/shot-package-detailing.md) is applied in the [eight-shot Episode 001 package](stories/pilots/zal-simurgh/EPISODE_001_SHOT_PACKAGES.md), with explicit states, action phases, continuity locks, pass criteria and blocked inputs.
