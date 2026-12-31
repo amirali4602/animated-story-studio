@@ -7,7 +7,7 @@
 **Current work:** Sprint 3 provider-independent continuity/localization pipeline  
 **Work branch:** `feat/sprint-03-continuity-and-localization-pipeline`  
 **Open PR:** [#5 — Continuity and multilingual production pipeline](https://github.com/amirali4602/animated-story-studio/pull/5)  
-**PR head:** `4d694cf04c3bda2898e87990b70aad6fe412d400` (latest docs commit; verify the final commit after this state update).  
+**PR head:** `445254b2598d6b5423ed467f1376c862dacd29ee` (exact-head Actions #337/#338 are in progress; refresh after this state update).  
 **Status:** Sprint 3 planning artifacts implemented; PR #5 remains draft, clean and unmerged. Sprint 1 media production gate remains blocked.
 
 ## Current live repository state
