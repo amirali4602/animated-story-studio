@@ -1059,3 +1059,8 @@ NEXT WORK
 6. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; verify exact final SHA and push/pull_request Actions.
 7. End with a complete ready-to-copy next-session prompt.
 ```
+
+
+## Verification note — final state sync (2026-12-31)
+
+The latest state-document sync commit was `20ba46d749320129f9c96a50978d42eef5d3d75b`. Refresh the branch head after this note and verify both push and pull_request Actions on the exact resulting SHA. Runs #333 (push) and #334 (pull_request) were queued on the earlier SHA `4d694cf04c3bda2898e87990b70aad6fe412d400`; they do not validate later commits. Do not report CI green until exact final-head runs complete successfully.
