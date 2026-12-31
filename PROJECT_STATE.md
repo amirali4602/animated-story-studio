@@ -1,23 +1,34 @@
 # Project State
 
-**Updated:** 2026-12-28  
+**Updated:** 2026-12-31  
 **Repository:** https://github.com/amirali4602/animated-story-studio  
 **Default branch:** `main`  
-**Latest verified main commit:** `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`  
-**Current work branch:** `feat/sprint-02-prompt-library-foundation` (stacked on PR #3)  
-**Open draft PRs:** [#3 — Sprint 1 provider evidence](https://github.com/amirali4602/animated-story-studio/pull/3) and [#4 — Sprint 2 prompt library](https://github.com/amirali4602/animated-story-studio/pull/4)  
-**Current sprint:** Sprint 1 gate + Sprint 2 prompt-library foundation (parallel)  
-**Status:** **IN PROGRESS — Sprint 1 production-access gate remains blocked; Sprint 2 prompt-library foundation is being built in parallel.**
+**Latest verified main SHA:** `913d81d0e4af786f96d032d5f90a72715a1b7e67`  
+**Current work:** Sprint 3 provider-independent continuity/localization pipeline  
+**Work branch:** `feat/sprint-03-continuity-and-localization-pipeline`  
+**Open PR:** [#5 — Continuity and multilingual production pipeline](https://github.com/amirali4602/animated-story-studio/pull/5)  
+**PR head:** `822541382c5c5c9d76b50821e4ecd1b2c6fc96bb`  
+**Status:** Sprint 3 planning artifacts implemented; PR #5 remains draft, clean and unmerged. Sprint 1 media production gate remains blocked.
 
-## Live repository state
-- PR #1 merged by the owner on 2026-12-28 at 06:46:30Z; PR #2 merged by the owner at 07:06:57Z.
-- Current `main` baseline: `555dbb24c43f7cce05e25fbd30eacb1d66ff85e1`; post-merge documentation validation run #38 passed on that exact SHA.
-- Current work: draft PR #3, [live zero-budget MCP acceptance evidence](https://github.com/amirali4602/animated-story-studio/pull/3), branch `research/sprint-01-zero-budget-mcp-gate`.
-- PR #3 head at the latest refresh: `0b2e1060e3a43c59fe72e5c0dbbbf0f5c75ac666`. Actions run #54 passed on the older exact SHA `50ee3e7f65aadfc283e8d0b06bf1589b48d47827`; the newer storyboard/prompt commits require their own exact-head validation.
-- PR #3 changes five files: `PROJECT_STATE.md`, `TODO.md`, `docs/AI_GENERATION_ARCHITECTURE.md`, `docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md`, and `prompts/NEXT_STEP.md`.
-- Branches observed: `main`, `research/sprint-01-acceptance-evidence`, `research/sprint-01-creative-system`, and `research/sprint-01-zero-budget-mcp-gate`.
-- No open issues were returned. PR #3 remains a draft and must not be merged without explicit owner approval.
-- The documentation-integrity GitHub Actions workflow is active. Earlier runs #26 failed on a missing heading marker; run #28 passed on `756cad5d8ff26e7829c5a600718e22777faa282b`; run #32 passed on `bb2fae078fdfd427cda228f9cdc892a7f50d5fa4`; run #36 passed on `a4184c88adf1cefc896720099ef793132f662b1a`; run #38 passed on the current main merge SHA above.
+## Current live repository state
+- PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
+- Main remains `913d81d0e4af786f96d032d5f90a72715a1b7e67`.
+- PR #5 exact-head push run #287 and pull_request run #288 both passed on `822541382c5c5c9d76b50821e4ecd1b2c6fc96bb`.
+- PR #5 is mergeable/clean and contains 11 changed paths (725 additions, no deletions). No submitted reviews or inline review threads were present at last refresh.
+- No open issues were returned.
+- Sprint 3 added continuity and asset provenance templates, the Zal/Simurgh continuity seed, an EN/FA/DE narration/subtitle workflow and provisional episode timing/SRT drafts.
+- No new media generation, audio synthesis, rendering, credit spend, trial activation or publishing occurred during Sprint 3.
+- Provider/account details in the historical sections below are snapshots, not live current entitlement evidence. Refresh them read-only before any future production gate review.
+
+## Current sprint and next work
+1. Finish Sprint 3 text-only production traceability and review the episode cue timing/translation issues.
+2. Add an episode-specific audio cue sheet and seed the asset register with known existing source/test assets, preserving explicit test-only and rights status.
+3. Validate all documentation links and keep all unverified details labelled pending/unknown.
+4. Keep PR #5 draft/unmerged until the owner explicitly approves merge.
+5. Keep Sprint 1 production blocked until a complete commercially usable USD 0 MCP generation path and multi-shot cloud assembly are evidenced.
+
+## Historical project record
+The sections below retain earlier research and decisions for traceability. Where an older status line conflicts with the current live state above, the current live state above takes precedence.
 
 ## Project decisions and permanent constraints
 - Support 2D and 3D.
