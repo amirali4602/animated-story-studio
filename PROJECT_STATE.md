@@ -7,14 +7,14 @@
 **Current work:** Sprint 3 provider-independent continuity/localization pipeline  
 **Work branch:** `feat/sprint-03-continuity-and-localization-pipeline`  
 **Open PR:** [#5 — Continuity and multilingual production pipeline](https://github.com/amirali4602/animated-story-studio/pull/5)  
-**PR head:** `704a7e799b09866f9e19d1f507acb5b3fe7a069f`.  
+**PR head:** `a591afb272eacd5fb7e3625c708c657a0c85297f`.  
 **Status:** Sprint 3 planning artifacts implemented; PR #5 remains draft, clean and unmerged. Sprint 1 media production gate remains blocked.
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
 - Main remains `913d81d0e4af786f96d032d5f90a72715a1b7e67`.
-- PR #5 exact-head push run #323 and pull_request run #324 both passed on `704a7e799b09866f9e19d1f507acb5b3fe7a069f`.
-- PR #5 is mergeable/clean and contains 13 changed paths (1,107 additions, 17 deletions). No submitted reviews or inline review threads were present at last refresh.
+- PR #5 exact-head push run #328 and pull_request run #329 both passed on `a591afb272eacd5fb7e3625c708c657a0c85297f`.
+- PR #5 was reported mergeable/clean at the last PR refresh and currently contains 13 changed paths; refresh mergeability and exact diff counts before any review decision. No submitted reviews or inline review threads were present at last refresh.
 - No open issues were returned.
 - Sprint 3 added continuity and asset provenance templates, the Zal/Simurgh continuity seed, an EN/FA/DE narration/subtitle workflow and provisional episode timing/SRT drafts. The current branch also adds a pilot audio cue sheet and a seeded asset register that records the silent motion-transfer proof of concept as test-only, including its reference lineage and rights caveats.
 - No new media generation, audio synthesis, rendering, credit spend, trial activation or publishing occurred during Sprint 3.
@@ -270,3 +270,12 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Owner approval is still required before merge.
 
 - Markdown link audit: 35 relative links across the 13 PR-changed files resolved against the branch tree; three incorrect cross-directory paths were fixed. Re-run after any further edits.
+
+
+## Editorial follow-through — 2026-12-31
+- [x] Read through the EN/FA/DE narration cue text without generating audio; preserve provisional timing status.
+- [x] Make German Simurgh grammatical agreement internally consistent in cue 5 and its SRT; native review remains pending.
+- [x] Restore the mountain-wind detail omitted from German subtitle cue 7.
+- [ ] Confirm German grammatical-gender choice and Persian wording with native reviewers.
+- [ ] Re-time dense narration and subtitle cues only after an approved, verified lawful audio workflow and native review; no audio/player QA is claimed.
+- [x] Refresh this state record with the exact Sprint 3 branch head and successful exact-head Actions evidence.
