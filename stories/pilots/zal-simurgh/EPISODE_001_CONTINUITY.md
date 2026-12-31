@@ -19,14 +19,20 @@
 
 ## Canonical entities
 
-| ID | Type | Invariant | Allowed evolution |
+The IDs below are the exact IDs referenced by the detailed shot packages. Version 1.0 design bibles are text-only proposed canon; no generated reference is approved.
+
+| ID | Type | Source bible | Invariant / allowed evolution |
 |---|---|---|---|
-| CHAR-ZAL | Character | Naturally white hair; infant-to-child age progression; Persian identity; gentle, non-frightening depiction | Age, pose, clothing only where script/approved design defines it |
-| CHAR-SIMURGH | Character | Original benevolent mythical bird; immense silhouette; layered iridescent plumage; visibly gentle contact | Pose, wing spread, lighting and feather motion; no redesign between shots |
-| ENV-PALACE | Environment | Quiet palace interior, dawn, warm lantern light | Camera angle and small staging changes |
-| ENV-ALBORZ | Environment | High Alborz-inspired mountains, snow, cloud seas, rocky ledges | Weather, season and light progression when story requires |
-| ENV-NEST | Environment | Simurgh nest above valleys/clouds; safe, sheltered and warm | Seasonal and growth transitions |
-| PROP-WRAP | Prop | Infant safely wrapped; stable fabric color/pattern once design is approved | Fold and motion only; never vanishes during lift |
+| CHAR-ZAL | Character family | 13-zal-character-bible.md v1.0 | One identity across age states; natural white hair remains recognizable. |
+| ZAL-NB | Character age state | CHAR-ZAL v1.0 | Newborn proportions; fully wrapped and visibly supported. Used SH-001–SH-006. |
+| ZAL-CH | Character age state | CHAR-ZAL v1.0 | Approximately seven-year-old child proportions; white hair persists. Used SH-007–SH-008 after explicit time passage. |
+| CHAR-FATHER | Character | 16-father-character-bible.md v1.0 | Same adult face, hair, beard, costume and body silhouette in SH-002–SH-004. |
+| CHAR-SIMURGH | Character | 14-simurgh-character-bible.md v1.0 | Benevolent bird; stable anatomy, silhouette, palette and markings. Used SH-005–SH-008. |
+| PROP-WRAP | Prop | 17-infant-wrap-prop-bible.md v1.0 | Same secure, non-compressive wrap and visible fold/border through SH-001–SH-006; absent after SH-007 time jump. |
+| ENV-EP001 | Environment family | 15-environment-bible.md v1.0 | Coherent geography: palace → Alborz ledge → high nest. |
+| ENV-PALACE | Environment | ENV-EP001 v1.0 | Stable doorway, window, lantern, room axis and warm dawn direction; SH-001–SH-002. |
+| ENV-ALBORZ | Environment | ENV-EP001 v1.0 | Stable twin-peak silhouette, diagonal rock seam, overhang, snow and light; SH-003–SH-006. |
+| ENV-NEST | Environment | ENV-EP001 v1.0 | Stable nest bowl, branch arch, feather clusters and split-rock spire; SH-007–SH-008. |
 
 ## Eight-shot continuity seed
 
@@ -51,17 +57,30 @@
 - SH-007 → SH-008: growth is a deliberate time passage, not a continuous morph; retain white hair and recognizable bird/nest design.
 
 ## Timing and audio references
-No approved narration cue IDs or measured audio timings exist yet. Link them here only after the narration/subtitle workflow has produced reviewed timing proposals:
-- Narration track: PENDING
-- English subtitles: PENDING
-- Persian subtitles: PENDING
-- German subtitles: PENDING
-- Audio cue sheet: [EPISODE_001_AUDIO_CUE_SHEET.md](EPISODE_001_AUDIO_CUE_SHEET.md) — DRAFT, no audio generated
+
+A provisional eight-cue narration/subtitle plan now exists in [EPISODE_001_NARRATION_TIMING.md](EPISODE_001_NARRATION_TIMING.md). The cue IDs map one-to-one to the storyboard shots; the 00:00–01:12 grid is an editorial placeholder, not measured speech timing or approved final cut timing.
+
+| Shot | Narration cue | Provisional region | Language tracks |
+|---|---|---|---|
+| SH-001 | NAR-001 | 00:00–00:09 | EN / FA / DE draft |
+| SH-002 | NAR-002 | 00:09–00:18 | EN / FA / DE draft |
+| SH-003 | NAR-003 | 00:18–00:27 | EN / FA / DE draft |
+| SH-004 | NAR-004 | 00:27–00:36 | EN / FA / DE draft |
+| SH-005 | NAR-005 | 00:36–00:45 | EN / FA / DE draft |
+| SH-006 | NAR-006 | 00:45–00:54 | EN / FA / DE draft |
+| SH-007 | NAR-007 | 00:54–01:03 | EN / FA / DE draft |
+| SH-008 | NAR-008 | 01:03–01:12 | EN / FA / DE draft; density review required |
+
+- English SRT: DRAFT, not player-tested.
+- Persian SRT: DRAFT; native review and RTL/bidi player QA pending.
+- German SRT: DRAFT; native review pending.
+- [Audio cue sheet](EPISODE_001_AUDIO_CUE_SHEET.md): DRAFT planning only; no audio sourced or generated.
+- NAR-008 and subtitle cues 1, 5, 7 and 8 may need split/hold adjustments. Do not force narration to the provisional grid.
 
 ## Decisions still required
-- Exact character and environment design bible references and versions.
+- Owner approval of the text-only character/environment proposals before visual lock.
 - Final per-shot durations and cut points after narration timing.
-- Specific screen direction, camera and light continuity once shot packages are written.
+- Provider feasibility for camera/motion and final technical settings; shot packages currently contain editorial proposals only.
 - Approved visual asset IDs and source/rights records.
 - Native-language review of Persian and German adaptations.
 - Provider entitlement, batch cost, commercial rights and owner approval before any media generation.
@@ -71,3 +90,10 @@ No approved narration cue IDs or measured audio timings exist yet. Link them her
 
 ## Cloud batch preflight
 The [Episode 001 batch manifest](EPISODE_001_BATCH_MANIFEST.md) maps all eight shots to their existing prompt files and records per-shot dependencies and missing inputs. Every shot remains BLOCKED pending original design references, complete technical specs, provider/cost/rights/export evidence and owner approval. The manifest is planning-only and does not authorize generation.
+
+
+## Consistency audit — 2027-01-01
+
+- Replaced the incomplete canonical entity table with the exact versioned IDs used by all eight detailed shot packages, including `CHAR-FATHER`, `ZAL-NB`, `ZAL-CH`, `ENV-EP001` and its three location variants.
+- Linked `NAR-001`–`NAR-008` to `SH-001`–`SH-008` and the three draft language tracks. The former statement that no narration cue IDs existed is obsolete and has been removed.
+- The entity mapping is a document-level reference check only; it does not approve proposed designs or validate generated-media continuity.
