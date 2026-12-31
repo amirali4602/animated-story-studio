@@ -8,7 +8,7 @@ https://github.com/amirali4602/animated-story-studio
 
 MANDATORY FIRST ACTIONS
 1. Refresh live main SHA, PR #5, branch head, PR state/draft/mergeability, changed paths, reviews, review threads, issues and Actions.
-2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. Latest branch head before this continuation-prompt synchronization: 96859c81767647dccdca50c2c234b263f724c6ae. Earlier exact-head push #53029121971 and pull_request #53029127579 passed on dffc006fdb9614341771cf27605d8abb10242848; no new runs had appeared for 4c191d2fb406281aad3315b8717126a322498eb9 at last check. Refresh the actual final head and verify both events.
+2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. Latest branch head before this continuation-prompt synchronization: 6858fb59d1996f0d434b6baffbf18756ced99d9e. Earlier exact-head push #53029121971 and pull_request #53029127579 passed on dffc006fdb9614341771cf27605d8abb10242848; no new runs had appeared for subsequent documentation commits at last check. Refresh the actual final head and verify both events.
 3. Never merge PR #5 or any future PR without explicit owner approval.
 4. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/CHATGPT_HANDOFF.md, prompts/workflows/README.md, prompts/workflows/shot-package-detailing.md, prompts/workflows/shot-package-validation.md, all five design/prop bibles, EPISODE_001.md, EPISODE_001_SHOT_PACKAGES.md, EPISODE_001_CONTINUITY.md and EPISODE_001_BATCH_MANIFEST.md.
 
@@ -43,11 +43,11 @@ CURRENT PROJECT STATE
 - Persian and German text drafts still require native review; no audio/player QA is claimed.
 
 NEXT WORK — PROVIDER-INDEPENDENT
-1. Relative Markdown link audit is complete across all 23 PR-changed files: 91 links checked against the branch tree, zero missing targets. Shot phase/handoff checks remain manual, not automated.
+1. Relative Markdown link audit is complete across all 23 PR-changed files: 91 links checked against the branch tree, zero missing targets. Shot phase/handoff checks remain manual, not automated. Shot-package and batch-manifest formatting artifacts have been repaired.
 2. Review all 14 cases and any remaining shot-package details, especially subtitle-safe area and unresolved fields; keep any uncertain check pending.
 3. Review the father and infant-wrap bibles for narrative fidelity and consistency with the original script; keep them proposed until owner approval.
 4. SH-007 now explicitly allocates separate phases for continuous ledge-to-nest flight, nest arrival/placement and growth montage. Recheck duration feasibility and continuity against SH-006.
-5. Correct the narration cue-to-shot mapping in EPISODE_001_NARRATION_TIMING.md. Current cues NAR-002 through NAR-006 place story beats one storyboard shot early in several places. Re-align EN/FA/DE cue matrix and SRTs together, preserve meaning, and re-evaluate provisional cue density/runtime.
+5. Narration cue-to-shot mapping is now aligned across all eight English, Persian and German cues and SRT drafts. Reassess NAR-008 density, cue split/hold and provisional 72-second runtime without claiming measured pacing; obtain native review later.
 6. Do not create extra character variants unless required by the story. No image generation or media production.
 6. Refresh provider research only if a newly connected plugin is actually available. Owner will connect more plugins later; do not ask for secrets or activate trials.
 7. Keep all shots and the batch BLOCKED until account-specific USD 0 entitlement, retry-inclusive cost, commercial rights, export limits, exact provider schemas and full multi-shot cloud assembly are evidenced. Require separate explicit batch approval before execution.
