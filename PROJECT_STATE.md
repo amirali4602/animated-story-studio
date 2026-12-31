@@ -329,7 +329,9 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - [x] Audit relative Markdown links in all 23 PR-changed files against the exact branch tree: 91 relative links checked; all targets exist.
 - [x] Repair literal escaped-newline artifacts in the shot-package and batch-manifest Markdown files.
 - [x] Clarify SH-007 action phases so continuous flight from the ledge, nest arrival, supported placement and seasonal growth are separately observable.
-- [ ] Resolve narration cue-to-shot alignment: several current cues describe the next storyboard beat one shot early; update EN/FA/DE cue matrix and SRTs together.
-- [ ] Review cue density, subtitle-safe area and actual player QA after lawful approved export is available; native Persian/German review remains pending.
+- [x] Correct narration cue-to-shot alignment across the EN/FA/DE cue matrix and SRT drafts; all eight cues now map to the corresponding storyboard beat.
+- [ ] Review NAR-008 cue density, subtitle-safe area and actual player QA after lawful approved export is available; native Persian/German review remains pending.
 - [ ] Verify exact-head push and pull_request Actions on the final branch head after this state synchronization before any status claim.
 - [ ] Keep PR #5 draft/unmerged until explicit owner approval; all shots/batch remain BLOCKED.
+
+- [x] Re-align the eight EN/FA/DE narration cues and all three SRT drafts to the storyboard beats; NAR-008 remains flagged as dense and all timing remains provisional.
