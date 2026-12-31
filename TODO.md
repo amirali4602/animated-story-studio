@@ -331,6 +331,8 @@
 - [x] Tighten SH-004→SH-005 infant/support/weather handoff.
 - [x] Clarify continuous supported flight from SH-006 into SH-007 nest arrival and explicit age/time discontinuity.
 - [x] Add reusable text-only shot-package validation workflow with 14 episode acceptance cases.
-- [ ] Review every validation case against the final package and run the relative-link audit.
+- [x] Manually review phase coverage and critical shot handoffs against the 14 planning cases.\n- [x] Check newly added links against the exact target paths.\n- [ ] Run a full repository-wide relative-link audit across all changed files.
 - [ ] Verify push and pull_request Actions against the final exact SHA; PR #5 remains draft/unmerged and requires explicit approval to merge.
 - [ ] Keep all eight shots and the batch manifest BLOCKED until account-specific USD 0 cost, retry, commercial rights, export, exact provider schema, full multi-shot assembly and separate owner approval are established.
+
+- [x] Push #53029050299 and pull_request #53029056278 passed on exact head `7ee76ee45d69cb9bd816aeaf9b24768a40f6c0d5`; final synchronization requires another check.
