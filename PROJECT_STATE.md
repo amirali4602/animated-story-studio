@@ -7,14 +7,14 @@
 **Current work:** Sprint 3 provider-independent continuity/localization pipeline  
 **Work branch:** `feat/sprint-03-continuity-and-localization-pipeline`  
 **Open PR:** [#5 — Continuity and multilingual production pipeline](https://github.com/amirali4602/animated-story-studio/pull/5)  
-**PR head:** `822541382c5c5c9d76b50821e4ecd1b2c6fc96bb`  
+**PR head at prior checkpoint:** `822541382c5c5c9d76b50821e4ecd1b2c6fc96bb`; subsequent Sprint 3 additions are awaiting exact-head CI refresh.  
 **Status:** Sprint 3 planning artifacts implemented; PR #5 remains draft, clean and unmerged. Sprint 1 media production gate remains blocked.
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
 - Main remains `913d81d0e4af786f96d032d5f90a72715a1b7e67`.
-- PR #5 exact-head push run #287 and pull_request run #288 both passed on `822541382c5c5c9d76b50821e4ecd1b2c6fc96bb`.
-- PR #5 is mergeable/clean and contains 11 changed paths (725 additions, no deletions). No submitted reviews or inline review threads were present at last refresh.
+- PR #5 exact-head push run #287 and pull_request run #288 passed on prior head `822541382c5c5c9d76b50821e4ecd1b2c6fc96bb`. Newer audio/provenance additions require fresh exact-head checks.
+- PR #5 is mergeable/clean and contains 11 changed paths (725 additions, no deletions) at the prior checkpoint; current diff is larger after audio/provenance additions. No submitted reviews or inline review threads were present at last refresh.
 - No open issues were returned.
 - Sprint 3 added continuity and asset provenance templates, the Zal/Simurgh continuity seed, an EN/FA/DE narration/subtitle workflow and provisional episode timing/SRT drafts. The current branch also adds a pilot audio cue sheet and a seeded asset register that records the silent motion-transfer proof of concept as test-only, including its reference lineage and rights caveats.
 - No new media generation, audio synthesis, rendering, credit spend, trial activation or publishing occurred during Sprint 3.
