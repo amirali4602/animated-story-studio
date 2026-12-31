@@ -244,3 +244,9 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Main post-merge docs run #263: success on `913d81d0e4af786f96d032d5f90a72715a1b7e67`. Sprint 3 branch exact-head checks must be verified before review/merge.
 
 - Added `stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md`: eight provisional 9-second narration units (72-second planning runtime) with English source, Persian and German draft adaptations, plus SRT drafts for all three languages. Timing is editorial only; cue NAR-005 is flagged as potentially too dense, German Simurgh grammatical gender and native-language QA remain unresolved, and no audio/player QA occurred.
+
+## Sprint 3 PR checkpoint — 2026-12-31
+- Draft PR #5 is open: https://github.com/amirali4602/animated-story-studio/pull/5. It targets main and is not merged. No review submissions or inline review threads were present at the checkpoint.
+- PR #5 changes 11 files (625 additions, 0 deletions): PROJECT_STATE.md, README.md, ROADMAP.md, TODO.md, production/templates/ASSET_PROVENANCE_REGISTER.md, production/templates/SHOT_CONTINUITY_LEDGER.md, prompts/NEXT_STEP.md, prompts/workflows/README.md, prompts/workflows/narration-subtitle-timing.md, stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md and stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md.
+- PR head at checkpoint: `f7fb078b77edbe1f67e4677fe0e94f60e9a18edd`; push run #278 passed on that exact SHA. Pull_request run #279 was queued on that exact SHA and must be refreshed before claiming full PR validation.
+- PR reports mergeable=true, mergeable_state=unstable while checks run. Keep draft; no merge approval has been given.
