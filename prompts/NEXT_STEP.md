@@ -1108,3 +1108,46 @@ NEXT WORK
 7. Update state/TODO/NEXT_STEP and verify exact final SHA and both Actions events.
 8. End with a complete copyable continuation prompt.
 ```
+
+
+## LATEST CONTINUATION PROMPT — eight-shot batch preflight applied (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+FIRST ACTIONS
+1. Refresh main, PR #5, branch head, changed paths, reviews, review threads, mergeability and Actions.
+2. PR #5 remains open/draft/unmerged; never merge without explicit owner approval.
+3. Main baseline at last refresh: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+4. Previous verified branch head was 324dba72c49cecfcb292da64be701dec4ff3e075; exact-head push #339 and pull_request #340 passed. The subsequent commits added the batch workflow and episode manifest, so verify the actual new head and both Actions events before reporting CI.
+
+RULES
+- USD 0. Cloud MCP generation only; no local animation/rendering dependency.
+- No generation, audio synthesis, rendering, paid credits, trials, upload or publishing without separate explicit approval.
+- Never merge without explicit approval. Never request credentials.
+- Unknown entitlement, cost, retry charges, rights, watermarks, export limits or tool support means BLOCKED.
+- Catalogue availability is not proof of free access or commercial rights.
+- Owner will connect more plugins later; continue provider-independent work.
+
+PILOT
+- Zal and the Simurgh; 60–90 seconds; vertical 9:16; original prose/artwork; 2.5D storybook/cut-out; family-friendly general audience.
+- Genjutsu POC is silent, test-only and not final footage. Do not regenerate.
+- Sprint 1 commercial zero-budget generation and full multi-shot cloud assembly gate remains blocked.
+
+NEW WORK
+- Reusable workflow: prompts/workflows/cloud-production-batch-manifest.md.
+- Applied episode plan: stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md.
+- All eight shots SH-001–SH-008 are individually BLOCKED. The manifest maps their existing shot prompts, primary actions and continuity dependencies and records missing design references, camera/motion fields, technical output settings, audio/subtitle dependencies, exact provider schemas, USD 0 entitlement, retry-inclusive cost, commercial rights, export limits and full multi-shot assembly evidence.
+- The manifest is planning only. No job can be submitted from it; owner approval is not granted.
+
+NEXT WORK
+1. Review the episode manifest against each shot prompt and continuity seed. Fix inconsistencies and relative links.
+2. Build original character/environment design bibles for Zal, Simurgh, palace, Alborz ledge/mountains and nest as text-only design specifications. Keep separate prompt files and avoid generating images.
+3. Expand each shot into a self-contained package with exact start/end states, screen direction, camera/motion beats, references, acceptance criteria and explicit unresolved fields.
+4. Do not create fictional references, provider tool fields, prices, free credits or rights claims.
+5. Keep Persian/German narration drafts pending native review; no player QA claims.
+6. Update PROJECT_STATE.md, TODO.md, ROADMAP.md, README.md and prompts/NEXT_STEP.md.
+7. Verify exact final branch SHA, push and pull_request Actions, changed paths and PR state. Keep PR #5 draft/unmerged.
+8. End with a full ready-to-copy continuation prompt.
+```
