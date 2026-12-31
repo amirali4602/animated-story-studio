@@ -17,7 +17,7 @@
 - PR #5 is reported mergeable/clean with 13 changed paths, 1,234 additions and 17 deletions. No submitted reviews or inline review threads were present at refresh.
 - No open issues were returned.
 - Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected German grammatical consistency and restored a German subtitle detail; native review and actual player QA remain outstanding.
-- Added `prompts/workflows/cloud-production-batch-manifest.md`: a provider-neutral preflight workflow that maps shots, dependencies, tool schemas, cost/rights evidence and explicit owner approvals. It is planning-only and never submits jobs.
+- Added `prompts/workflows/cloud-production-batch-manifest.md` and applied it to the eight-shot pilot in `stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md`. The manifest is explicitly BLOCKED: provider/tool mapping, complete USD 0 entitlement, retry-inclusive costs, rights/export evidence and multi-shot assembly remain unverified; it never submits jobs.
 - No new media generation, audio synthesis, rendering, credit spend, trial activation or publishing occurred.
 - Provider/account details in historical sections are snapshots, not current entitlement evidence. Refresh read-only before any production gate review.
 
@@ -282,3 +282,11 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - [x] Refresh this state record with the exact Sprint 3 branch head and successful exact-head Actions evidence.
 
 - Latest editorial follow-through: German Simurgh agreement in cue 5 was made internally consistent, German subtitle cue 7 restored the mountain-wind detail, and cue 5 remains flagged as too dense for its provisional nine-second estimate. Native review and player QA remain pending.
+
+
+## Episode 001 batch preflight — 2026-12-31
+- [x] Apply the provider-neutral batch-manifest workflow to all eight shot prompts and the continuity seed.
+- [x] Create an episode-level dependency plan and per-shot manifest with primary action, continuity handoffs and known dependencies.
+- [x] Record missing character/environment reference versions, shot handoffs, camera/motion details, technical output fields and subtitle/audio requirements as unresolved rather than inventing values.
+- [x] Fail closed on provider schema, exact USD 0 entitlement, retry-inclusive cost, commercial rights, watermark/export and full multi-shot assembly; no execution approval.
+- [ ] Complete original character/environment design bibles and detailed per-shot packages before provider mapping.
