@@ -1156,3 +1156,51 @@ NEXT WORK
 ## Verification note — batch manifest branch audit (2026-12-31)
 
 At the latest refresh, PR #5 head was `085de01833cb29c1f2818d4f7f894bdd55ad3d49`; push/pull_request checks for this newer head must be verified. Earlier #339/#340 passed only on `324dba72c49cecfcb292da64be701dec4ff3e075`. The current PR has 15 changed files (1,609 additions, 17 deletions), no reviews/threads; mergeability was temporarily false while checks settle. A fresh audit checked 52 relative Markdown links across all 15 changed files against the branch tree: zero broken links. Refresh exact final SHA and both CI events after this note is committed.
+
+
+## FINAL CONTINUATION PROMPT — provider-neutral preflight next phase (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+FIRST ACTIONS
+1. Refresh live main, PR #5, branch head, changed paths, mergeability, reviews, review threads and Actions.
+2. PR #5 remains open/draft/unmerged. Never merge without my explicit approval: https://github.com/amirali4602/animated-story-studio/pull/5
+3. Main baseline at last refresh: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+4. Latest verified branch head before this handoff update: 7eada711b964c1d2aa1bcebf3d63b2dca482b8db. Push #363 and pull_request #364 passed on that exact SHA. Refresh actual final head and both events before claiming CI.
+5. PR had 15 changed files, 1,627 additions, 17 deletions; no reviews/threads at last refresh. Recheck mergeability.
+
+PERMANENT RULES
+- USD 0. Actual image/video/audio/3D generation only through cloud AI connected via MCP; no local animation/rendering dependency.
+- No paid credits, subscriptions, top-ups, trial activation, generation, audio synthesis, rendering, upload or publishing without explicit owner approval.
+- Never request credentials. Catalogue availability is not proof of free entitlement or commercial rights.
+- Never merge without explicit owner approval.
+- Owner will connect additional plugins later; continue provider-independent work meanwhile.
+- Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md every session. End with a full copyable continuation prompt.
+
+PILOT
+- Zal and the Simurgh; 60–90 seconds; vertical 9:16; original prose/artwork; 2.5D storybook/cut-out; family-friendly general audience.
+- Genjutsu proof of concept is silent, test-only and not final footage; do not regenerate.
+- Sprint 1 production gate remains blocked: no complete commercially usable USD 0 MCP generation route or validated full multi-shot cloud assembly.
+
+COMPLETED PROVIDER-INDEPENDENT WORK
+- Sprint 3 continuity and asset provenance templates, eight-shot continuity seed, EN/FA/DE narration/subtitle draft, audio cue sheet and asset register.
+- Text-only editorial correction: German Simurgh agreement made consistent in cue 5; mountain-wind detail restored in German subtitle cue 7. Native review pending.
+- Cue 5 remains too dense for its provisional nine-second slot. No measured audio, waveform, player QA or native-language review is claimed.
+- New reusable workflow: prompts/workflows/cloud-production-batch-manifest.md.
+- Applied manifest: stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md. All eight shots are BLOCKED pending design references, detailed shot packages, provider schema, verified USD 0 entitlement including retries, rights, export restrictions, multi-shot cloud assembly and exact owner approval.
+- Link audit: 52 relative links across all 15 changed files; zero broken.
+- Exact-head CI at pre-handoff SHA 7eada711b964c1d2aa1bcebf3d63b2dca482b8db: push #363 and pull_request #364 passed.
+
+NEXT WORK
+1. Build original text-only character design bibles for Zal (newborn/young child) and Simurgh; define immutable identity traits, approved variants, proportions, palette, views and negative constraints. Keep separate reusable prompt files.
+2. Build original text-only environment design bibles for palace, Alborz pass/ledge and Simurgh nest, with geography, materials, landmarks, light and continuity anchors.
+3. Expand all eight shot prompts into self-contained shot packages with exact start/end states, screen direction, camera/motion beats, references, acceptance criteria and explicit unresolved fields.
+4. Do not generate images or media. Do not invent provider fields, prices, free credits, rights or capabilities.
+5. Keep Persian/German drafts pending native review; no player QA claims.
+6. Update README, workflow index, PROJECT_STATE.md, TODO.md, ROADMAP.md and prompts/NEXT_STEP.md.
+7. Check all relative links and verify exact final SHA, push/pull_request Actions, PR state, changed paths and mergeability.
+8. Keep PR #5 draft/unmerged until explicit owner approval.
+9. End with a complete copyable continuation prompt.
+```
