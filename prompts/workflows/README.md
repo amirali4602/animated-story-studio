@@ -31,3 +31,8 @@ Do not skip missing inputs. Mark them as `[OWNER INPUT REQUIRED: ...]`; never in
 
 ## Applied episode manifest
 - [Zal/Simurgh Episode 001 cloud batch manifest](../../stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md) — applies the workflow to all eight shot prompts and lists unresolved preflight fields. Current status is BLOCKED; no jobs are authorized.
+
+
+## Self-contained shot package detailing
+- [Shot-package detailing workflow](shot-package-detailing.md) defines the full per-shot output contract, state handoffs, camera/motion fields, continuity locks, pass criteria and fail-closed unresolved inputs.
+- Applied to [Zal/Simurgh Episode 001](../../stories/pilots/zal-simurgh/EPISODE_001_SHOT_PACKAGES.md), linked to the [Zal](../pilots/zal-simurgh/13-zal-character-bible.md), [Simurgh](../pilots/zal-simurgh/14-simurgh-character-bible.md) and [environment](../pilots/zal-simurgh/15-environment-bible.md) bibles. All remain text-only planning artifacts.
