@@ -39,3 +39,7 @@ Added separate text-only character bibles for Zal and the Simurgh, an environmen
 
 ### Sprint 3 — editorial continuity and deterministic planning checks (2026-12-31)
 Added a proposed father character bible and a stable infant-wrap prop bible, resolving previously unnamed continuity dependencies without generating references. Tightened SH-002→SH-003 carry support, SH-003→SH-004 ledge arrival, SH-004→SH-005 infant/support handoff, and SH-006→SH-007 continuous flight/nest arrival plus explicit age/time discontinuity. Added a reusable text-only validation workflow with 14 acceptance cases. These checks validate planning documents only; generated-media QA and all production gates remain blocked.
+
+
+### Sprint 3 — entity and shot validation reconciliation (2027-01-01)
+Reconciled the continuity ledger's canonical entity table with the exact versioned IDs in the eight shot packages and five design/prop bibles. Mapped NAR-001–NAR-008 to SH-001–SH-008 and the EN/FA/DE draft tracks, and recorded all 14 text-only planning validation cases as passing. Explicit infant airway, wrap and continuous support constraints are carried into the shot package. This is documentation-level validation only; native language review, subtitle/player QA, media production and all cost/rights/provider gates remain outstanding.
