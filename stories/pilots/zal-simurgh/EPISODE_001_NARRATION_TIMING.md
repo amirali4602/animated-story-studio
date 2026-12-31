@@ -1,7 +1,7 @@
 # Episode 001 — Narration and Subtitle Timing Draft
 
 **Source:** [Approved concept/script draft](EPISODE_001.md)  
-**Workflow:** [Narration and subtitle timing](../../prompts/workflows/narration-subtitle-timing.md)  
+**Workflow:** [Narration and subtitle timing](../../../prompts/workflows/narration-subtitle-timing.md)  
 **Continuity:** [Episode continuity ledger](EPISODE_001_CONTINUITY.md)  
 **Status:** DRAFT — text adaptation and timing proposal only. Not native-reviewed, not audio-measured, not approved for generation or publication.
 
