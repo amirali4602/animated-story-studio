@@ -16,13 +16,13 @@
 - PR #5 exact-head push run #287 and pull_request run #288 both passed on `822541382c5c5c9d76b50821e4ecd1b2c6fc96bb`.
 - PR #5 is mergeable/clean and contains 11 changed paths (725 additions, no deletions). No submitted reviews or inline review threads were present at last refresh.
 - No open issues were returned.
-- Sprint 3 added continuity and asset provenance templates, the Zal/Simurgh continuity seed, an EN/FA/DE narration/subtitle workflow and provisional episode timing/SRT drafts.
+- Sprint 3 added continuity and asset provenance templates, the Zal/Simurgh continuity seed, an EN/FA/DE narration/subtitle workflow and provisional episode timing/SRT drafts. The current branch also adds a pilot audio cue sheet and a seeded asset register that records the silent motion-transfer proof of concept as test-only, including its reference lineage and rights caveats.
 - No new media generation, audio synthesis, rendering, credit spend, trial activation or publishing occurred during Sprint 3.
 - Provider/account details in the historical sections below are snapshots, not live current entitlement evidence. Refresh them read-only before any future production gate review.
 
 ## Current sprint and next work
 1. Finish Sprint 3 text-only production traceability and review the episode cue timing/translation issues.
-2. Add an episode-specific audio cue sheet and seed the asset register with known existing source/test assets, preserving explicit test-only and rights status.
+2. Review the new episode audio cue sheet and seeded asset register for accuracy; keep all audio source and rights fields unresolved until verified.
 3. Validate all documentation links and keep all unverified details labelled pending/unknown.
 4. Keep PR #5 draft/unmerged until the owner explicitly approves merge.
 5. Keep Sprint 1 production blocked until a complete commercially usable USD 0 MCP generation path and multi-shot cloud assembly are evidenced.
