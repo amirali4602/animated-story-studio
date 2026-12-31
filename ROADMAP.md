@@ -31,3 +31,7 @@ Added a provider-neutral cloud production batch manifest workflow. It turns appr
 
 ### Sprint 3 — eight-shot batch preflight applied
 Applied the new batch-manifest workflow to all eight Zal/Simurgh shot prompts. The episode manifest records per-shot primary actions, continuity dependencies and missing input fields, plus shared provider, cost, rights, export and multi-shot assembly blockers. Every shot and the batch remain BLOCKED; this is not a generation request or approval. Next: complete original character/environment design references and self-contained shot packages, then reassess provider mapping only after MCP connections and live entitlement evidence exist.
+
+
+### Sprint 3 — design bible and shot package foundation (2026-12-31)
+Added separate text-only character bibles for Zal and the Simurgh, an environment bible for palace/Alborz/nest, a reusable shot-package detailing workflow and a self-contained eight-shot pilot package. Each shot now states start/end composition, action phases, camera proposal, continuity locks, pass criteria and unresolved dependencies. These are proposed planning specifications only; no generated references exist, and every shot remains blocked. Next: editorially validate handoffs and safety, resolve the father/prop details, and add deterministic text-only acceptance checks.
