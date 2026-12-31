@@ -339,12 +339,12 @@
 
 
 ## Editorial audit — 2027-01-01
-- [x] Refresh live GitHub state: main `913d81d0e4af786f96d032d5f90a72715a1b7e67`; PR #5 open/draft/unmerged, head `4c191d2fb406281aad3315b8717126a322498eb9`, clean/mergeable; no reviews or review threads.
+- [x] Refresh live GitHub state: main `913d81d0e4af786f96d032d5f90a72715a1b7e67`; PR #5 open/draft/unmerged, head `2f3173c63c204377fa31306a78d9e5c95d71820a`, clean/mergeable; no reviews or review threads.
 - [x] Check all 23 changed files for relative Markdown links against the exact branch tree: 91 targets, zero missing paths.
 - [x] Repair literal escaped-newline text artifacts in shot-package and batch-manifest Markdown.
 - [x] Split SH-007's flight, nest arrival/placement and growth montage into explicit action phases.
 - [x] Re-align all eight narration cues with their storyboard shots; update English, Persian and German cue matrix and SRT tracks in lockstep.
 - [ ] Reassess cue density and provisional 72-second runtime after alignment; NAR-008 remains dense and pacing is not measured.
 - [ ] Native Persian/German review, subtitle safe-area/player QA remain pending.
-- [ ] Verify push and pull_request Actions against exact final branch head after documentation sync; no runs were returned yet for `4c191d2fb406281aad3315b8717126a322498eb9`.
+- [ ] Push #53038056403 and pull_request #53038062094 both passed on exact head `2f3173c63c204377fa31306a78d9e5c95d71820a`.
 - [ ] Keep PR #5 draft/unmerged; no owner merge approval.

@@ -12,8 +12,8 @@
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
-- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; current PR #5 head before this state synchronization is `4c191d2fb406281aad3315b8717126a322498eb9`; exact-head CI is pending.
-- Exact-head GitHub Actions for the current head are pending; previous run #53029121971 (push) and #53029127579 (pull_request) passed on `dffc006fdb9614341771cf27605d8abb10242848` only.
+- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; current PR #5 head before final handoff sync is `2f3173c63c204377fa31306a78d9e5c95d71820a`; both exact-head Actions passed.
+- Exact-head GitHub Actions passed on `2f3173c63c204377fa31306a78d9e5c95d71820a`: push #53038056403 and pull_request #53038062094.
 - PR #5 had 20 changed paths, 1,381 additions and 564 deletions at the start of this session; refresh after new commits. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
 - No open issues were returned.
 - Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected German grammatical consistency and restored a German subtitle detail; native review and actual player QA remain outstanding.

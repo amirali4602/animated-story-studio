@@ -8,7 +8,7 @@ https://github.com/amirali4602/animated-story-studio
 
 MANDATORY FIRST ACTIONS
 1. Refresh live main SHA, PR #5, branch head, PR state/draft/mergeability, changed paths, reviews, review threads, issues and Actions.
-2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. Latest branch head before this continuation-prompt synchronization: 6858fb59d1996f0d434b6baffbf18756ced99d9e. Earlier exact-head push #53029121971 and pull_request #53029127579 passed on dffc006fdb9614341771cf27605d8abb10242848; no new runs had appeared for subsequent documentation commits at last check. Refresh the actual final head and verify both events.
+2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. Latest verified implementation/documentation head before final handoff sync: 2f3173c63c204377fa31306a78d9e5c95d71820a. Push #53038056403 and pull_request #53038062094 both passed on that exact SHA. Refresh the final post-sync head and verify both events.
 3. Never merge PR #5 or any future PR without explicit owner approval.
 4. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/CHATGPT_HANDOFF.md, prompts/workflows/README.md, prompts/workflows/shot-package-detailing.md, prompts/workflows/shot-package-validation.md, all five design/prop bibles, EPISODE_001.md, EPISODE_001_SHOT_PACKAGES.md, EPISODE_001_CONTINUITY.md and EPISODE_001_BATCH_MANIFEST.md.
 
@@ -50,7 +50,7 @@ NEXT WORK — PROVIDER-INDEPENDENT
 5. Narration cue-to-shot mapping is now aligned across all eight English, Persian and German cues and SRT drafts. Reassess NAR-008 density, cue split/hold and provisional 72-second runtime without claiming measured pacing; obtain native review later.
 6. Do not create extra character variants unless required by the story. No image generation or media production.
 6. Refresh provider research only if a newly connected plugin is actually available. Owner will connect more plugins later; do not ask for secrets or activate trials.
-7. Keep all shots and the batch BLOCKED until account-specific USD 0 entitlement, retry-inclusive cost, commercial rights, export limits, exact provider schemas and full multi-shot cloud assembly are evidenced. Require separate explicit batch approval before execution.
+8. Keep all shots and the batch BLOCKED until account-specific USD 0 entitlement, retry-inclusive cost, commercial rights, export limits, exact provider schemas and full multi-shot cloud assembly are evidenced. Require separate explicit batch approval before execution.
 8. Update PROJECT_STATE.md, TODO.md, prompts/NEXT_STEP.md and relevant indexes; verify exact final-head push and pull_request Actions. Keep PR #5 draft/unmerged.
 
 MANDATORY END-OF-SESSION DELIVERABLE
