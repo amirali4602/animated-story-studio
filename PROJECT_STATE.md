@@ -7,14 +7,14 @@
 **Current work:** Sprint 3 continuity/localization pipeline and provider-neutral cloud batch preflight  
 **Work branch:** `feat/sprint-03-continuity-and-localization-pipeline`  
 **Open PR:** [#5 — Continuity and multilingual production pipeline](https://github.com/amirali4602/animated-story-studio/pull/5)  
-**PR head:** `324dba72c49cecfcb292da64be701dec4ff3e075` (push #339 and pull_request #340 passed on this exact SHA).  
+**PR head:** `085de01833cb29c1f2818d4f7f894bdd55ad3d49` (new exact-head Actions pending; earlier runs #339/#340 passed on prior SHA `324dba72c49cecfcb292da64be701dec4ff3e075`).  
 **Status:** PR #5 remains draft, clean and unmerged. Sprint 1 media-production gate remains blocked.
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
-- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; PR #5 head is `324dba72c49cecfcb292da64be701dec4ff3e075`.
-- Exact-head GitHub Actions: push run #339 and pull_request run #340 both passed on `324dba72c49cecfcb292da64be701dec4ff3e075`.
-- PR #5 is reported mergeable/clean with 13 changed paths, 1,234 additions and 17 deletions. No submitted reviews or inline review threads were present at refresh.
+- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; PR #5 head at this state sync is `085de01833cb29c1f2818d4f7f894bdd55ad3d49`.
+- Exact-head GitHub Actions #339/#340 passed on prior SHA `324dba72c49cecfcb292da64be701dec4ff3e075`. The new manifest commits on `085de01833cb29c1f2818d4f7f894bdd55ad3d49` require fresh push and pull_request checks.
+- PR #5 has 15 changed paths, 1,609 additions and 17 deletions. No submitted reviews or inline review threads were present. GitHub temporarily reported mergeable=false during the latest refresh; recheck after Actions.
 - No open issues were returned.
 - Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected German grammatical consistency and restored a German subtitle detail; native review and actual player QA remain outstanding.
 - Added `prompts/workflows/cloud-production-batch-manifest.md` and applied it to the eight-shot pilot in `stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md`. The manifest is explicitly BLOCKED: provider/tool mapping, complete USD 0 entitlement, retry-inclusive costs, rights/export evidence and multi-shot assembly remain unverified; it never submits jobs.
@@ -22,7 +22,7 @@
 - Provider/account details in historical sections are snapshots, not current entitlement evidence. Refresh read-only before any production gate review.
 
 ## Current work and next actions
-1. Continue Sprint 3 traceability and provider-independent preflight; review the new batch-manifest workflow against existing shot/provenance templates.
+1. Continue provider-independent preflight by completing original character/environment design bibles and detailed self-contained shot packages.
 2. Correct stale project-status and handoff references when encountered; historical log entries remain for traceability.
 3. Keep PR #5 draft/unmerged until the owner explicitly approves merge.
 4. Keep Sprint 1 production blocked until a complete commercially usable USD 0 MCP generation route and multi-shot cloud assembly are evidenced.
@@ -290,3 +290,9 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - [x] Record missing character/environment reference versions, shot handoffs, camera/motion details, technical output fields and subtitle/audio requirements as unresolved rather than inventing values.
 - [x] Fail closed on provider schema, exact USD 0 entitlement, retry-inclusive cost, commercial rights, watermark/export and full multi-shot assembly; no execution approval.
 - [ ] Complete original character/environment design bibles and detailed per-shot packages before provider mapping.
+
+
+## Batch manifest link and status audit — 2026-12-31
+- Audited 52 relative Markdown links across all 15 current PR-changed files against the live branch tree; zero broken relative links.
+- Current PR branch head before final handoff/state synchronization: `085de01833cb29c1f2818d4f7f894bdd55ad3d49`. Exact-head push and pull_request Actions for this newer head are pending verification; prior runs #339/#340 apply only to `324dba72c49cecfcb292da64be701dec4ff3e075`.
+- PR #5 remains open/draft/unmerged; latest refresh reports 15 changed paths, 1,609 additions, 17 deletions, no reviews/threads; mergeability temporarily false while new checks settle.
