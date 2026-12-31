@@ -322,3 +322,15 @@
 
 - [x] Restore required continuation-prompt markers after validator failure; push #388 and pull_request #387 passed on exact head `a13dc5bf1c250fc287631209f8abd18119d16098`.
 - [ ] Verify exact final SHA after state/handoff synchronization.
+
+
+## Editorial continuity and deterministic planning checks — 2026-12-31
+- [x] Add proposed father character bible for SH-002–SH-004, with restrained portrayal and explicit safe infant-carry blocking.
+- [x] Add stable infant-wrap prop bible covering non-compressive swaddle, visible airway and continuity through SH-006.
+- [x] Tighten SH-002→SH-003 carry handoff and SH-003→SH-004 ledge arrival continuity.
+- [x] Tighten SH-004→SH-005 infant/support/weather handoff.
+- [x] Clarify continuous supported flight from SH-006 into SH-007 nest arrival and explicit age/time discontinuity.
+- [x] Add reusable text-only shot-package validation workflow with 14 episode acceptance cases.
+- [ ] Review every validation case against the final package and run the relative-link audit.
+- [ ] Verify push and pull_request Actions against the final exact SHA; PR #5 remains draft/unmerged and requires explicit approval to merge.
+- [ ] Keep all eight shots and the batch manifest BLOCKED until account-specific USD 0 cost, retry, commercial rights, export, exact provider schema, full multi-shot assembly and separate owner approval are established.
