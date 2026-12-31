@@ -225,3 +225,7 @@
 - [ ] Keep Sprint 1 media production gated until full USD 0 commercial-use MCP generation and multi-shot cloud assembly are proven.
 - [ ] No generation, credit spend, trial activation or publishing without explicit owner approval.
 - [ ] Do not merge the Sprint 3 PR without explicit owner approval.
+
+- [x] Draft episode-specific eight-cue EN/FA/DE narration and subtitle timing for the Zal/Simurgh pilot; label timing provisional and identify dense cue/native-review issues.
+- [ ] Native review Persian/German, resolve German Simurgh grammatical gender, and revise subtitle cue splits after read-aloud/player testing.
+- [ ] Replace provisional 9-second cue estimates with measured narration timings only after a separately approved and verified zero-cost audio path exists.
