@@ -331,7 +331,7 @@
 - [x] Tighten SH-004→SH-005 infant/support/weather handoff.
 - [x] Clarify continuous supported flight from SH-006 into SH-007 nest arrival and explicit age/time discontinuity.
 - [x] Add reusable text-only shot-package validation workflow with 14 episode acceptance cases.
-- [x] Manually review phase coverage and critical shot handoffs against the 14 planning cases.\n- [x] Check newly added links against the exact target paths.\n- [ ] Run a full repository-wide relative-link audit across all changed files.
+- [x] Manually review phase coverage and critical shot handoffs against the 14 planning cases.\n- [x] Check newly added links against the exact target paths.\n- [x] Run the full relative Markdown link audit across all 23 PR #5 changed files: 91 links, zero missing targets.
 - [ ] Verify push and pull_request Actions against the final exact SHA; PR #5 remains draft/unmerged and requires explicit approval to merge.
 - [ ] Keep all eight shots and the batch manifest BLOCKED until account-specific USD 0 cost, retry, commercial rights, export, exact provider schema, full multi-shot assembly and separate owner approval are established.
 
@@ -346,5 +346,15 @@
 - [x] Re-align all eight narration cues with their storyboard shots; update English, Persian and German cue matrix and SRT tracks in lockstep.
 - [ ] Reassess cue density and provisional 72-second runtime after alignment; NAR-008 remains dense and pacing is not measured.
 - [ ] Native Persian/German review, subtitle safe-area/player QA remain pending.
-- [ ] Push #53038308280 and pull_request #53038314338 both passed on exact head `7314bb815900f9774eaaeea3e5def0dc11c69b7f`; final state sync requires fresh checks.
+- [x] Push #53038383255 and pull_request #53038388801 passed on exact head `15cf678543c8d342d0ec6b0dbff3f0796ffab183`; later documentation commits require fresh checks.
 - [ ] Keep PR #5 draft/unmerged; no owner merge approval.
+
+
+## Entity and shot validation — 2027-01-01
+- [x] Reconcile canonical entity IDs/versions in the continuity ledger with the shot packages and all five design/prop bibles.
+- [x] Map NAR-001–NAR-008 to SH-001–SH-008 and the English, Persian and German draft tracks; remove the obsolete no-cue-IDs statement.
+- [x] Review V-01–V-14; all pass as text-only planning checks. Phase coverage checked programmatically; cut-to-cut handoffs checked manually.
+- [x] Add explicit infant airway, wrap, support and sheltered-surface constraints to the shot package.
+- [ ] Reassess NAR-008 density and the provisional 72-second timing without claiming measured pacing.
+- [ ] Native Persian/German review and actual subtitle safe-area/player QA remain pending.
+- [ ] Refresh exact final SHA and verify push + pull_request Actions. Keep PR #5 draft/unmerged; no merge approval.
