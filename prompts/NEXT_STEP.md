@@ -967,3 +967,52 @@ NEXT
 8. End with a complete copyable continuation prompt.
 
 ```
+
+
+## FINAL SESSION HANDOFF — exact verified Sprint 3 checkpoint (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+1. Refresh live GitHub main, PR #5, branch, reviews, review threads, changed paths and Actions.
+2. PR #5 remains open/draft/unmerged: https://github.com/amirali4602/animated-story-studio/pull/5. Never merge without explicit owner approval.
+3. Main baseline: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+4. Branch head before this handoff update: bbac52ae1ec0d69116a8efb544ca9657e1ef7e91. Refresh exact final head and verify both CI events on that exact SHA.
+5. Previous exact head 704a7e799b09866f9e19d1f507acb5b3fe7a069f passed push run #323 and pull_request run #324.
+6. PR #5 had 13 changed paths, 1,107 additions and 17 deletions at the prior check; mergeable=true / clean; no submitted reviews or inline review threads. Refresh.
+7. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, docs/PROMPT_LIBRARY_DESK_REVIEW.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md, prompts/workflows/README.md, stories/pilots/zal-simurgh/EPISODE_001.md, stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md, stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md, stories/pilots/zal-simurgh/EPISODE_001_AUDIO_CUE_SHEET.md and stories/pilots/zal-simurgh/EPISODE_001_ASSET_REGISTER.md.
+
+SPRINT 3 DELIVERABLES
+- Reusable shot continuity and asset provenance templates.
+- Zal/Simurgh eight-shot continuity planning seed.
+- Provider-neutral EN/FA/DE narration/subtitle timing workflow and provisional SRT drafts.
+- Planning-only pilot audio cue sheet; no audio sourced or generated.
+- Initial asset register records original script, temporary historical Simurgh image, CC BY-SA 4.0 bird motion reference, silent Genjutsu POC and single-clip cloud render. Test-only status and rights caveats explicit.
+- Canonical project status, README, workflow index and handoff updated.
+- Relative link audit: 35 links across changed files; three broken paths fixed; follow-up check zero broken links.
+- Prior exact-head push run #323 and pull_request run #324 passed on 704a7e799b09866f9e19d1f507acb5b3fe7a069f.
+
+PERMANENT RULES
+- USD 0. Actual image/video/audio/3D generation only through cloud AI connected via MCP; no local animation/rendering dependency.
+- No paid credits, subscriptions, top-ups, trial activation, generation, rendering or publishing without explicit owner approval.
+- Never request credentials. Catalogue availability is not proof of free entitlement or commercial rights.
+- Keep reusable prompts separate; owner will connect more plugins later.
+- Never merge without explicit owner approval.
+
+PILOT AND GATE
+- Zal and the Simurgh; 60–90 seconds, vertical 9:16, original prose/artwork, 2.5D storybook/cut-out, family-friendly general audience.
+- Genjutsu POC is silent and test-only; owner accepted it as a motion-technique proof of concept. Do not regenerate or use as final episode footage.
+- Sprint 1 production remains blocked: no complete commercially usable USD 0 MCP generation route or full multi-shot cloud assembly is verified. Single-clip cloud rendering is insufficient.
+
+NEXT WORK
+1. Verify final exact-head push and pull_request Actions.
+2. Review audio cue sheet and asset register against source evidence; do not overstate rights/costs/approvals.
+3. Improve narration/subtitle timing with editorial read-aloud analysis only; no measured audio or player QA claims.
+4. Keep Persian/German drafts awaiting native review; confirm German Simurgh grammatical gender.
+5. Review changed paths and PR mergeability/reviews.
+6. Keep PR #5 draft/unmerged; no media generation, synthesis, rendering, credit spend, trial activation or publishing.
+7. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; verify exact SHA and Actions.
+8. End with a complete copyable continuation prompt.
+
+```
