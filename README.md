@@ -17,3 +17,6 @@ The pilot also has an [episode-specific EN/FA/DE narration and subtitle timing d
 
 
 The [cloud production batch manifest workflow](prompts/workflows/cloud-production-batch-manifest.md) defines a provider-neutral, fail-closed preflight for shot batches, provider schemas, retries, total cost, rights, export constraints and owner authorization. It is a planning document, not an executable job manifest.
+
+
+The [Zal/Simurgh Episode 001 batch manifest](stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md) applies this preflight to all eight pilot shots. It records dependencies and missing inputs while explicitly blocking all generation until cost, rights, provider schema, export and assembly gates pass.
