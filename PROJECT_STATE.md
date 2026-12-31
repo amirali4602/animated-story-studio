@@ -12,7 +12,7 @@
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
-- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; latest previously verified PR #5 head is `08149d33858bac2aa5b115964a89d896a46fd3da`; new commits in this session supersede that checkpoint.
+- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; latest verified PR #5 head is `a13dc5bf1c250fc287631209f8abd18119d16098`; push #388 and pull_request #387 both passed on that exact SHA.
 - Exact-head GitHub Actions: push run #367 and pull_request run #368 both passed on `08149d33858bac2aa5b115964a89d896a46fd3da`. This session adds new commits; verify CI on the resulting final head.
 - PR #5 has 15 changed paths, 1,627 additions and 17 deletions. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
 - No open issues were returned.
@@ -299,3 +299,8 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 
 - Final exact-head verification: run #363 (push) and #364 (pull_request) both succeeded on `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`. This is the verified pre-handoff baseline; recheck after any further commit.
 \n\n## Character, environment and shot package foundation — 2026-12-31\n- Added canonical text-only character bibles for Zal (newborn/young child) and the Simurgh, plus a three-location environment bible for palace, Alborz pass/ledge and high nest. These are proposed canon, not approved generated reference sheets.\n- Added reusable self-contained shot-package detailing workflow and expanded all eight pilot shots into explicit start/action/end states, camera proposals, continuity locks, pass criteria and unresolved inputs.\n- Linked the new bibles and shot packages from the continuity ledger, batch manifest, workflow index and project overview.\n- All reference images remain NOT CREATED / NOT APPROVED. Father design, exact reference views, technical output settings, provider schema, USD 0 entitlement, retry-inclusive cost, commercial rights, export restrictions and full multi-shot cloud assembly remain unresolved. Every shot remains BLOCKED.\n- No image/video/audio/3D generation, synthesis, rendering, job submission, credit spend, trial activation, upload, publishing or merge occurred.\n- PR #5 remains draft/open/unmerged; explicit owner approval is required before merge.\n
+
+## CI repair and exact-head verification — 2026-12-31
+- The documentation validator initially failed because the replacement continuation prompt omitted three exact required marker strings. Restored the required markers; no validator code was weakened.
+- Push run #388 and pull_request run #387 both succeeded on `a13dc5bf1c250fc287631209f8abd18119d16098`.
+- Final state/TODO/continuation synchronization below will create a newer SHA and must receive its own exact-head Actions verification.
