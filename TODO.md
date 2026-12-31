@@ -236,3 +236,11 @@
 - [x] Verify push run #278 passed on exact PR head `f7fb078b77edbe1f67e4677fe0e94f60e9a18edd`.
 - [ ] Verify pull_request run #279 on the same exact head; it was queued at last check.
 - [ ] Refresh PR mergeability after checks. Keep draft and do not merge without explicit owner approval.
+
+## Sprint 3 final verification — 2026-12-31
+- [x] Push run #282 passed on exact PR #5 head `24996e44068d15fefbcbe0bb5e9f8cff453cd867`.
+- [x] Pull_request run #283 passed on the same exact SHA.
+- [x] PR #5 is mergeable/clean with no reviews or inline review threads; remains draft and unmerged.
+- [ ] Await owner review/explicit merge approval; do not merge autonomously.
+- [ ] Native Persian/German review and final subtitle/player QA remain outstanding.
+- [ ] Keep Sprint 1 generation gate closed until a complete commercially usable USD 0 MCP path and full multi-shot cloud assembly are proven.
