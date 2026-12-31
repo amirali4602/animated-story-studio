@@ -343,8 +343,8 @@
 - [x] Check all 23 changed files for relative Markdown links against the exact branch tree: 91 targets, zero missing paths.
 - [x] Repair literal escaped-newline text artifacts in shot-package and batch-manifest Markdown.
 - [x] Split SH-007's flight, nest arrival/placement and growth montage into explicit action phases.
-- [ ] Re-align all eight narration cues with the corresponding storyboard shot; current NAR-002 through NAR-006 contain beats that visually belong to later shots. Update English, Persian, German and all SRT tracks in lockstep.
-- [ ] Reassess cue density and provisional 72-second runtime after alignment; do not claim measured pacing.
+- [x] Re-align all eight narration cues with their storyboard shots; update English, Persian and German cue matrix and SRT tracks in lockstep.
+- [ ] Reassess cue density and provisional 72-second runtime after alignment; NAR-008 remains dense and pacing is not measured.
 - [ ] Native Persian/German review, subtitle safe-area/player QA remain pending.
 - [ ] Verify push and pull_request Actions against exact final branch head after documentation sync; no runs were returned yet for `4c191d2fb406281aad3315b8717126a322498eb9`.
 - [ ] Keep PR #5 draft/unmerged; no owner merge approval.
