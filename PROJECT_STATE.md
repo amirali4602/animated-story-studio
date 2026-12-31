@@ -7,14 +7,14 @@
 **Current work:** Sprint 3 continuity/localization pipeline and provider-neutral cloud batch preflight  
 **Work branch:** `feat/sprint-03-continuity-and-localization-pipeline`  
 **Open PR:** [#5 — Continuity and multilingual production pipeline](https://github.com/amirali4602/animated-story-studio/pull/5)  
-**PR head:** `085de01833cb29c1f2818d4f7f894bdd55ad3d49` (new exact-head Actions pending; earlier runs #339/#340 passed on prior SHA `324dba72c49cecfcb292da64be701dec4ff3e075`).  
+**Latest verified branch head:** `7eada711b964c1d2aa1bcebf3d63b2dca482b8db` (push #363 and pull_request #364 passed on this exact SHA; later handoff-only commits must be rechecked).  
 **Status:** PR #5 remains draft, clean and unmerged. Sprint 1 media-production gate remains blocked.
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
-- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; PR #5 head at this state sync is `085de01833cb29c1f2818d4f7f894bdd55ad3d49`.
-- Exact-head GitHub Actions #339/#340 passed on prior SHA `324dba72c49cecfcb292da64be701dec4ff3e075`. The new manifest commits on `085de01833cb29c1f2818d4f7f894bdd55ad3d49` require fresh push and pull_request checks.
-- PR #5 has 15 changed paths, 1,609 additions and 17 deletions. No submitted reviews or inline review threads were present. GitHub temporarily reported mergeable=false during the latest refresh; recheck after Actions.
+- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; latest verified PR #5 head before this state refresh is `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`.
+- Exact-head GitHub Actions: push run #363 and pull_request run #364 both passed on `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`.
+- PR #5 has 15 changed paths, 1,627 additions and 17 deletions. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
 - No open issues were returned.
 - Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected German grammatical consistency and restored a German subtitle detail; native review and actual player QA remain outstanding.
 - Added `prompts/workflows/cloud-production-batch-manifest.md` and applied it to the eight-shot pilot in `stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md`. The manifest is explicitly BLOCKED: provider/tool mapping, complete USD 0 entitlement, retry-inclusive costs, rights/export evidence and multi-shot assembly remain unverified; it never submits jobs.
@@ -294,5 +294,7 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 
 ## Batch manifest link and status audit — 2026-12-31
 - Audited 52 relative Markdown links across all 15 current PR-changed files against the live branch tree; zero broken relative links.
-- Current PR branch head before final handoff/state synchronization: `085de01833cb29c1f2818d4f7f894bdd55ad3d49`. Exact-head push and pull_request Actions for this newer head are pending verification; prior runs #339/#340 apply only to `324dba72c49cecfcb292da64be701dec4ff3e075`.
-- PR #5 remains open/draft/unmerged; latest refresh reports 15 changed paths, 1,609 additions, 17 deletions, no reviews/threads; mergeability temporarily false while new checks settle.
+- Latest verified branch head before the final handoff/state synchronization: `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`; exact-head push #363 and pull_request #364 both passed.
+- PR #5 remains open/draft/unmerged; latest refresh reports 15 changed paths, 1,627 additions, 17 deletions, no reviews/threads. Recheck mergeability after latest CI and final docs commit.
+
+- Final exact-head verification: run #363 (push) and #364 (pull_request) both succeeded on `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`. This is the verified pre-handoff baseline; recheck after any further commit.
