@@ -35,5 +35,19 @@ For every shot:
 | V-13 | Provider-specific camera controls, output settings, costs, rights and export assumptions remain UNKNOWN absent evidence. |
 | V-14 | All shots and the batch manifest remain BLOCKED until the complete zero-cost/commercial/export/assembly gate and separate owner approval pass. |
 
+## Review record — 2027-01-01
+
+**Result:** V-01 through V-14 PASS for the current text-only planning documents. This is a document review, not generated-media QA.
+
+- V-01: Confirmed exactly eight unique headings, SH-001 through SH-008.
+- V-02: Checked every action phase sequence: all eight start at 0%, end at 100%, are ordered, contiguous, non-overlapping and positive-duration. Phase splits were also checked by a small text parser; this does not validate motion.
+- V-03–V-09: Manually compared each adjacent shot's end/start state. Palace/infant state, supported father carry, ledge approach, infant placement/weather, Simurgh stance/wing position, continuous flight to nest and explicit growth/time discontinuity are represented.
+- V-10: Reconciled all entity IDs used in the shot packages against the canonical continuity ledger and the five design/prop bibles. Newborn/child states are variants under CHAR-ZAL v1.0; environment variants resolve under ENV-EP001 v1.0.
+- V-11: Cross-checked SH-001–SH-006 against the wrap bible and added explicit shared constraints to the shot packages: unobstructed face/nose/mouth, non-compressive wrap, continuous head/body support and stable sheltered support.
+- V-12: Each shot has observable pass criteria and explicit blocked inputs.
+- V-13–V-14: Provider controls/settings remain UNKNOWN; every shot and the batch manifest remain BLOCKED with no owner execution approval.
+
+The review does not approve the proposed character/environment designs, prove provider support, certify infant safety in generated media, measure narration, or validate subtitles in a player. Any source change requires rerunning all cases.
+
 ## Failure handling
 A failed planning check blocks the affected shot and dependent handoffs. Correct the source package, update the continuity ledger and batch manifest, then rerun the entire episode checklist. Do not silently downgrade a failed criterion or claim media-level QA from text-only checks.
