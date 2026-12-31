@@ -1,7 +1,7 @@
 # Episode 001 — Initial Asset Register
 
 **Status:** PARTIAL / TEST-ONLY RECORD. This file records known planning and proof-of-concept assets; it is not a rights clearance or production approval.  
-**Template:** [Asset provenance and lineage register](../../production/templates/ASSET_PROVENANCE_REGISTER.md)  
+**Template:** [Asset provenance and lineage register](../../../production/templates/ASSET_PROVENANCE_REGISTER.md)  
 **Episode:** [Zal and the Simurgh](EPISODE_001.md)
 
 ## Recorded assets
