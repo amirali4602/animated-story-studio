@@ -164,10 +164,10 @@ Sein Name war Zal.
 
 - The cue-to-shot mapping was corrected on 2027-01-01: SH-002 now carries only the father's fear beat; SH-003 carries the mountain journey; SH-004 the baby's solitude; SH-005 the Simurgh's arrival; SH-006 the rescue lift; SH-007 nest safety and growth; SH-008 the final belonging/name resolution. The EN/FA/DE cue matrix and SRT drafts were updated together. Timing remains provisional; cue density, native review and player QA are not validated.
 
-- Cue NAR-005 remains the densest unit. Its 9-second slot is a provisional storyboard alignment, not a credible measured delivery target; the long English, Persian and German sentences may require a longer shot, a pause/line split, or a revised total runtime. Do not accelerate narration to force-fit the estimate.
+- Cue NAR-008 is now the densest unit. Its 9-second slot is a provisional storyboard alignment, not a credible measured delivery target; the English, Persian and German resolution lines may require a longer hold, a pause/line split, or a revised total runtime. Do not accelerate narration to force-fit the estimate.
 - German now uses masculine grammatical agreement consistently (der Simurgh / er / seine / seinem) across the cue matrix and subtitle draft. This is an editorial consistency choice, not a claim that the mythic figure has a universally fixed gender; confirm the choice with a native German reviewer before approval.
 - Persian uses نیم‌فاصله in آشیانه‌ی; native review should confirm orthography, typography and player bidi behaviour.
-- Subtitle cues 1, 5, 7 and 8 may need splitting or longer display time. The German cue 7 has been restored to include the mountain-wind detail present in the source narration. No reading-speed claim is made until cue character counts and final rendered display are checked.
+- Subtitle cues 1, 5, 7 and 8 may need splitting or longer display time. The German cue 8 now includes the mountain-wind and bird-language detail from the source narration. No reading-speed claim is made until cue character counts and final rendered display are checked.
 - Narration pace, pauses, breaths, pronunciation and exact cue boundaries must be measured against an approved recorded/synthesized track only after provider entitlement, full-batch USD 0 cost, rights and owner batch approval pass.
 - Music, ambience and SFX are not specified or generated here; see the separate audio-plan prompt.
 
