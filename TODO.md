@@ -261,3 +261,6 @@
 - [x] Correct canonical PROJECT_STATE header and refresh README sprint status.
 - [ ] Verify exact-head CI for all changes after prior passing head 822541382c5c5c9d76b50821e4ecd1b2c6fc96bb.
 - [ ] Review links, stale status, source accuracy and changed paths. Keep PR draft/unmerged without explicit owner approval.
+
+- [x] Audit relative Markdown links across all 13 PR-changed files; 35 targets checked, three broken paths corrected, second pass reports zero broken links.
+- [ ] Verify exact-head push and pull_request Actions after link corrections and final handoff update.
