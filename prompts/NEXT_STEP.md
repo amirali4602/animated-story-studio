@@ -562,3 +562,65 @@ NEXT PRIORITIES
 END-OF-SESSION REQUIREMENTS
 Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md every session. Update docs/CHATGPT_HANDOFF.md if permanent rules change. Verify exact final commits, changed paths and Actions on exact final SHAs. Include a complete ready-to-copy continuation prompt in the final response.
 ```
+
+
+## CURRENT CONTINUATION PROMPT — Sprint 3 production pipeline (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+MANDATORY FIRST ACTIONS
+1. Refresh live GitHub main SHA, Sprint 3 PR, branches, issues, reviews, review threads, changed paths and Actions.
+2. Main baseline for this Sprint 3 branch: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+3. Main post-merge documentation validation run #263 passed on that exact SHA. PR #3 and PR #4 are merged; do not recreate or reopen them.
+4. Sprint 3 branch: feat/sprint-03-continuity-and-localization-pipeline. Refresh its actual head and verify push and pull_request Actions against that exact SHA.
+5. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, docs/PROMPT_LIBRARY_DESK_REVIEW.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md, prompts/workflows/README.md and this file.
+
+PERMANENT REQUIREMENTS
+- Budget USD 0.
+- Actual image, video, audio and 3D generation must use cloud AI connected through MCP.
+- No local animation/rendering dependency.
+- No paid generation, subscriptions, credits, top-ups or trial activation without explicit approval.
+- Never publish or merge future PRs without explicit owner approval.
+- Preserve reusable prompts as separate files.
+- Never request credentials in chat.
+- Never assume catalogue availability means free generation or commercial rights.
+- Keep provider-specific parameters separate from provider-neutral prompts.
+- Owner will connect additional plugins later; continue provider-independent work in the meantime.
+
+APPROVED PILOT
+- Zal and the Simurgh; 60–90 seconds; vertical 9:16.
+- Original prose and original artwork.
+- 2.5D storybook/cut-out direction; family-friendly general audience.
+- Genjutsu motion-transfer experiment visually accepted as proof of concept only; it is silent. Do not regenerate. Narration/music/SFX remain separate.
+
+SPRINT 1 PRODUCTION GATE
+- Creative research, source/rights review and pilot pre-production are complete.
+- Still blocked on a complete commercially usable USD 0 MCP generation route and full multi-shot cloud assembly.
+- Do not use paid credits, start a trial or use HeyGen Free output for monetized pilot production.
+- Keep production gated until evidence exists.
+
+SPRINT 2
+- Merged: 12 distinct 2D/3D style prompts, eight production prompts, EN/FA/DE localization prompts, five reusable workflows, nine text-only cases, rubric and desk-review report.
+- Desk-review scores are editorial completeness only, not actual media-quality evidence.
+
+SPRINT 3 WORK COMPLETED ON BRANCH
+- Added production/templates/SHOT_CONTINUITY_LEDGER.md with stable IDs, per-shot start/end states, spatial/time/light/audio bridges and review/change tracking.
+- Added stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md as an eight-shot planning seed; it does not represent generated assets or final visual QC.
+- Added prompts/workflows/narration-subtitle-timing.md for shot-aligned narration, EN/FA/DE adaptations, subtitle timing, SRT/WebVTT, Persian RTL/bidi and native-language review.
+- Added production/templates/ASSET_PROVENANCE_REGISTER.md for asset IDs, lineage, prompt/provider/job metadata, cost, rights, attribution, approvals and export manifests.
+- Updated workflow index, PROJECT_STATE.md, TODO.md and ROADMAP.md.
+- No media generation, synthesis, rendering, credit spend, trial activation or publishing occurred.
+
+NEXT WORK
+1. Inspect the complete Sprint 3 diff and check for template consistency, broken links and missing index references.
+2. Add an episode-specific narration cue and subtitle timing draft from the approved script. Treat all timing as editorial estimates; preserve the 63–79 second storyboard estimate and explicitly flag final timing as pending audio review.
+3. Ensure English, Persian and German narration/subtitle text preserves the approved story; Persian RTL/bidi and German fluency require native review.
+4. Add a link to the new production templates and pilot continuity seed in the root README or production index if one exists.
+5. Verify the exact branch head, push and pull_request Actions, changed paths and PR review/mergeability state.
+6. Keep the Sprint 1 production gate closed. Do not generate media, spend credits, activate trials, publish or merge without explicit owner approval.
+7. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md. Verify final exact SHA and Actions.
+8. End with a complete ready-to-copy next-session prompt in the final response.
+
+```
