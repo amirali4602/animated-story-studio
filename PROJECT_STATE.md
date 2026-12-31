@@ -14,9 +14,9 @@
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
 - Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; current PR #5 head before final handoff sync is `2f3173c63c204377fa31306a78d9e5c95d71820a`; both exact-head Actions passed.
 - Exact-head GitHub Actions passed on `2f3173c63c204377fa31306a78d9e5c95d71820a`: push #53038056403 and pull_request #53038062094.
-- PR #5 had 20 changed paths, 1,381 additions and 564 deletions at the start of this session; refresh after new commits. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
+- PR #5 currently has 23 changed paths, 1,574 additions and 564 deletions. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
 - No open issues were returned.
-- Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected German grammatical consistency and restored a German subtitle detail; native review and actual player QA remain outstanding.
+- Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected narration cue-to-shot alignment across EN/FA/DE cue matrices and SRT drafts; NAR-008 remains dense, native review and actual player QA remain outstanding.
 - Added `prompts/workflows/cloud-production-batch-manifest.md` and applied it to the eight-shot pilot in `stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md`. The manifest is explicitly BLOCKED: provider/tool mapping, complete USD 0 entitlement, retry-inclusive costs, rights/export evidence and multi-shot assembly remain unverified; it never submits jobs.
 - No new media generation, audio synthesis, rendering, credit spend, trial activation or publishing occurred.
 - Provider/account details in historical sections are snapshots, not current entitlement evidence. Refresh read-only before any production gate review.
