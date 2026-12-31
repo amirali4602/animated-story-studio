@@ -1016,3 +1016,46 @@ NEXT WORK
 8. End with a complete copyable continuation prompt.
 
 ```
+
+
+## LATEST CONTINUATION PROMPT — Sprint 3 editorial follow-through (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+FIRST ACTIONS
+1. Refresh live GitHub main, PR #5, branch head, changed paths, mergeability, reviews, review threads and Actions.
+2. PR #5 remains open/draft/unmerged. Never merge without explicit owner approval: https://github.com/amirali4602/animated-story-studio/pull/5
+3. Main baseline at last refresh: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+4. Branch head at last refresh: a591afb272eacd5fb7e3625c708c657a0c85297f. Push run #328 and pull_request run #329 passed on that exact SHA. Verify the actual latest head and both event runs again before reporting CI.
+5. Last PR refresh showed 13 changed paths, no reviews or inline review threads; refresh counts and mergeability.
+
+PROJECT RULES
+- USD 0. Actual image/video/audio/3D generation only through cloud AI connected by MCP; no local animation/rendering dependency.
+- No paid credits, subscriptions, top-ups, trial activation, generation, rendering or publishing without explicit owner approval.
+- Never request credentials. Catalogue availability is not proof of free entitlement or commercial rights.
+- Never merge without explicit owner approval.
+- Owner will connect additional plugins later; continue provider-independent work meanwhile.
+- Do not generate audio/media, render or publish in this session unless separately approved.
+
+PILOT
+- Zal and the Simurgh; 60–90 seconds; vertical 9:16; original prose/artwork; 2.5D storybook/cut-out; family-friendly general audience.
+- Genjutsu POC is silent, test-only and not final footage; do not regenerate.
+- Sprint 1 production gate remains blocked: no complete commercially usable USD 0 MCP generation route or validated full multi-shot cloud assembly.
+
+LATEST SPRINT 3 EDITORIAL CHANGES
+- German Simurgh grammatical agreement in narration cue 5 and SRT is now consistently masculine (`der Simurgh`, `Er`, `seine`). Treat this as an editorial choice pending native German review, not a universal linguistic fact.
+- German subtitle cue 7 now includes the mountain-wind detail present in the source narration.
+- The 72-second / eight-by-nine-second timing grid remains a provisional storyboard placeholder. Cue 5 is too dense to treat its nine-second estimate as validated.
+- No recorded/synthesized audio, waveform measurement, player QA or native review occurred.
+
+NEXT WORK
+1. Continue text-only editorial review of cue segmentation and story fidelity. Keep provisional timing explicit.
+2. Keep Persian and German drafts awaiting native-speaker review; confirm German grammatical gender.
+3. Review audio cue sheet and asset register for evidence accuracy; never overstate rights, costs, source metadata or approval.
+4. Check all changed paths and Markdown relative links after edits.
+5. Keep PR #5 draft/unmerged. No generation, synthesis, rendering, credit spend, trial activation or publishing.
+6. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; verify exact final SHA and push/pull_request Actions.
+7. End with a complete ready-to-copy next-session prompt.
+```
