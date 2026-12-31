@@ -294,3 +294,10 @@
 - [x] Mark all shots and the batch BLOCKED; no generation/rendering authorization.
 - [ ] Complete original character sheets, environment design sheets and self-contained shot packages with owner-approved references.
 - [ ] Verify exact final-head CI after all manifest/documentation commits.
+
+
+## Final manifest branch audit — 2026-12-31
+- [x] Audit all 52 relative Markdown links across 15 PR-changed files against the live branch tree; zero broken links.
+- [x] Refresh PR #5 changed paths and counts: 15 files, 1,609 additions, 17 deletions; no reviews or inline threads.
+- [ ] Verify new exact-head push and pull_request Actions after final documentation sync; earlier #339/#340 only validate SHA 324dba72c49cecfcb292da64be701dec4ff3e075.
+- [ ] Recheck mergeability; keep draft/unmerged until explicit owner approval.
