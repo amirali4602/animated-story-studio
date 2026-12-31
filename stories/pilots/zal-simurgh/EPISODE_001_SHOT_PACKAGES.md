@@ -74,9 +74,9 @@ Vertical 9:16. Original 2.5D layered storybook direction. All camera and timing 
 - **Action:** (0–35%) Simurgh glides continuously from the ledge toward the visible high nest, keeping Zal supported against chest/inner wing; (35–55%) bird settles at the nest and lowers Zal into the nest bowl, maintaining support until the child is fully supported; (55–85%) three clearly separated seasonal/time tableaux show care and gradual growth, using cuts or matched compositions rather than continuous body morphing; (85–100%) resolve to young child Zal seated safely beside Simurgh.
 - **Camera:** Locked or matched medium-wide composition across time beats; seasonal transitions are editorial cuts, not assumed morph capability.
 - **End/handoff:** Deliberate time discontinuity is complete. Young Zal sits within nest bowl at frame-left/center, Simurgh rests beside him at frame-right; both look toward rising light. The wrap remains present through safe nest placement, then is absent after the explicit seasonal/growth time jump; ZAL-CH identity and nest landmarks are now fixed for SH-008.
-- **Locks:** CHAR-ZAL hair/identity, CHAR-SIMURGH, ENV-NEST landmarks, nest bowl and mountain relation.
-- **Pass criteria:** Growth is clearly a time jump; child proportions remain age-appropriate; white hair persists; no intermediate grotesque morphs or location reset.
-- **Blocked inputs:** Approved young-Zal and nest references, number of time beats, season order and transition method.
+- **Locks:** CHAR-ZAL hair/identity; CHAR-SIMURGH anatomy/markings; ENV-ALBORZ ledge/horizon during the opening flight; ENV-NEST landmarks/nest bowl after arrival; PROP-WRAP remains unchanged through safe placement and is absent only after the explicit growth/time transition.
+- **Pass criteria:** Flight remains spatially continuous from ledge to nest; infant is supported throughout and wrap remains secure until nest placement; growth is clearly a time jump; child proportions are age-appropriate; white hair persists; no intermediate grotesque morphs, unexplained wrap disappearance or location reset.
+- **Blocked inputs:** Approved young-Zal, ledge and nest references; ledge-to-nest route geometry and flight continuity; approved infant/wrap support reference; number of time beats, season order and transition method.
 
 ## SH-008 — Belonging / sunrise resolution (8–10 s)
 - **Required entities:** ZAL-CH v1.0, CHAR-SIMURGH v1.0, ENV-NEST v1.0.
