@@ -624,3 +624,55 @@ NEXT WORK
 8. End with a complete ready-to-copy next-session prompt in the final response.
 
 ```
+
+
+## LATEST CONTINUATION PROMPT — Sprint 3 narration draft added (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+FIRST
+1. Refresh live main, this branch, PRs, issues, reviews, review threads, changed paths and Actions.
+2. Main baseline is 913d81d0e4af786f96d032d5f90a72715a1b7e67; run #263 passed on that exact main SHA.
+3. Sprint 3 branch is feat/sprint-03-continuity-and-localization-pipeline. Refresh its latest head and verify exact-head push and pull_request Actions.
+4. Inspect all changed files and ensure the PR is draft. Do not merge without explicit owner approval.
+
+PERMANENT RULES
+- USD 0 budget. Actual image/video/audio/3D generation must use cloud AI connected by MCP.
+- No local animation/rendering dependency.
+- No paid credits, subscription, top-up, trial, generation, render or publishing without explicit owner approval.
+- Never request credentials in chat.
+- Catalogue availability is not evidence of free entitlement or commercial rights.
+- Keep reusable prompts separate and provider-neutral.
+- Owner will connect more plugins later; proceed with provider-independent planning.
+
+APPROVED PILOT
+- Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose/artwork, 2.5D storybook/cut-out, family-friendly general audience.
+- Genjutsu experiment is a silent motion-transfer proof of concept only; do not regenerate. Narration/music/SFX are separate.
+
+SPRINT 1 GATE
+- Still blocked: no complete commercially usable USD 0 MCP generation path and no validated full multi-shot cloud assembly.
+- Do not spend Higgsfield's paid balance, activate a trial, or use HeyGen Free output for monetized production.
+
+SPRINT 3 BRANCH WORK
+- Reusable continuity ledger: production/templates/SHOT_CONTINUITY_LEDGER.md.
+- Asset provenance/lineage and export manifest: production/templates/ASSET_PROVENANCE_REGISTER.md.
+- Zal/Simurgh eight-shot continuity planning seed: stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md.
+- Narration/subtitle workflow: prompts/workflows/narration-subtitle-timing.md.
+- Pilot EN/FA/DE eight-cue timing and SRT draft: stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md.
+- Root README, workflow index, PROJECT_STATE.md, TODO.md, ROADMAP.md and this handoff were updated.
+- Timing is provisional (72 seconds, eight 9-second cues); no audio or player QA. Cue 5 is dense; Persian/German require native review; German Simurgh grammatical gender is unresolved.
+- No media generation, synthesis, rendering, credit spend, trial activation or publishing occurred.
+
+NEXT
+1. Inspect exact branch diff and run the documentation validator; fix broken links, formatting or content issues.
+2. Review cue timing, translation and subtitle length; keep Persian and German marked draft pending fluent review. Do not invent audio measurements.
+3. Ensure root README and workflow index link to all relevant templates.
+4. Create/update a draft PR if not already present; include exact changed paths and scope.
+5. Verify push and pull_request Actions against the latest exact branch SHA and check review threads.
+6. Keep production gated. Do not merge or publish without explicit approval.
+7. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md and verify final SHA and Actions.
+8. Final response must include a complete copyable next-session prompt.
+
+```
