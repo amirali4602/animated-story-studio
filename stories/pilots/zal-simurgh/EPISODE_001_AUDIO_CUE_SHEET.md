@@ -39,7 +39,7 @@ Create a restrained, emotionally warm soundscape that supports the narration wit
 
 ## Rights and provenance gate
 
-Every eventual audio asset must have a record in the [asset provenance register template](../../production/templates/ASSET_PROVENANCE_REGISTER.md), including:
+Every eventual audio asset must have a record in the [asset provenance register template](../../../production/templates/ASSET_PROVENANCE_REGISTER.md), including:
 - Exact source/provider/tool/model and source/job/media ID.
 - Prompt or recording brief version.
 - Verified USD 0 entitlement or exact approved cost.
