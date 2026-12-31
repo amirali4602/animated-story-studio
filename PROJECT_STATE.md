@@ -242,3 +242,5 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Sprint 1 production gate remains blocked: no complete commercially usable USD 0 MCP generation path or multi-shot episode assembly has been verified. Existing provider snapshots are historical and must be refreshed read-only when the owner connects/requests providers.
 - PR #3 merge commit: `cb8d10421c489086abf1bd4f1d4a0d3a8b62e357`; PR #4 merge commit: `c60ff3cb07252436cfef1525fbde464ab9765023`.
 - Main post-merge docs run #263: success on `913d81d0e4af786f96d032d5f90a72715a1b7e67`. Sprint 3 branch exact-head checks must be verified before review/merge.
+
+- Added `stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md`: eight provisional 9-second narration units (72-second planning runtime) with English source, Persian and German draft adaptations, plus SRT drafts for all three languages. Timing is editorial only; cue NAR-005 is flagged as potentially too dense, German Simurgh grammatical gender and native-language QA remain unresolved, and no audio/player QA occurred.
