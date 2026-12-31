@@ -24,14 +24,14 @@ The IDs below are the exact IDs referenced by the detailed shot packages. Versio
 | ID | Type | Source bible | Invariant / allowed evolution |
 |---|---|---|---|
 | CHAR-ZAL | Character family | 13-zal-character-bible.md v1.0 | One identity across age states; natural white hair remains recognizable. |
-| ZAL-NB | Character age state | CHAR-ZAL v1.0 | Newborn proportions; fully wrapped and visibly supported. Used SH-001–SH-006. |
+| ZAL-NB | Character age state | CHAR-ZAL v1.0 | Newborn proportions; fully wrapped and visibly supported. Used SH-001–SH-007 through the nest-placement phase, before the growth montage. |
 | ZAL-CH | Character age state | CHAR-ZAL v1.0 | Approximately seven-year-old child proportions; white hair persists. Used SH-007–SH-008 after explicit time passage. |
 | CHAR-FATHER | Character | 16-father-character-bible.md v1.0 | Same adult face, hair, beard, costume and body silhouette in SH-002–SH-004. |
 | CHAR-SIMURGH | Character | 14-simurgh-character-bible.md v1.0 | Benevolent bird; stable anatomy, silhouette, palette and markings. Used SH-005–SH-008. |
-| PROP-WRAP | Prop | 17-infant-wrap-prop-bible.md v1.0 | Same secure, non-compressive wrap and visible fold/border through SH-001–SH-006; absent after SH-007 time jump. |
+| PROP-WRAP | Prop | 17-infant-wrap-prop-bible.md v1.0 | Same secure, non-compressive wrap and visible fold/border through SH-007 nest placement; removed only across the explicit growth/time transition and absent in the child tableau. |
 | ENV-EP001 | Environment family | 15-environment-bible.md v1.0 | Coherent geography: palace → Alborz ledge → high nest. |
 | ENV-PALACE | Environment | ENV-EP001 v1.0 | Stable doorway, window, lantern, room axis and warm dawn direction; SH-001–SH-002. |
-| ENV-ALBORZ | Environment | ENV-EP001 v1.0 | Stable twin-peak silhouette, diagonal rock seam, overhang, snow and light; SH-003–SH-006. |
+| ENV-ALBORZ | Environment | ENV-EP001 v1.0 | Stable twin-peak silhouette, diagonal rock seam, overhang, snow and light; SH-003–SH-006 and the opening flight bridge of SH-007. |
 | ENV-NEST | Environment | ENV-EP001 v1.0 | Stable nest bowl, branch arch, feather clusters and split-rock spire; SH-007–SH-008. |
 
 ## Eight-shot continuity seed
@@ -44,7 +44,7 @@ The IDs below are the exact IDs referenced by the detailed shot packages. Versio
 | SH-004 | 7–9 s | Infant placed on sheltered ledge | Infant remains safely wrapped; wind/snow establish isolation | No exposed infant, no fall, no harm; ledge geography and weather remain stable | PLANNED |
 | SH-005 | 9–11 s | Infant on same ledge | Simurgh approaches and recognizes child | Simurgh silhouette/feather palette stable; approach direction and scale readable | PLANNED |
 | SH-006 | 8–10 s | Simurgh beside infant | Infant supported and lifted gently | Preserve wing/body anatomy, infant scale, wrap, contact and upward screen direction | PLANNED |
-| SH-007 | 9–11 s | Simurgh carries infant toward nest | Child grows under Simurgh's care | Time/season transition explicit; distinguish montage age changes from morphing artifacts | PLANNED |
+| SH-007 | 9–11 s | Simurgh carries wrapped infant from Alborz ledge toward nest | Infant is safely placed; explicit seasons/time montage transitions to child Zal | Preserve Alborz-to-nest geography during flight; retain wrap through placement, then remove only across the explicit time jump | PLANNED |
 | SH-008 | 8–10 s | Zal now a child in nest above clouds | Sunrise tableau of belonging and safety | Child's white hair, Simurgh design, nest geography and sunrise direction remain coherent | PLANNED |
 
 ## Critical cut-to-cut checks
@@ -53,7 +53,7 @@ The IDs below are the exact IDs referenced by the detailed shot packages. Versio
 - SH-003 → SH-004: ledge landmark and safe placement; infant never appears unsupported or endangered.
 - SH-004 → SH-005: identical infant/prop position and weather; Simurgh approach direction established.
 - SH-005 → SH-006: bird scale and wing anatomy; maintain contact path and infant support through the lift.
-- SH-006 → SH-007: flight direction and infant support; avoid unexplained spatial jump into nest.
+- SH-006 → SH-007: retain ENV-ALBORZ ledge/horizon at the start; keep flight direction and infant support continuous as ENV-NEST becomes visible; preserve PROP-WRAP through nest placement, then remove it only across the explicit growth/time transition.
 - SH-007 → SH-008: growth is a deliberate time passage, not a continuous morph; retain white hair and recognizable bird/nest design.
 
 ## Timing and audio references
@@ -97,3 +97,5 @@ The [Episode 001 batch manifest](EPISODE_001_BATCH_MANIFEST.md) maps all eight s
 - Replaced the incomplete canonical entity table with the exact versioned IDs used by all eight detailed shot packages, including `CHAR-FATHER`, `ZAL-NB`, `ZAL-CH`, `ENV-EP001` and its three location variants.
 - Linked `NAR-001`–`NAR-008` to `SH-001`–`SH-008` and the three draft language tracks. The former statement that no narration cue IDs existed is obsolete and has been removed.
 - The entity mapping is a document-level reference check only; it does not approve proposed designs or validate generated-media continuity.
+
+- Follow-up state audit: SH-007 begins with newborn Zal and the wrap still present during the flight/nest-placement phases. The ledger now carries ZAL-NB, PROP-WRAP and ENV-ALBORZ into SH-007's opening/placement phases; the wrap disappears only across the explicit growth montage.
