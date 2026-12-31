@@ -314,3 +314,11 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Every shot remains BLOCKED. No visual reference generated/approved; provider, exact cost, commercial rights, export and multi-shot assembly remain unresolved.
 - PR #5 remains draft/open/unmerged; no merge approval. No media generation, synthesis, rendering, job submission, credits, trial, upload or publishing occurred.
 - At session start, push #393 and pull_request #394 both passed on `3372500d00eec648c39d580dbb5c02c76957e163`. New commits after that checkpoint require fresh exact-head Actions.
+
+
+## Final editorial validation checkpoint — 2026-12-31
+- Manually checked the eight shot-package action-phase splits: each sequence is ordered, contiguous and spans 0–100% (the workflow's phase coverage case). This is a document-level review, not an automated parser or media QA.
+- Reviewed the explicit handoff fixes: SH-002→003 continuous supported carry; SH-003→004 same ledge/landmarks/weather; SH-004→005 same supported infant position; SH-006→007 continuous supported flight into nest; SH-007→008 deliberate growth/time jump with preserved identity and geography.
+- Added CHAR-FATHER and PROP-WRAP design/prop bibles and 14 deterministic planning acceptance cases. Owner approval and visual references remain pending.
+- New file links were checked against the exact target paths created/updated in this session. A full repository-wide relative-link audit was not completed.
+- Push run #53029050299 and pull_request run #53029056278 both passed on exact head `7ee76ee45d69cb9bd816aeaf9b24768a40f6c0d5`; the final state/handoff commits require another exact-head check.
