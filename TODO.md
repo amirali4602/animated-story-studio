@@ -285,3 +285,12 @@
 - [ ] Refresh provider/account entitlement, exact prices, export and commercial terms only after owner connects additional plugins; no generation until separately approved.
 - [x] Verify exact-head push and pull_request Actions on prior checkpoint `324dba72c49cecfcb292da64be701dec4ff3e075` (runs #339/#340 passed); reverify final head after this documentation update.
 - [ ] Keep PR #5 draft/unmerged until explicit owner approval.
+
+
+## Episode 001 batch manifest application — 2026-12-31
+- [x] Apply batch preflight to SH-001 through SH-008 and link existing shot prompts.
+- [x] Record episode-level dependency order and exact shared technical/economic/rights blockers.
+- [x] Identify per-shot missing references, continuity handoffs, motion/camera specifications and QC fields without inventing canon.
+- [x] Mark all shots and the batch BLOCKED; no generation/rendering authorization.
+- [ ] Complete original character sheets, environment design sheets and self-contained shot packages with owner-approved references.
+- [ ] Verify exact final-head CI after all manifest/documentation commits.
