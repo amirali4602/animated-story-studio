@@ -55,3 +55,7 @@ No approved narration cue IDs or measured audio timings exist yet. Link them her
 - Provider entitlement, batch cost, commercial rights and owner approval before any media generation.
 
 **Important:** This is a pre-production continuity seed. It does not prove any image/video continuity, approve generation, or replace actual visual QC.
+
+
+## Cloud batch preflight
+The [Episode 001 batch manifest](EPISODE_001_BATCH_MANIFEST.md) maps all eight shots to their existing prompt files and records per-shot dependencies and missing inputs. Every shot remains BLOCKED pending original design references, complete technical specs, provider/cost/rights/export evidence and owner approval. The manifest is planning-only and does not authorize generation.
