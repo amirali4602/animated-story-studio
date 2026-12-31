@@ -7,14 +7,14 @@
 **Current work:** Sprint 3 continuity/localization pipeline and provider-neutral cloud batch preflight  
 **Work branch:** `feat/sprint-03-continuity-and-localization-pipeline`  
 **Open PR:** [#5 — Continuity and multilingual production pipeline](https://github.com/amirali4602/animated-story-studio/pull/5)  
-**Latest verified branch head before this session's additions:** `08149d33858bac2aa5b115964a89d896a46fd3da` (push #367 and pull_request #368 passed on this exact SHA; this session's new commits require fresh exact-head verification).  
+**Latest verified branch head before current session's additions:** `3372500d00eec648c39d580dbb5c02c76957e163` (push #393 and pull_request #394 passed on this exact SHA; current additions require fresh exact-head verification).  
 **Status:** PR #5 remains draft, clean and unmerged. Sprint 1 media-production gate remains blocked.
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
-- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; latest verified PR #5 head is `a13dc5bf1c250fc287631209f8abd18119d16098`; push #388 and pull_request #387 both passed on that exact SHA.
-- Exact-head GitHub Actions: push run #367 and pull_request run #368 both passed on `08149d33858bac2aa5b115964a89d896a46fd3da`. This session adds new commits; verify CI on the resulting final head.
-- PR #5 has 15 changed paths, 1,627 additions and 17 deletions. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
+- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; latest verified PR #5 head before current additions is `3372500d00eec648c39d580dbb5c02c76957e163`; push #393 and pull_request #394 both passed on that exact SHA.
+- Exact-head GitHub Actions: push run #393 and pull_request run #394 both passed on `3372500d00eec648c39d580dbb5c02c76957e163`. New commits in this session require a fresh exact-head check.
+- PR #5 had 20 changed paths, 1,381 additions and 564 deletions at the start of this session; refresh after new commits. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
 - No open issues were returned.
 - Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected German grammatical consistency and restored a German subtitle detail; native review and actual player QA remain outstanding.
 - Added `prompts/workflows/cloud-production-batch-manifest.md` and applied it to the eight-shot pilot in `stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md`. The manifest is explicitly BLOCKED: provider/tool mapping, complete USD 0 entitlement, retry-inclusive costs, rights/export evidence and multi-shot assembly remain unverified; it never submits jobs.
@@ -22,7 +22,7 @@
 - Provider/account details in historical sections are snapshots, not current entitlement evidence. Refresh read-only before any production gate review.
 
 ## Current work and next actions
-1. Continue provider-independent preflight by completing original character/environment design bibles and detailed self-contained shot packages.
+1. Continue provider-independent preflight by validating character/environment bibles and self-contained shot packages; add deterministic planning checks.
 2. Correct stale project-status and handoff references when encountered; historical log entries remain for traceability.
 3. Keep PR #5 draft/unmerged until the owner explicitly approves merge.
 4. Keep Sprint 1 production blocked until a complete commercially usable USD 0 MCP generation route and multi-shot cloud assembly are evidenced.
@@ -304,3 +304,13 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - The documentation validator initially failed because the replacement continuation prompt omitted three exact required marker strings. Restored the required markers; no validator code was weakened.
 - Push run #388 and pull_request run #387 both succeeded on `a13dc5bf1c250fc287631209f8abd18119d16098`.
 - Final state/TODO/continuation synchronization below will create a newer SHA and must receive its own exact-head Actions verification.
+
+
+## Editorial continuity and deterministic planning checks — 2026-12-31
+- Added [CHAR-FATHER v1.0](prompts/pilots/zal-simurgh/16-father-character-bible.md) as proposed text-only canon, because the father is a required character in SH-002–SH-004. His face/costume remain unapproved; blocking and safe infant carry are explicit.
+- Added [PROP-WRAP v1.0](prompts/pilots/zal-simurgh/17-infant-wrap-prop-bible.md), defining a continuous, non-compressive swaddle prop, visible airway and secure support from SH-001–SH-006. The design is proposed, not approved.
+- Revised shot packages to resolve SH-002→SH-003 carry handoff, SH-003→SH-004 ledge arrival, SH-004→SH-005 infant/support continuity, and SH-006→SH-007 continuous flight to nest. Explicitly mark the child growth as a deliberate time discontinuity.
+- Added [shot package validation workflow](prompts/workflows/shot-package-validation.md) with 14 deterministic planning acceptance cases covering phase coverage, entity references, handoffs, infant safety and blocked production gates. It is not media QA.
+- Every shot remains BLOCKED. No visual reference generated/approved; provider, exact cost, commercial rights, export and multi-shot assembly remain unresolved.
+- PR #5 remains draft/open/unmerged; no merge approval. No media generation, synthesis, rendering, job submission, credits, trial, upload or publishing occurred.
+- At session start, push #393 and pull_request #394 both passed on `3372500d00eec648c39d580dbb5c02c76957e163`. New commits after that checkpoint require fresh exact-head Actions.
