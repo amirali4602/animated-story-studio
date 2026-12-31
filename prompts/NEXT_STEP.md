@@ -8,7 +8,7 @@ https://github.com/amirali4602/animated-story-studio
 
 MANDATORY FIRST ACTIONS
 1. Refresh live main SHA, PR #5, branch head, PR state/draft/mergeability, changed paths, reviews, review threads, issues and Actions.
-2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. At the start of the previous session, head was 3372500d00eec648c39d580dbb5c02c76957e163; push #393 and pull_request #394 both passed on that exact SHA. New commits followed, so refresh the actual head and verify both events against the final SHA.
+2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. Latest verified head before final state synchronization: 7ee76ee45d69cb9bd816aeaf9b24768a40f6c0d5; push run #53029050299 and pull_request run #53029056278 both passed on that exact SHA. Refresh actual final head and verify both events again.
 3. Never merge PR #5 or any future PR without explicit owner approval.
 4. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/CHATGPT_HANDOFF.md, prompts/workflows/README.md, prompts/workflows/shot-package-detailing.md, prompts/workflows/shot-package-validation.md, all five design/prop bibles, EPISODE_001.md, EPISODE_001_SHOT_PACKAGES.md, EPISODE_001_CONTINUITY.md and EPISODE_001_BATCH_MANIFEST.md.
 
@@ -43,8 +43,8 @@ CURRENT PROJECT STATE
 - Persian and German text drafts still require native review; no audio/player QA is claimed.
 
 NEXT WORK — PROVIDER-INDEPENDENT
-1. Critically review all eight shot packages against the 14 validation cases. Check phase coverage, exact handoffs, entity/version references, infant safety, subtitle-safe area, unresolved fields and batch gate consistency. Fix actual defects and record results honestly.
-2. Run a relative Markdown link audit across every changed file and fix broken links.
+1. Continue the remaining full repository-wide relative-link audit across all changed files. The eight phase splits and critical handoffs were manually checked; do not describe this as automated validation.
+2. Review all 14 cases and any remaining shot-package details, especially subtitle-safe area and unresolved fields; keep any uncertain check pending.
 3. Review the father and infant-wrap bibles for narrative fidelity and consistency with the original script; keep them proposed until owner approval.
 4. Decide if the flight from ledge to nest needs a distinct visual bridge or can remain a single continuous beat in SH-007; keep it explicit, never teleport.
 5. Do not create extra character variants unless required by the story. No image generation or media production.
