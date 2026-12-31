@@ -211,3 +211,17 @@
 - [x] Push and pull_request Actions passed on PR #4 exact head `0d4b235691f31ee61665586198814028eefabb48`.
 - [ ] Verify post-merge main Actions on the latest final main SHA.
 - [ ] Start Sprint 3 provider-independent production pipeline planning; retain the Sprint 1 generation gate until complete USD 0 commercial-use evidence and multi-shot cloud assembly are verified.
+
+
+## Sprint 3 — provider-independent production pipeline (2026-12-31)
+- [x] Refresh live GitHub state; verify main post-merge run #263 on exact SHA `913d81d0e4af786f96d032d5f90a72715a1b7e67`.
+- [x] Add reusable shot continuity ledger template with stable IDs, per-shot states, cut-to-cut bridges and review/change tracking.
+- [x] Seed the Zal/Simurgh eight-shot continuity ledger as planning-only content.
+- [x] Add multilingual narration/subtitle timing workflow with EN/FA/DE tracks, timing validation, Persian RTL/bidi checks and SRT/WebVTT deliverables.
+- [x] Add asset provenance/lineage register and export manifest template.
+- [ ] Add episode-specific narration cue/timing draft and validate total runtime against the approved script and eight-shot storyboard.
+- [ ] Link the new ledger, timing workflow and provenance register from all relevant indexes/README.
+- [ ] Review Sprint 3 diff and verify push + pull_request Actions on exact PR head.
+- [ ] Keep Sprint 1 media production gated until full USD 0 commercial-use MCP generation and multi-shot cloud assembly are proven.
+- [ ] No generation, credit spend, trial activation or publishing without explicit owner approval.
+- [ ] Do not merge the Sprint 3 PR without explicit owner approval.
