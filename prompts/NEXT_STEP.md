@@ -911,3 +911,59 @@ NEXT WORK
 8. End with a full copyable next-session prompt.
 
 ```
+
+
+## FINAL HANDOFF — Sprint 3 verified baseline (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+FIRST ACTIONS
+1. Refresh live main, PR #5, branch, branches, issues, reviews, review threads, changed paths and Actions.
+2. PR #5 is open/draft/unmerged; never merge without explicit owner approval:
+   https://github.com/amirali4602/animated-story-studio/pull/5
+3. Main baseline at last check: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+4. Branch head immediately before this handoff commit: eba32e0de368ab17ee87e4bdde76ee11f47cbea0. Refresh the exact final head after this update.
+5. Push run #318 and pull_request run #319 passed on exact prior head a79ec3afa4dc90df8fce69137f8c194c7412c010. These do not validate this final handoff commit; verify new exact-head push and pull_request Actions.
+6. PR #5 had 13 changed files, 1,051 additions and 17 deletions at last check. It was cleanly mergeable; no reviews or inline review threads were present. Refresh.
+7. Keep PR draft and unmerged until explicit owner approval.
+
+READ
+PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, docs/PROMPT_LIBRARY_DESK_REVIEW.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md, prompts/workflows/README.md, stories/pilots/zal-simurgh/EPISODE_001.md, stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md, stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md, stories/pilots/zal-simurgh/EPISODE_001_AUDIO_CUE_SHEET.md and stories/pilots/zal-simurgh/EPISODE_001_ASSET_REGISTER.md.
+
+SPRINT 3 DELIVERABLES
+- Reusable shot continuity and asset provenance templates.
+- Zal/Simurgh eight-shot continuity planning seed.
+- Provider-neutral EN/FA/DE narration/subtitle timing workflow and provisional SRT drafts.
+- Planning-only pilot audio cue sheet; no audio sources generated or cleared.
+- Initial asset register records original script, temporary historical Simurgh image, CC BY-SA 4.0 bird motion reference, silent Genjutsu proof of concept and single-clip cloud render. Test-only status and rights caveats are explicit.
+- Corrected canonical PROJECT_STATE header, README sprint status, workflow index, continuity audio link and three relative cross-directory paths.
+- Link audit: 35 relative links across 13 changed files checked; after fixing three incorrect paths, second pass found zero broken links.
+- Exact prior-head CI: push run #318 and pull_request run #319 both passed on a79ec3afa4dc90df8fce69137f8c194c7412c010.
+
+PERMANENT RULES
+- USD 0 budget; actual image/video/audio/3D generation only through cloud AI connected via MCP.
+- No local animation/rendering dependency.
+- No paid credits, subscriptions, top-ups, trial activation, generation, rendering or publishing without explicit owner approval.
+- Never request credentials in chat.
+- Catalogue availability is not proof of free entitlement or commercial rights.
+- Keep reusable prompts separate; owner will connect more plugins later.
+- Never merge without explicit owner approval.
+
+PILOT AND GATE
+- Zal and the Simurgh; 60–90 seconds, vertical 9:16, original prose/artwork, 2.5D storybook/cut-out, family-friendly general audience.
+- Genjutsu POC is silent and test-only; owner accepted it as a motion technique proof of concept. Do not regenerate or use as final episode footage.
+- Sprint 1 production remains blocked: no complete commercially usable USD 0 MCP generation route or full multi-shot cloud assembly is verified. Single-clip cloud rendering is insufficient.
+
+NEXT
+1. Verify final handoff commit and exact-head push/pull_request Actions.
+2. Review audio cue sheet and asset register against evidence; never overstate rights, costs, source metadata or approvals.
+3. Improve narration/subtitle timing through editorial read-aloud analysis only; no claims of measured audio or player QA.
+4. Keep Persian/German drafts awaiting native review and confirm German Simurgh grammatical gender.
+5. Refresh PR mergeability/reviews/threads and review all changed paths.
+6. Keep PR #5 draft/unmerged. No generation, synthesis, rendering, credits, trials or publishing.
+7. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md, verify final SHA and Actions.
+8. End with a complete copyable continuation prompt.
+
+```
