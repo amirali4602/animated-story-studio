@@ -259,8 +259,8 @@
 - [x] Add pilot-specific audio cue sheet; no audio assets generated or licensed.
 - [x] Seed pilot asset register with known script, temporary references, POC and render lineage; test-only rights caveats retained.
 - [x] Correct canonical PROJECT_STATE header and refresh README sprint status.
-- [x] Verify push run #318 and pull_request run #319 passed on exact final checkpoint SHA a79ec3afa4dc90df8fce69137f8c194c7412c010.
+- [x] Verify push run #323 and pull_request run #324 passed on exact checkpoint SHA 704a7e799b09866f9e19d1f507acb5b3fe7a069f.
 - [ ] Review links, stale status, source accuracy and changed paths. Keep PR draft/unmerged without explicit owner approval.
 
 - [x] Audit relative Markdown links across all 13 PR-changed files; 35 targets checked, three broken paths corrected, second pass reports zero broken links.
-- [x] Verify exact-head push and pull_request Actions after link corrections and final handoff update (runs #318/#319 on a79ec3afa4dc90df8fce69137f8c194c7412c010).
+- [x] Verify exact-head push and pull_request Actions after link corrections and final handoff update (runs #323/#324 on 704a7e799b09866f9e19d1f507acb5b3fe7a069f).
