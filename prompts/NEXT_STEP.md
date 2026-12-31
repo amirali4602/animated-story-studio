@@ -696,3 +696,55 @@ https://github.com/amirali4602/animated-story-studio
 11. Do not generate, spend credits, activate trials, publish or merge. Owner will connect additional plugins later; continue provider-independent work.
 12. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; verify exact final SHA and Actions; end with a complete copyable continuation prompt.
 ```
+
+## FINAL CURRENT CONTINUATION PROMPT — Sprint 3 PR #5 verified (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+MANDATORY FIRST ACTIONS
+1. Refresh live main SHA, PR #5, branch, reviews, review threads, changed paths and Actions.
+2. PR #5 is open, draft and unmerged: https://github.com/amirali4602/animated-story-studio/pull/5.
+3. PR #5 head at last verification: 24996e44068d15fefbcbe0bb5e9f8cff453cd867; base main: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+4. Push run #282 and pull_request run #283 both passed on that exact head SHA. Refresh if branch changed.
+5. PR #5 had 11 changed files, 658 additions, no deletions, no reviews or inline review threads; mergeable=true / clean. Keep draft and do not merge without explicit owner approval.
+6. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, docs/PROMPT_LIBRARY_DESK_REVIEW.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md, prompts/workflows/README.md and this file.
+
+PERMANENT RULES
+- USD 0 budget. Actual image/video/audio/3D generation must use cloud AI connected through MCP.
+- No local animation/rendering dependency.
+- No paid credits, subscriptions, top-ups, trial activation, generation, rendering or publishing without explicit owner approval.
+- Never request credentials in chat.
+- Catalogue availability is not proof of free entitlement or commercial rights.
+- Keep reusable prompts separate and provider-neutral.
+- Owner will connect additional plugins later; continue provider-independent work meanwhile.
+
+APPROVED PILOT
+- Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose and artwork, 2.5D storybook/cut-out, family-friendly general audience.
+- Genjutsu experiment is a silent motion-transfer proof of concept only; do not regenerate. Narration/music/SFX remain separate.
+
+SPRINT 1 PRODUCTION GATE
+- Still blocked: no complete commercially usable USD 0 MCP generation route and no validated full multi-shot cloud assembly.
+- Do not spend Higgsfield paid credits, activate a trial or use HeyGen Free output for monetized pilot production.
+
+SPRINT 3 WORK COMPLETED
+- Reusable shot continuity ledger: production/templates/SHOT_CONTINUITY_LEDGER.md.
+- Asset provenance/lineage and export manifest: production/templates/ASSET_PROVENANCE_REGISTER.md.
+- Zal/Simurgh eight-shot planning seed: stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md.
+- Narration/subtitle timing workflow: prompts/workflows/narration-subtitle-timing.md.
+- Provisional EN/FA/DE narration and SRT draft: stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md.
+- Root README, workflow index, PROJECT_STATE.md, TODO.md, ROADMAP.md and handoff updated.
+- No media generation, synthesis, rendering, credit spend, trial activation or publishing.
+- Narration timings are provisional (72 seconds / eight 9-second cues); cue 5 is dense. Persian and German need native review; German Simurgh grammatical gender is unresolved; no player/audio QA.
+
+NEXT
+1. Refresh exact GitHub state and verify PR #5 remains open/draft/unmerged.
+2. If owner has not approved merge, leave it unmerged. Do not treat clean checks as owner approval.
+3. Continue provider-independent Sprint 3/4 work: refine cue timing, subtitle readability, episode asset register, and cross-shot continuity; keep language tracks draft until native review.
+4. Owner may connect more provider plugins later. Only inspect account/model/cost/rights read-only until complete USD 0 commercial use is proven and a separate batch approval is given.
+5. Keep Sprint 1 production gate closed; no generation, credits, trial, render or publishing.
+6. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md and verify exact final SHA and Actions.
+7. End with a complete ready-to-copy next-session prompt.
+
+```
