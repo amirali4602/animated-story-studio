@@ -748,3 +748,59 @@ NEXT
 7. End with a complete ready-to-copy next-session prompt.
 
 ```
+
+
+## CURRENT CONTINUATION PROMPT — Sprint 3 audio and asset traceability (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+MANDATORY FIRST ACTIONS
+1. Refresh live main SHA, PR #5, branch, issues, reviews, review threads, changed paths and Actions.
+2. PR #5 remains open/draft/unmerged; never merge without explicit owner approval:
+   https://github.com/amirali4602/animated-story-studio/pull/5
+3. Main baseline at last refresh: 913d81d0e4af786f96d032d5f90a72715a1b7e67.
+4. Earlier PR #5 head 822541382c5c5c9d76b50821e4ecd1b2c6fc96bb passed push run #287 and pull_request run #288. Newer changes have their own Actions; refresh and verify exact latest head before claiming CI success.
+5. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, docs/PROMPT_LIBRARY_DESK_REVIEW.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md, prompts/workflows/README.md, stories/pilots/zal-simurgh/EPISODE_001.md, stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md, stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md, stories/pilots/zal-simurgh/EPISODE_001_AUDIO_CUE_SHEET.md, stories/pilots/zal-simurgh/EPISODE_001_ASSET_REGISTER.md and this file.
+
+CURRENT SPRINT 3 ARTIFACTS
+- production/templates/SHOT_CONTINUITY_LEDGER.md
+- production/templates/ASSET_PROVENANCE_REGISTER.md
+- stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md
+- prompts/workflows/narration-subtitle-timing.md
+- stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md (provisional 72s, eight 9s cues; cue 5 dense)
+- stories/pilots/zal-simurgh/EPISODE_001_AUDIO_CUE_SHEET.md (planning only, all sources unsourced)
+- stories/pilots/zal-simurgh/EPISODE_001_ASSET_REGISTER.md (records test-only Genjutsu POC and single-clip cloud render lineage)
+- README, workflow index, PROJECT_STATE.md, TODO.md and ROADMAP.md updated.
+
+PERMANENT RULES
+- USD 0 budget.
+- Actual image/video/audio/3D generation only through cloud AI connected by MCP.
+- No local animation/rendering dependency.
+- No paid credits, subscriptions, top-ups, trial activation, generation, rendering or publishing without explicit owner approval.
+- Never request credentials in chat.
+- Catalogue availability is not proof of free entitlement or commercial rights.
+- Preserve reusable prompts separately and keep provider-specific settings separate from provider-neutral prompts.
+- Owner will connect additional plugins later; continue provider-independent work in the meantime.
+
+APPROVED PILOT
+- Zal and the Simurgh, 60–90 seconds, vertical 9:16, original prose/artwork, 2.5D storybook/cut-out, family-friendly general audience.
+- Genjutsu motion-transfer experiment is a silent proof of concept only; do not regenerate or use as final footage. It used a historical Simurgh reference and CC BY-SA 4.0 bird-flight reference. Preserve lineage/rights caveats.
+
+SPRINT 1 PRODUCTION GATE
+- Still blocked: no complete commercially usable USD 0 MCP generation route and no validated full multi-shot cloud assembly.
+- Single-clip cloud MP4 render test does not prove full episode assembly.
+- Do not spend paid credits, activate trials or use HeyGen Free output for monetized production.
+
+NEXT WORK
+1. Review the audio cue sheet and seeded asset register against source evidence. Correct inaccuracies; keep rights and source fields unresolved when evidence is absent.
+2. Improve the episode narration/subtitle timing proposal using an editorial read-aloud pace analysis. Keep all timings provisional and do not claim measured audio/player QA.
+3. Keep Persian/German drafts marked for native review; confirm German Simurgh grammatical gender before approval.
+4. Check README/workflow/continuity links and all markdown link targets. Inspect all changed paths for stale statements, duplicated/conflicting status or accidental approval language.
+5. Verify latest exact branch head, push and pull_request Actions, PR mergeability, reviews and review threads.
+6. Keep PR #5 draft and unmerged until explicit owner approval. No generation, synthesis, rendering, credit spend, trial activation or publishing.
+7. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; verify exact final SHA and Actions.
+8. End with a complete ready-to-copy next-session prompt in the final response.
+
+```
