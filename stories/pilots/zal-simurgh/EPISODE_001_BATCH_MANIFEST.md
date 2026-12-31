@@ -14,7 +14,7 @@
 - [Zal character bible](../../../prompts/pilots/zal-simurgh/13-zal-character-bible.md) — text-only proposed canon; reference not created/approved.
 - [Simurgh character bible](../../../prompts/pilots/zal-simurgh/14-simurgh-character-bible.md) — text-only proposed canon; reference not created/approved.
 - [Environment bible](../../../prompts/pilots/zal-simurgh/15-environment-bible.md) — palace, Alborz ledge and nest proposals; reference not created/approved.
-- [Detailed eight-shot packages](EPISODE_001_SHOT_PACKAGES.md) — planning specs; no provider execution mapping.
+- [Father character bible](../../../prompts/pilots/zal-simurgh/16-father-character-bible.md) — proposed text-only design; no reference created/approved.\n- [Infant wrap prop bible](../../../prompts/pilots/zal-simurgh/17-infant-wrap-prop-bible.md) — proposed text-only prop specification; no reference created/approved.\n- [Detailed eight-shot packages](EPISODE_001_SHOT_PACKAGES.md) — planning specs; no provider execution mapping.\n- [Text-only shot package validation](../../../prompts/workflows/shot-package-validation.md) — document-level checks only.
 
 ## 1. Episode-level plan
 
