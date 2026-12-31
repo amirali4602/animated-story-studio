@@ -6,7 +6,7 @@
 
 ## Shared production constraints
 Design bibles: CHAR-ZAL v1.0, CHAR-SIMURGH v1.0, ENV-EP001 v1.0, CHAR-FATHER v1.0 and PROP-WRAP v1.0 are all text-only proposed canon and require owner approval before visual lock. See [text-only validation workflow](../../../prompts/workflows/shot-package-validation.md).
-Vertical 9:16. Original 2.5D layered storybook direction. All camera and timing details below are editorial proposals, not provider-supported settings. Frame rate, resolution, codec, exact duration and model controls remain UNKNOWN. No generated references exist. Preserve subtitle-safe negative space in lower 18% unless a reviewed language layout requires a change.
+Vertical 9:16. Original 2.5D layered storybook direction. All camera and timing details below are editorial proposals, not provider-supported settings. Frame rate, resolution, codec, exact duration and model controls remain UNKNOWN. No generated references exist. Preserve subtitle-safe negative space in lower 18% unless a reviewed language layout requires a change. For SH-001–SH-006, keep the infant's face, nose and mouth unobstructed; the wrap must remain secure but non-compressive; show continuous head/neck and body support at every carry or transfer; use only a broad stable sheltered support surface; no exposed cold infant, dangling, dropping, shaking, talon contact or cloth snagging.
 
 ## SH-001 — Birth / palace establishes Zal (7–9 s)
 - **Required entities:** ZAL-NB v1.0, PROP-WRAP v1.0, ENV-PALACE v1.0.
