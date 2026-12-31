@@ -69,11 +69,11 @@ Vertical 9:16. Original 2.5D layered storybook direction. All camera and timing 
 - **Blocked inputs:** Approved rescue contact reference, exact wing/body support design and motion feasibility.
 
 ## SH-007 — Growing up / time passage (9–11 s)
-- **Required entities:** ZAL-NB to ZAL-CH v1.0, CHAR-SIMURGH v1.0, ENV-NEST v1.0.
-- **Start:** Explicit bridge from SH-006 flight: Simurgh glides from the ledge toward the high nest with Zal continuously supported against chest/inner wing; the nest and distant mountain silhouette enter view. The flight is a continuous travel beat, not a teleport.
+- **Required entities:** ZAL-NB to ZAL-CH v1.0, PROP-WRAP v1.0 (through nest placement only), CHAR-SIMURGH v1.0, ENV-ALBORZ v1.0 (opening flight bridge), ENV-NEST v1.0.
+- **Start:** Explicit bridge from SH-006 flight: Simurgh glides from the ledge toward the high nest with Zal continuously supported against chest/inner wing; the nest and distant mountain silhouette enter view; the Alborz ledge/horizon remains the starting geography. The flight is a continuous travel beat, not a teleport; retain the ledge/Alborz horizon during the opening bridge and reveal the nest geography continuously.
 - **Action:** (0–35%) Simurgh glides continuously from the ledge toward the visible high nest, keeping Zal supported against chest/inner wing; (35–55%) bird settles at the nest and lowers Zal into the nest bowl, maintaining support until the child is fully supported; (55–85%) three clearly separated seasonal/time tableaux show care and gradual growth, using cuts or matched compositions rather than continuous body morphing; (85–100%) resolve to young child Zal seated safely beside Simurgh.
 - **Camera:** Locked or matched medium-wide composition across time beats; seasonal transitions are editorial cuts, not assumed morph capability.
-- **End/handoff:** Deliberate time discontinuity is complete. Young Zal sits within nest bowl at frame-left/center, Simurgh rests beside him at frame-right; both look toward rising light. The wrap is no longer present; ZAL-CH identity and nest landmarks are now fixed for SH-008.
+- **End/handoff:** Deliberate time discontinuity is complete. Young Zal sits within nest bowl at frame-left/center, Simurgh rests beside him at frame-right; both look toward rising light. The wrap remains present through safe nest placement, then is absent after the explicit seasonal/growth time jump; ZAL-CH identity and nest landmarks are now fixed for SH-008.
 - **Locks:** CHAR-ZAL hair/identity, CHAR-SIMURGH, ENV-NEST landmarks, nest bowl and mountain relation.
 - **Pass criteria:** Growth is clearly a time jump; child proportions remain age-appropriate; white hair persists; no intermediate grotesque morphs or location reset.
 - **Blocked inputs:** Approved young-Zal and nest references, number of time beats, season order and transition method.
