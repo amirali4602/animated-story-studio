@@ -23,3 +23,7 @@ Provider-independent pre-production work is underway. Added a reusable shot cont
 
 ### Sprint 3 follow-through — audio and asset provenance
 Added a pilot-specific audio cue sheet (planning-only) and seeded asset register. The register distinguishes the original script, temporary historical image and CC BY-SA motion reference, silent motion-transfer proof of concept, and single-clip cloud render. It explicitly prevents zero-cost use from being mistaken for commercial clearance and keeps test outputs out of the final episode asset pool. Audio sources, final character/environment assets and final exports remain uncreated.
+
+
+## Sprint 3 follow-through — cloud batch preflight (2026-12-31)
+Added a provider-neutral cloud production batch manifest workflow. It turns approved shot packages into stable, dependency-aware job specifications and separates provider tool-schema mapping, account entitlement, exact batch/retry cost, rights, export constraints and owner authorization. It is a planning artifact only: no provider job can be submitted from it. Next work is to apply the manifest to the eight-shot Zal/Simurgh seed, find missing per-shot inputs, and only later map to exact MCP schemas after the owner connects providers. The zero-budget commercial generation and full multi-shot assembly gate remains closed.
