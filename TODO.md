@@ -307,3 +307,15 @@
 - [x] Push run #363 passed on `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`.
 - [x] Pull_request run #364 passed on the same exact SHA.
 - [ ] Verify the final state/handoff sync commit's own exact-head push and pull_request runs.
+
+
+## Character, environment and shot package foundation — 2026-12-31
+- [x] Create separate canonical text-only character bibles for Zal newborn/young child and the Simurgh.
+- [x] Create a text-only environment bible for palace, Alborz pass/sheltered ledge and high nest.
+- [x] Create reusable self-contained shot-package detailing workflow.
+- [x] Expand all eight pilot shots with start/end states, action phases, camera proposals, continuity locks, observable pass criteria and explicit unresolved inputs.
+- [x] Link bibles and shot packages from continuity, batch manifest, workflow index and README.
+- [ ] Owner review and approve original character/environment reference designs before any reference generation.
+- [ ] Define father design and approve infant wrap, nest/ledge details and exact continuity reference views.
+- [ ] Keep all eight shots BLOCKED until provider schema, complete USD 0/retry evidence, commercial rights, export restrictions and multi-shot assembly are verified.
+- [ ] Verify Actions against the exact final branch SHA after this session's commits. PR #5 remains draft/unmerged; no merge without explicit approval.
