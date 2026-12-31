@@ -16,3 +16,10 @@ Do not skip missing inputs. Mark them as `[OWNER INPUT REQUIRED: ...]`; never in
 - `narration-subtitle-timing.md` — creates shot-aligned narration cues, EN/FA/DE adaptation and subtitle timing, Persian RTL/bidi checks, and SRT/WebVTT drafts. It is text-only planning and does not authorize audio generation.
 - Reusable tracking templates: `../../production/templates/SHOT_CONTINUITY_LEDGER.md` and `../../production/templates/ASSET_PROVENANCE_REGISTER.md`.
 - Zal/Simurgh planning seed: `../../stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md`.
+
+
+## Episode-specific traceability examples
+- [Zal/Simurgh continuity seed](../../stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md)
+- [EN/FA/DE narration and subtitle timing draft](../../stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md)
+- [Audio cue sheet](../../stories/pilots/zal-simurgh/EPISODE_001_AUDIO_CUE_SHEET.md) — planning only; no audio sources generated or cleared.
+- [Initial asset register](../../stories/pilots/zal-simurgh/EPISODE_001_ASSET_REGISTER.md) — records known proof-of-concept lineage and clearly marks test-only assets.
