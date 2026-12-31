@@ -8,7 +8,7 @@ https://github.com/amirali4602/animated-story-studio
 
 MANDATORY FIRST ACTIONS
 1. Refresh live main SHA, PR #5, branch head, PR state/draft/mergeability, changed paths, reviews, review threads, issues and Actions.
-2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. Latest verified implementation/documentation head before final handoff sync: 2f3173c63c204377fa31306a78d9e5c95d71820a. Push #53038056403 and pull_request #53038062094 both passed on that exact SHA. Refresh the final post-sync head and verify both events.
+2. PR #5 remains open/draft/unmerged on feat/sprint-03-continuity-and-localization-pipeline. Latest verified implementation/documentation head before final handoff sync: d10421fc17f6cf6116dc9d61d2ec75a83160f590. Push #53038177996 and pull_request #53038184782 both passed on that exact SHA. Refresh the final post-sync head and verify both events.
 3. Never merge PR #5 or any future PR without explicit owner approval.
 4. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/CHATGPT_HANDOFF.md, prompts/workflows/README.md, prompts/workflows/shot-package-detailing.md, prompts/workflows/shot-package-validation.md, all five design/prop bibles, EPISODE_001.md, EPISODE_001_SHOT_PACKAGES.md, EPISODE_001_CONTINUITY.md and EPISODE_001_BATCH_MANIFEST.md.
 
@@ -51,7 +51,7 @@ NEXT WORK — PROVIDER-INDEPENDENT
 6. Do not create extra character variants unless required by the story. No image generation or media production.
 6. Refresh provider research only if a newly connected plugin is actually available. Owner will connect more plugins later; do not ask for secrets or activate trials.
 8. Keep all shots and the batch BLOCKED until account-specific USD 0 entitlement, retry-inclusive cost, commercial rights, export limits, exact provider schemas and full multi-shot cloud assembly are evidenced. Require separate explicit batch approval before execution.
-8. Update PROJECT_STATE.md, TODO.md, prompts/NEXT_STEP.md and relevant indexes; verify exact final-head push and pull_request Actions. Keep PR #5 draft/unmerged.
+9. Update PROJECT_STATE.md, TODO.md, prompts/NEXT_STEP.md and relevant indexes; verify exact final-head push and pull_request Actions. Keep PR #5 draft/unmerged.
 
 MANDATORY END-OF-SESSION DELIVERABLE
 - No merge without explicit owner approval.
