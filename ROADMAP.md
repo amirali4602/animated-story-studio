@@ -27,3 +27,7 @@ Added a pilot-specific audio cue sheet (planning-only) and seeded asset register
 
 ## Sprint 3 follow-through — cloud batch preflight (2026-12-31)
 Added a provider-neutral cloud production batch manifest workflow. It turns approved shot packages into stable, dependency-aware job specifications and separates provider tool-schema mapping, account entitlement, exact batch/retry cost, rights, export constraints and owner authorization. It is a planning artifact only: no provider job can be submitted from it. Next work is to apply the manifest to the eight-shot Zal/Simurgh seed, find missing per-shot inputs, and only later map to exact MCP schemas after the owner connects providers. The zero-budget commercial generation and full multi-shot assembly gate remains closed.
+
+
+### Sprint 3 — eight-shot batch preflight applied
+Applied the new batch-manifest workflow to all eight Zal/Simurgh shot prompts. The episode manifest records per-shot primary actions, continuity dependencies and missing input fields, plus shared provider, cost, rights, export and multi-shot assembly blockers. Every shot and the batch remain BLOCKED; this is not a generation request or approval. Next: complete original character/environment design references and self-contained shot packages, then reassess provider mapping only after MCP connections and live entitlement evidence exist.
