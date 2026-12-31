@@ -36,3 +36,8 @@ Do not skip missing inputs. Mark them as `[OWNER INPUT REQUIRED: ...]`; never in
 ## Self-contained shot package detailing
 - [Shot-package detailing workflow](shot-package-detailing.md) defines the full per-shot output contract, state handoffs, camera/motion fields, continuity locks, pass criteria and fail-closed unresolved inputs.
 - Applied to [Zal/Simurgh Episode 001](../../stories/pilots/zal-simurgh/EPISODE_001_SHOT_PACKAGES.md), linked to the [Zal](../pilots/zal-simurgh/13-zal-character-bible.md), [Simurgh](../pilots/zal-simurgh/14-simurgh-character-bible.md) and [environment](../pilots/zal-simurgh/15-environment-bible.md) bibles. All remain text-only planning artifacts.
+
+
+## Shot package validation
+- [Text-only shot package validation workflow](shot-package-validation.md) defines deterministic coverage, handoff, entity-resolution, safety and blocked-gate checks.
+- Applied to [Episode 001 shot packages](../../stories/pilots/zal-simurgh/EPISODE_001_SHOT_PACKAGES.md). It is a document-level review only, not generated-media QA.
