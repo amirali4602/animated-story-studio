@@ -23,3 +23,7 @@ Do not skip missing inputs. Mark them as `[OWNER INPUT REQUIRED: ...]`; never in
 - [EN/FA/DE narration and subtitle timing draft](../../stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md)
 - [Audio cue sheet](../../stories/pilots/zal-simurgh/EPISODE_001_AUDIO_CUE_SHEET.md) — planning only; no audio sources generated or cleared.
 - [Initial asset register](../../stories/pilots/zal-simurgh/EPISODE_001_ASSET_REGISTER.md) — records known proof-of-concept lineage and clearly marks test-only assets.
+
+
+## Cloud production preflight
+- `cloud-production-batch-manifest.md` — converts approved shot packages into a dependency-aware, provider-neutral batch manifest with exact-schema mapping, retry/cost/rights/export gates and version-specific owner approval. Planning only; never submits jobs.
