@@ -46,7 +46,7 @@ NEXT WORK — PROVIDER-INDEPENDENT
 1. Relative Markdown link audit is complete across all 23 PR-changed files: 91 links checked against the branch tree, zero missing targets. Shot phase/handoff checks remain manual, not automated. Shot-package and batch-manifest formatting artifacts have been repaired.
 2. All 14 text-only validation cases have now been reviewed and recorded as PASS. Recheck if any source package changes; this is not generated-media QA.
 3. Review the father and infant-wrap bibles for narrative fidelity and consistency with the original script; keep them proposed until owner approval.
-4. SH-007 explicitly allocates separate phases for continuous ledge-to-nest flight, nest arrival/placement and growth montage. Recheck duration feasibility against SH-006 and the 9–11 second range.
+4. SH-007 explicitly allocates separate phases for continuous ledge-to-nest flight, nest arrival/placement and growth montage. ZAL-NB and PROP-WRAP persist through placement; ENV-ALBORZ is retained at flight start and ENV-NEST is revealed continuously. The wrap disappears only across the time jump. Recheck duration feasibility against SH-006 and the 9–11 second range.
 5. Narration cue-to-shot mapping is aligned across all eight EN/FA/DE cues and SRT drafts. The continuity ledger now maps NAR-001–NAR-008 to SH-001–SH-008. Reassess NAR-008 density, cue split/hold and provisional 72-second runtime without claiming measured pacing; obtain native review later.
 6. Do not create extra character variants unless required by the story. No image generation or media production.
 7. Refresh provider research only if a newly connected plugin is actually available. Owner will connect more plugins later; do not ask for secrets or activate trials.
