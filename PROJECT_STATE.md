@@ -229,3 +229,16 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Both PRs are closed and merged. Main is now at `c60ff3cb07252436cfef1525fbde464ab9765023`.
 - Post-merge main push run #260 was queued at the time of this state update; verify it against the exact final main SHA before declaring the post-merge check green.
 - No media generation, credit spend, trial activation or publishing occurred. Sprint 1's zero-budget commercially usable production gate remains unresolved.
+
+
+## Sprint 3 — provider-independent production pipeline foundation (2026-12-31)
+- Live repository refresh: main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`. PRs #3 and #4 are merged; no open PRs or issues. Current post-merge main documentation validation run #263 passed on that exact SHA.
+- Created branch `feat/sprint-03-continuity-and-localization-pipeline` from that main SHA.
+- Added reusable `production/templates/SHOT_CONTINUITY_LEDGER.md`: stable entity/shot IDs, explicit start/end states, spatial and temporal bridges, lighting/audio continuity, change history and observed-output review gates.
+- Added `stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md` as a planning-only seed for the approved eight-shot storyboard. It records critical cut-to-cut checks and leaves unapproved designs, timings and assets pending.
+- Added `prompts/workflows/narration-subtitle-timing.md`: language-specific narration segmentation, shot-aligned timing, subtitle readability, WebVTT/SRT output, Persian RTL/bidi and German/Persian native review gates.
+- Added `production/templates/ASSET_PROVENANCE_REGISTER.md`: stable asset IDs, parent lineage, prompts, provider/model/job metadata, costs, rights, attribution, approvals and export manifests.
+- These are planning and traceability artifacts only. No media generation, speech synthesis, rendering, paid credit use, trial activation or publishing occurred.
+- Sprint 1 production gate remains blocked: no complete commercially usable USD 0 MCP generation path or multi-shot episode assembly has been verified. Existing provider snapshots are historical and must be refreshed read-only when the owner connects/requests providers.
+- PR #3 merge commit: `cb8d10421c489086abf1bd4f1d4a0d3a8b62e357`; PR #4 merge commit: `c60ff3cb07252436cfef1525fbde464ab9765023`.
+- Main post-merge docs run #263: success on `913d81d0e4af786f96d032d5f90a72715a1b7e67`. Sprint 3 branch exact-head checks must be verified before review/merge.
