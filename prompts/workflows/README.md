@@ -27,3 +27,7 @@ Do not skip missing inputs. Mark them as `[OWNER INPUT REQUIRED: ...]`; never in
 
 ## Cloud production preflight
 - `cloud-production-batch-manifest.md` — converts approved shot packages into a dependency-aware, provider-neutral batch manifest with exact-schema mapping, retry/cost/rights/export gates and version-specific owner approval. Planning only; never submits jobs.
+
+
+## Applied episode manifest
+- [Zal/Simurgh Episode 001 cloud batch manifest](../../stories/pilots/zal-simurgh/EPISODE_001_BATCH_MANIFEST.md) — applies the workflow to all eight shot prompts and lists unresolved preflight fields. Current status is BLOCKED; no jobs are authorized.
