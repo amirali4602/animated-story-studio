@@ -244,3 +244,12 @@
 - [ ] Await owner review/explicit merge approval; do not merge autonomously.
 - [ ] Native Persian/German review and final subtitle/player QA remain outstanding.
 - [ ] Keep Sprint 1 generation gate closed until a complete commercially usable USD 0 MCP path and full multi-shot cloud assembly are proven.
+
+
+## Sprint 3 — audio and asset provenance follow-through (2026-12-31)
+- [x] Add a planning-only Zal/Simurgh audio cue sheet with narration-first mix direction, ambience/music/SFX intentions and explicit rights/cost approval gates.
+- [x] Seed the pilot asset register with original script, temporary references, silent Genjutsu proof of concept and single-clip cloud render; preserve test-only status and parent lineage.
+- [x] Link audio cue sheet and asset register from README/workflow index/continuity ledger.
+- [ ] Review cue timings and subtitle density with a read-aloud timing pass; no audio synthesis or player claims.
+- [ ] Native-speaker review Persian/German, confirm German Simurgh grammatical gender and check Persian RTL/bidi in a real player when a lawful/approved output workflow exists.
+- [ ] Verify every changed path and latest exact-head push/pull_request CI; keep PR #5 draft and unmerged without explicit owner approval.
