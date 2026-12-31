@@ -7,13 +7,13 @@
 **Current work:** Sprint 3 continuity/localization pipeline and provider-neutral cloud batch preflight  
 **Work branch:** `feat/sprint-03-continuity-and-localization-pipeline`  
 **Open PR:** [#5 — Continuity and multilingual production pipeline](https://github.com/amirali4602/animated-story-studio/pull/5)  
-**Latest verified branch head:** `7eada711b964c1d2aa1bcebf3d63b2dca482b8db` (push #363 and pull_request #364 passed on this exact SHA; later handoff-only commits must be rechecked).  
+**Latest verified branch head before this session's additions:** `08149d33858bac2aa5b115964a89d896a46fd3da` (push #367 and pull_request #368 passed on this exact SHA; this session's new commits require fresh exact-head verification).  
 **Status:** PR #5 remains draft, clean and unmerged. Sprint 1 media-production gate remains blocked.
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
-- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; latest verified PR #5 head before this state refresh is `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`.
-- Exact-head GitHub Actions: push run #363 and pull_request run #364 both passed on `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`.
+- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; latest previously verified PR #5 head is `08149d33858bac2aa5b115964a89d896a46fd3da`; new commits in this session supersede that checkpoint.
+- Exact-head GitHub Actions: push run #367 and pull_request run #368 both passed on `08149d33858bac2aa5b115964a89d896a46fd3da`. This session adds new commits; verify CI on the resulting final head.
 - PR #5 has 15 changed paths, 1,627 additions and 17 deletions. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
 - No open issues were returned.
 - Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected German grammatical consistency and restored a German subtitle detail; native review and actual player QA remain outstanding.
@@ -298,3 +298,4 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - PR #5 remains open/draft/unmerged; latest refresh reports 15 changed paths, 1,627 additions, 17 deletions, no reviews/threads. Recheck mergeability after latest CI and final docs commit.
 
 - Final exact-head verification: run #363 (push) and #364 (pull_request) both succeeded on `7eada711b964c1d2aa1bcebf3d63b2dca482b8db`. This is the verified pre-handoff baseline; recheck after any further commit.
+\n\n## Character, environment and shot package foundation — 2026-12-31\n- Added canonical text-only character bibles for Zal (newborn/young child) and the Simurgh, plus a three-location environment bible for palace, Alborz pass/ledge and high nest. These are proposed canon, not approved generated reference sheets.\n- Added reusable self-contained shot-package detailing workflow and expanded all eight pilot shots into explicit start/action/end states, camera proposals, continuity locks, pass criteria and unresolved inputs.\n- Linked the new bibles and shot packages from the continuity ledger, batch manifest, workflow index and project overview.\n- All reference images remain NOT CREATED / NOT APPROVED. Father design, exact reference views, technical output settings, provider schema, USD 0 entitlement, retry-inclusive cost, commercial rights, export restrictions and full multi-shot cloud assembly remain unresolved. Every shot remains BLOCKED.\n- No image/video/audio/3D generation, synthesis, rendering, job submission, credit spend, trial activation, upload, publishing or merge occurred.\n- PR #5 remains draft/open/unmerged; explicit owner approval is required before merge.\n
