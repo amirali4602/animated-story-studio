@@ -268,3 +268,5 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - PR #5 remains open and draft, unmerged; GitHub reports mergeable=true / mergeable_state=clean. No review submissions or inline review threads were present at final review.
 - 11 changed paths; 658 additions, 0 deletions. No generation, synthesis, rendering, credit spend, trial activation or publishing.
 - Owner approval is still required before merge.
+
+- Markdown link audit: 35 relative links across the 13 PR-changed files resolved against the branch tree; three incorrect cross-directory paths were fixed. Re-run after any further edits.
