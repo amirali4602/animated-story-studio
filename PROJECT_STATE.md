@@ -344,3 +344,5 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - [x] Made infant airway, non-compressive wrap, continuous head/body support and stable sheltered surface requirements explicit in the shared shot-package constraints.
 - [ ] Recheck NAR-008 density, native Persian/German adaptations and actual subtitle safe-area/player behaviour when lawful approved media/export is available.
 - [ ] Verify exact-head Actions after the current documentation commits; PR #5 remains draft/unmerged.
+
+- [x] Follow-up SH-007 continuity check: newborn Zal and PROP-WRAP persist through flight and safe nest placement; ENV-ALBORZ remains the opening geography before ENV-NEST is revealed; wrap disappears only across the explicit growth/time transition. Updated shot package, continuity ledger and batch manifest together.
