@@ -12,3 +12,5 @@ The provider-neutral story-to-shot workflow sequence is documented in [prompts/w
 
 ## Production traceability
 Sprint 3 adds reusable planning templates for [shot continuity](production/templates/SHOT_CONTINUITY_LEDGER.md), [asset provenance and lineage](production/templates/ASSET_PROVENANCE_REGISTER.md), and the [Zal/Simurgh eight-shot continuity seed](stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md). The [narration and subtitle timing workflow](prompts/workflows/narration-subtitle-timing.md) defines shot-aligned EN/FA/DE text timing and SRT/WebVTT draft outputs, including Persian RTL/bidi checks. These are text-only pre-production artifacts; they do not authorize generation, rendering or publishing.
+
+The pilot also has an [episode-specific EN/FA/DE narration and subtitle timing draft](stories/pilots/zal-simurgh/EPISODE_001_NARRATION_TIMING.md). It is provisional text-only planning, not recorded audio or final subtitle QA.
