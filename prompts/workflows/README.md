@@ -10,3 +10,9 @@ These provider-neutral workflows turn an approved story into production-ready sh
 5. [Production readiness checklist](production-readiness-checklist.md) — check creative, technical, rights and cost gates before any separately authorized production.
 
 Do not skip missing inputs. Mark them as `[OWNER INPUT REQUIRED: ...]`; never invent story canon, provider capabilities, prices, rights or output settings.
+
+
+## Narration and subtitle timing
+- `narration-subtitle-timing.md` — creates shot-aligned narration cues, EN/FA/DE adaptation and subtitle timing, Persian RTL/bidi checks, and SRT/WebVTT drafts. It is text-only planning and does not authorize audio generation.
+- Reusable tracking templates: `../../production/templates/SHOT_CONTINUITY_LEDGER.md` and `../../production/templates/ASSET_PROVENANCE_REGISTER.md`.
+- Zal/Simurgh planning seed: `../../stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md`.
