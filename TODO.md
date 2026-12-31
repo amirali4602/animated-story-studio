@@ -229,3 +229,10 @@
 - [x] Draft episode-specific eight-cue EN/FA/DE narration and subtitle timing for the Zal/Simurgh pilot; label timing provisional and identify dense cue/native-review issues.
 - [ ] Native review Persian/German, resolve German Simurgh grammatical gender, and revise subtitle cue splits after read-aloud/player testing.
 - [ ] Replace provisional 9-second cue estimates with measured narration timings only after a separately approved and verified zero-cost audio path exists.
+
+## Sprint 3 PR #5 verification checkpoint
+- [x] Open draft PR #5 against main; no merge performed.
+- [x] Confirm 11 changed paths and no review submissions/threads at checkpoint.
+- [x] Verify push run #278 passed on exact PR head `f7fb078b77edbe1f67e4677fe0e94f60e9a18edd`.
+- [ ] Verify pull_request run #279 on the same exact head; it was queued at last check.
+- [ ] Refresh PR mergeability after checks. Keep draft and do not merge without explicit owner approval.
