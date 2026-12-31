@@ -19,3 +19,7 @@ The library now includes five reusable workflows that connect the approved creat
 
 ## Sprint 3 — production pipeline foundation (2026-12-31)
 Provider-independent pre-production work is underway. Added a reusable shot continuity ledger, an eight-shot Zal/Simurgh planning seed, a multilingual narration/subtitle timing workflow, and an asset provenance/lineage register with export manifest. These artifacts make shot state, cut transitions, language timing and source rights traceable without depending on any generation provider. They do not constitute media production or acceptance. Next: create reviewed episode-specific narration/subtitle timing proposals, connect indexes, and validate the branch. Sprint 1's commercial zero-budget generation and multi-shot cloud assembly gate remains in force.
+
+
+### Sprint 3 follow-through — audio and asset provenance
+Added a pilot-specific audio cue sheet (planning-only) and seeded asset register. The register distinguishes the original script, temporary historical image and CC BY-SA motion reference, silent motion-transfer proof of concept, and single-clip cloud render. It explicitly prevents zero-cost use from being mistaken for commercial clearance and keeps test outputs out of the final episode asset pool. Audio sources, final character/environment assets and final exports remain uncreated.
