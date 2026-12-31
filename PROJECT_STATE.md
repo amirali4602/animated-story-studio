@@ -346,3 +346,5 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - [ ] Verify exact-head Actions after the current documentation commits; PR #5 remains draft/unmerged.
 
 - [x] Follow-up SH-007 continuity check: newborn Zal and PROP-WRAP persist through flight and safe nest placement; ENV-ALBORZ remains the opening geography before ENV-NEST is revealed; wrap disappears only across the explicit growth/time transition. Updated shot package, continuity ledger and batch manifest together.
+
+- [x] Final implementation checkpoint before this state-record commit: PR #5 head `1f333ba9ef5afeabd2e7c9e122cf6a2de1d2aedc`; push #53039935223 and pull_request #53039940774 both passed on that exact SHA. The present state-record commit will require another exact-head check.
