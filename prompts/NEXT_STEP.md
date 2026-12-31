@@ -1151,3 +1151,8 @@ NEXT WORK
 7. Verify exact final branch SHA, push and pull_request Actions, changed paths and PR state. Keep PR #5 draft/unmerged.
 8. End with a full ready-to-copy continuation prompt.
 ```
+
+
+## Verification note — batch manifest branch audit (2026-12-31)
+
+At the latest refresh, PR #5 head was `085de01833cb29c1f2818d4f7f894bdd55ad3d49`; push/pull_request checks for this newer head must be verified. Earlier #339/#340 passed only on `324dba72c49cecfcb292da64be701dec4ff3e075`. The current PR has 15 changed files (1,609 additions, 17 deletions), no reviews/threads; mergeability was temporarily false while checks settle. A fresh audit checked 52 relative Markdown links across all 15 changed files against the branch tree: zero broken links. Refresh exact final SHA and both CI events after this note is committed.
