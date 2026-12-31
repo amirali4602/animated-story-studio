@@ -676,3 +676,23 @@ NEXT
 8. Final response must include a complete copyable next-session prompt.
 
 ```
+
+## LATEST HANDOFF — PR #5 exact-head CI pending (2026-12-31)
+
+```text
+Continue Animated Story Studio:
+https://github.com/amirali4602/animated-story-studio
+
+1. Refresh live main, PR #5, branch, reviews, review threads, changed paths and Actions.
+2. PR #5 is draft/open/unmerged: https://github.com/amirali4602/animated-story-studio/pull/5.
+3. Current PR head at last check: f7fb078b77edbe1f67e4677fe0e94f60e9a18edd.
+4. Push run #278 passed on that exact SHA. Pull_request run #279 was queued on the same exact SHA; verify completion before reporting full PR CI success.
+5. Review PR changed paths and check mergeability; do not merge without explicit owner approval.
+6. Read PROJECT_STATE.md, TODO.md, ROADMAP.md, docs/AI_GENERATION_ARCHITECTURE.md, docs/SPRINT_1_ACCEPTANCE_EVIDENCE.md, docs/CHATGPT_HANDOFF.md, docs/PROMPT_LIBRARY_DESK_REVIEW.md, prompts/PROMPT_LIBRARY_SPEC.md, prompts/PROMPT_EVALUATION_RUBRIC.md, prompts/PROMPT_TEST_CASES.md, prompts/workflows/README.md and this file.
+7. Sprint 3 artifacts: reusable shot continuity ledger, Zal/Simurgh eight-shot planning seed, multilingual narration/subtitle timing workflow, asset provenance/lineage register and provisional EN/FA/DE narration/SRT draft.
+8. The episode timing draft is provisional (72 seconds, eight 9-second cues). Cue 5 is dense; Persian and German require native review; German Simurgh grammatical gender is unresolved. No audio generation or player QA.
+9. Permanent rules: USD 0; cloud MCP generation only; no local rendering dependency; no paid credits/trials/subscriptions/top-ups/generation/publishing without explicit approval; never request credentials; catalogue availability is not proof of free access or commercial rights.
+10. Keep Sprint 1 production gated until complete commercially usable zero-cost MCP generation and multi-shot cloud assembly are verified.
+11. Do not generate, spend credits, activate trials, publish or merge. Owner will connect additional plugins later; continue provider-independent work.
+12. Update PROJECT_STATE.md, TODO.md and prompts/NEXT_STEP.md; verify exact final SHA and Actions; end with a complete copyable continuation prompt.
+```
