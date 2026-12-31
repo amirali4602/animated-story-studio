@@ -253,3 +253,11 @@
 - [ ] Review cue timings and subtitle density with a read-aloud timing pass; no audio synthesis or player claims.
 - [ ] Native-speaker review Persian/German, confirm German Simurgh grammatical gender and check Persian RTL/bidi in a real player when a lawful/approved output workflow exists.
 - [ ] Verify every changed path and latest exact-head push/pull_request CI; keep PR #5 draft and unmerged without explicit owner approval.
+
+
+## Current PR #5 follow-through checkpoint
+- [x] Add pilot-specific audio cue sheet; no audio assets generated or licensed.
+- [x] Seed pilot asset register with known script, temporary references, POC and render lineage; test-only rights caveats retained.
+- [x] Correct canonical PROJECT_STATE header and refresh README sprint status.
+- [ ] Verify exact-head CI for all changes after prior passing head 822541382c5c5c9d76b50821e4ecd1b2c6fc96bb.
+- [ ] Review links, stale status, source accuracy and changed paths. Keep PR draft/unmerged without explicit owner approval.
