@@ -12,8 +12,8 @@
 
 ## Current live repository state
 - PRs #1–#4 are merged. PR #5 is open, draft and unmerged; no owner merge approval has been given.
-- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; latest verified PR #5 head before current additions is `3372500d00eec648c39d580dbb5c02c76957e163`; push #393 and pull_request #394 both passed on that exact SHA.
-- Exact-head GitHub Actions: push run #393 and pull_request run #394 both passed on `3372500d00eec648c39d580dbb5c02c76957e163`. New commits in this session require a fresh exact-head check.
+- Main is `913d81d0e4af786f96d032d5f90a72715a1b7e67`; current PR #5 head is `6562020e4e02f99db6ee4feecc4fe632d06e5fe9`; exact-head CI is pending.
+- Exact-head GitHub Actions for the current head are pending; previous run #53029121971 (push) and #53029127579 (pull_request) passed on `dffc006fdb9614341771cf27605d8abb10242848` only.
 - PR #5 had 20 changed paths, 1,381 additions and 564 deletions at the start of this session; refresh after new commits. No submitted reviews or inline review threads were present. Recheck mergeability after the latest successful Actions and after any new commit.
 - No open issues were returned.
 - Sprint 3 includes continuity and provenance templates, the eight-shot pilot seed, multilingual narration/subtitle drafts, a planning-only audio cue sheet and seeded asset register. Text-only editorial review corrected German grammatical consistency and restored a German subtitle detail; native review and actual player QA remain outstanding.
@@ -322,3 +322,14 @@ Update `PROJECT_STATE.md`, `TODO.md` and `prompts/NEXT_STEP.md` every session; u
 - Added CHAR-FATHER and PROP-WRAP design/prop bibles and 14 deterministic planning acceptance cases. Owner approval and visual references remain pending.
 - New file links were checked against the exact target paths created/updated in this session. A full repository-wide relative-link audit was not completed.
 - Push run #53029050299 and pull_request run #53029056278 both passed on exact head `7ee76ee45d69cb9bd816aeaf9b24768a40f6c0d5`; the final state/handoff commits require another exact-head check.
+
+
+## Editorial audit continuation — 2027-01-01
+- [x] Refresh live main, PR #5, branch, reviews, threads and Actions; PR #5 remains open/draft/unmerged and mergeable. No review submissions or inline threads.
+- [x] Audit relative Markdown links in all 23 PR-changed files against the exact branch tree: 91 relative links checked; all targets exist.
+- [x] Repair literal escaped-newline artifacts in the shot-package and batch-manifest Markdown files.
+- [x] Clarify SH-007 action phases so continuous flight from the ledge, nest arrival, supported placement and seasonal growth are separately observable.
+- [ ] Resolve narration cue-to-shot alignment: several current cues describe the next storyboard beat one shot early; update EN/FA/DE cue matrix and SRTs together.
+- [ ] Review cue density, subtitle-safe area and actual player QA after lawful approved export is available; native Persian/German review remains pending.
+- [ ] Verify exact-head push and pull_request Actions on `6562020e4e02f99db6ee4feecc4fe632d06e5fe9` before any status claim.
+- [ ] Keep PR #5 draft/unmerged until explicit owner approval; all shots/batch remain BLOCKED.
