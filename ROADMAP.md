@@ -15,3 +15,7 @@ The initial prompt library now includes a specification, evaluation rubric, run-
 
 ## Sprint 2 workflow layer — 2026-12-28
 The library now includes five reusable workflows that connect the approved creative brief to storyboards, individual shot packages, motion blocking and production readiness. Eight production prompts and two localization prompts gained explicit input/output contracts. Three additional text-only cases test runtime accounting, one-shot continuity and fail-closed provider/cost gating. Next acceptance work is a complete desk-review scorecard and exact-head CI. No media generation is authorized; Sprint 1's commercial zero-budget production gate remains blocked.
+
+
+## Sprint 3 — production pipeline foundation (2026-12-31)
+Provider-independent pre-production work is underway. Added a reusable shot continuity ledger, an eight-shot Zal/Simurgh planning seed, a multilingual narration/subtitle timing workflow, and an asset provenance/lineage register with export manifest. These artifacts make shot state, cut transitions, language timing and source rights traceable without depending on any generation provider. They do not constitute media production or acceptance. Next: create reviewed episode-specific narration/subtitle timing proposals, connect indexes, and validate the branch. Sprint 1's commercial zero-budget generation and multi-shot cloud assembly gate remains in force.
