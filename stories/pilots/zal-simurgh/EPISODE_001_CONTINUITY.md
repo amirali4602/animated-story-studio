@@ -44,7 +44,7 @@ No approved narration cue IDs or measured audio timings exist yet. Link them her
 - English subtitles: PENDING
 - Persian subtitles: PENDING
 - German subtitles: PENDING
-- Audio cue sheet: PENDING
+- Audio cue sheet: [EPISODE_001_AUDIO_CUE_SHEET.md](EPISODE_001_AUDIO_CUE_SHEET.md) — DRAFT, no audio generated
 
 ## Decisions still required
 - Exact character and environment design bible references and versions.
