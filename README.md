@@ -8,3 +8,7 @@ Rules: budget USD 0 until explicitly changed; no invented tool capabilities, fre
 
 ## Prompt workflows
 The provider-neutral story-to-shot workflow sequence is documented in [prompts/workflows/README.md](prompts/workflows/README.md). It covers master creative briefs, story-to-storyboard conversion, shot packages, motion blocking and production readiness. These are planning prompts only and do not authorize media generation or spending.
+
+
+## Production traceability
+Sprint 3 adds reusable planning templates for [shot continuity](production/templates/SHOT_CONTINUITY_LEDGER.md), [asset provenance and lineage](production/templates/ASSET_PROVENANCE_REGISTER.md), and the [Zal/Simurgh eight-shot continuity seed](stories/pilots/zal-simurgh/EPISODE_001_CONTINUITY.md). The [narration and subtitle timing workflow](prompts/workflows/narration-subtitle-timing.md) defines shot-aligned EN/FA/DE text timing and SRT/WebVTT draft outputs, including Persian RTL/bidi checks. These are text-only pre-production artifacts; they do not authorize generation, rendering or publishing.
